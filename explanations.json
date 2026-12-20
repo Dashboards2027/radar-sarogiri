@@ -480,11 +480,29 @@
 },
 "messi": {
 "id": "messi",
-"titulo": "Messi — Menciones globales sobre el astro del fútbol",
-"tipo": "Cultura pop",
+"titulo": "Messi — Conversación y jugadas del capitán argentino",
+"explicacion": "Lionel Messi es tendencia como siempre en las redes por una nueva actuación destacada y el debate sobre su vigencia en el fútbol mundial. Las marcas pueden sumarse celebrando su figura desde el humor, la admiración o metáforas sobre dar siempre la mejor versión.",
+"tipo": "Real time",
 "categoria": "Deportes",
-"ts": 1797554367.84014,
-"lite": true
+"hashtags": [
+"#Messi",
+"#LeoMessi",
+"#InterMiami"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para abrir debate en vivo sobre sus jugadas y generar interacción con la comunidad futbolera del canal."
+},
+{
+"cliente": "Pasito",
+"por_que": "Permite activar un desafío temático de pasos vinculado a la disciplina y constancia del diez."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
 },
 "inflacion": {
 "id": "inflacion",
@@ -11986,11 +12004,20 @@
 },
 "beaugreaves": {
 "id": "beaugreaves",
-"titulo": "Beau Greaves — resultados en vivo de dardos",
+"titulo": "Beau Greaves — la joven prodigio que revoluciona los dardos mundiales",
+"explicacion": "Beau Greaves es tendencia en el Reino Unido por su destacada actuación y récords compitiendo en el circuito profesional de dardos. Al ser un deporte de nicho británico, no tiene anclaje para marcas en Argentina.",
 "tipo": "Real time",
 "categoria": "Deportes",
-"ts": 1797130653.7677639,
-"lite": true
+"hashtags": [
+"#BeauGreaves",
+"#Darts",
+"#PDC"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
 },
 "sunstimberwolves": {
 "id": "sunstimberwolves",
@@ -17278,11 +17305,20 @@
 },
 "ritondo": {
 "id": "ritondo",
-"titulo": "Ritondo — debate político en Argentina",
+"titulo": "Ritondo — Declaraciones políticas y negociaciones en el Congreso",
+"explicacion": "El diputado Cristian Ritondo es foco de conversación por las negociaciones parlamentarias y la coyuntura del PRO dentro del panorama legislativo. No conviene para marcas por ser un tema de política partidaria con alta confrontación.",
 "tipo": "Noticia",
 "categoria": "Noticias y Política",
-"ts": 1797235001.5046303,
-"lite": true
+"hashtags": [
+"#Ritondo",
+"#Congreso",
+"#PoliticaArgentina"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Política partidaria y debate legislativo polarizado.",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
 },
 "nfcnorth": {
 "id": "nfcnorth",
@@ -58257,11 +58293,19 @@
 },
 "weathertomorrow": {
 "id": "weathertomorrow",
-"titulo": "Weather tomorrow — búsqueda de pronóstico meteorológico",
-"tipo": "Consumo",
+"titulo": "Weather tomorrow — Búsquedas masivas sobre el clima",
+"explicacion": "Es una búsqueda utilitaria que escaló en tendencias en el Reino Unido por alertas climáticas locales. No conviene para marcas locales al tratarse de una consulta funcional fuera del mercado de interés.",
+"tipo": "Noticia",
 "categoria": "Otros",
-"ts": 1797747769.3960772,
-"lite": true
+"hashtags": [
+"#Weather",
+"#WeatherTomorrow"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
 },
 "denvernuggetsxlakers": {
 "id": "denvernuggetsxlakers",
@@ -62465,6 +62509,1761 @@
 "tipo": "Noticia",
 "categoria": "Noticias y Política",
 "ts": 1797791609.7641976,
+"lite": true
+},
+"arsenal": {
+"id": "arsenal",
+"titulo": "Arsenal — clásico de la Premier League contra Manchester United",
+"explicacion": "El Arsenal es tendencia por su partido definitorio frente al Manchester United en la Premier League inglesa. Los canales de entretenimiento pueden aprovechar la previa y los memes del resultado para generar conversación futbolera en vivo.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#PremierLeague",
+"#Arsenal",
+"#ManUtd"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Pueden abrir el debate futbolero y reaccionar a los memes del partido en su programación matutina o deportiva."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"ravens": {
+"id": "ravens",
+"titulo": "Ravens — clásico caliente de la NFL frente a los Steelers",
+"explicacion": "Baltimore Ravens es tendencia global por disputar uno de los cruces más intensos de la fecha de la NFL contra Pittsburgh. Al tratarse de un deporte con baja masividad en Argentina, no tiene relevancia táctica para marcas locales.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NFL",
+"#Ravens",
+"#Steelers"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"realmadrid": {
+"id": "realmadrid",
+"titulo": "Real Madrid — repercusiones del partido frente a Deportivo",
+"explicacion": "El Real Madrid concentra las búsquedas y el debate en redes por su reciente cruce contra Deportivo. Las marcas de streaming pueden apelar al clásico interés por el fútbol europeo para interactuar con la comunidad.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#RealMadrid",
+"#LaLiga",
+"#Futbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Sirve para sumar perlitas y polémicas del partido en las charlas relajadas de mesa."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"batistuta": {
+"id": "batistuta",
+"titulo": "Batistuta — recuerdos y furor en redes por el goleador histórico",
+"explicacion": "Gabriel Batistuta se volvió tendencia en el país a partir de declaraciones recientes o un homenaje que despertó pura nostalgia futbolera. Es una buena oportunidad para que marcas de entretenimiento evoquen íconos de la cultura popular argentina.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Batistuta",
+"#SeleccionArgentina",
+"#Futbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Permite armar rankings de ídolos noventeros o abrir líneas de nostalgia futbolera con la audiencia."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"panthers": {
+"id": "panthers",
+"titulo": "Panthers — duelo dominical de la NFL contra los Bengals",
+"explicacion": "Carolina Panthers marca tendencia en Norteamérica por el desarrollo de su partido ante Cincinnati Bengals. Al ser un contenido hiperlocal estadounidense, no resulta funcional para las marcas de la agencia.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NFL",
+"#Panthers",
+"#KeepPounding"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"titans": {
+"id": "titans",
+"titulo": "Titans — cruce divisional de la NFL frente a los Colts",
+"explicacion": "Tennessee Titans figura entre las tendencias globales por su enfrentamiento dominical de la NFL. Es un evento deportivo foráneo sin tracción en el público masivo argentino.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NFL",
+"#Titans",
+"#TitanUp"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"browns": {
+"id": "browns",
+"titulo": "Browns — partido de la temporada regular de la NFL ante Giants",
+"explicacion": "Cleveland Browns concentra menciones deportivas en redes por su juego contra New York Giants. Al no tener arraigo en el mercado local, no conviene que las marcas locales inviertan esfuerzos en este tema.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NFL",
+"#Browns",
+"#DawgPound"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"saints": {
+"id": "saints",
+"titulo": "Saints — choque divisional de la NFL contra Buccaneers",
+"explicacion": "New Orleans Saints es tendencia por su partido de la fecha en la liga de fútbol americano de EE.UU. No representa una oportunidad genuina de comunicación para la cartera de marcas de la agencia.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NFL",
+"#Saints",
+"#WhoDat"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"adiosapache": {
+"id": "adiosapache",
+"titulo": "#AdiosApache — repercusiones por el futuro o despedida de Tevez",
+"explicacion": "El hashtag reúne reacciones y lamentos de hinchas ante la presunta renuncia o salida de Carlos Tevez de su rol futbolístico. Puede usarse en programas de stream deportivo para debatir la noticia, pero con cuidado de no meterse en rispideces de clubes.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#AdiosApache",
+"#Tevez",
+"#FutbolArgentino"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Puede polarizar por fanatismo de clubes o polémicas de internas dirigenciales",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Permite analizar el impacto de la noticia en vivo con el pulso del hincha que mira el stream."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"caniggia": {
+"id": "caniggia",
+"titulo": "Caniggia — el apellido en el centro de la escena mediática",
+"explicacion": "El apellido Caniggia es tendencia en el país, presumiblemente por una polémica familiar o mediática en los programas de espectáculos. No conviene para marcas porque este apellido suele estar ligado a disputas judiciales y escándalos personales.",
+"tipo": "Real time",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Caniggia",
+"#Espectaculos",
+"#Farandula"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Suele vincularse a peleas familiares escandalosas o litigios judiciales de farándula",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"falcons": {
+"id": "falcons",
+"titulo": "Falcons — choque de la jornada de NFL ante Commanders",
+"explicacion": "Atlanta Falcons escala en tendencias mundiales por el seguimiento minuto a minuto de su juego de fútbol americano. Por ser ajeno a la conversación cotidiana argentina, no aplica para ninguna acción de marca.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NFL",
+"#Falcons",
+"#DirtyBirds"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"franco": {
+"id": "franco",
+"titulo": "Franco — pasión nacional por Franco Colapinto en el automovilismo",
+"explicacion": "El nombre es tendencia en Argentina por el furor y orgullo que despiertan las actuaciones de Franco Colapinto en el automovilismo mundial. Las marcas pueden apoyarse en esta ola de optimismo juvenil y adrenalina deportiva para generar contenidos de aguante patrio.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Franco",
+"#Colapinto",
+"#F1"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Es ideal para sumarse al fervor comunitario con reacciones en vivo, memes y aliento patriótico."
+},
+{
+"cliente": "Pasito",
+"por_que": "Pueden motivar a la comunidad con challenges activos bajo el lema de correr o caminar a la velocidad de Franco."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"atalantanapoli": {
+"id": "atalantanapoli",
+"titulo": "Atalanta vs Napoli — choque vibrante en la punta de la Serie A",
+"explicacion": "Atalanta y Napoli concentran miradas futboleras por un partido decisivo en los puestos de arriba del Calcio italiano. Para el público general argentino no genera el interés suficiente como para vertebrar una campaña de marca.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#SerieA",
+"#Atalanta",
+"#Napoli"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Sirve como disparador casual en segmentos donde se repasan los goles del fin de semana europeo."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"texans": {
+"id": "texans",
+"titulo": "Texans — partido de la NFL frente a los Jaguars",
+"explicacion": "Houston Texans se ubica en las tendencias por su encuentro contra Jacksonville Jaguars en la NFL. Al no tener repercusión en la audiencia local, no tiene utilidad estratégica para los clientes de la agencia.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NFL",
+"#Texans",
+"#WeAreTexans"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"keeppounding": {
+"id": "keeppounding",
+"titulo": "#KeepPounding — El lema de lucha de Carolina Panthers en la NFL",
+"explicacion": "El histórico grito de aliento de los Carolina Panthers es tendencia en Estados Unidos impulsado por la afición durante su actividad en la NFL. Por tratarse de un nicho deportivo muy específico del fútbol americano sin repercusión local, no tiene utilidad para marcas argentinas.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#KeepPounding",
+"#Panthers",
+"#NFL"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"river": {
+"id": "river",
+"titulo": "River — Repercusiones del partido y actualidad del Millonario",
+"explicacion": "River Plate marca agenda en las redes por el resultado de su último compromiso y las opiniones sobre el rendimiento de su plantel. Las marcas pueden conectar con el fervor futbolero siempre que lo hagan desde el humor neutral y sin entrar en provocaciones entre hinchadas.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#River",
+"#RiverPlate",
+"#VamosRiver"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Fanatismo deportivo y fuerte polarización entre hinchadas rivales.",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Excelente para que los conductores reaccionen en el streaming al post-partido y debatan con el chat."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"carlosbianchi": {
+"id": "carlosbianchi",
+"titulo": "Carlos Bianchi — Homenaje y recuerdos al Virrey del fútbol argentino",
+"explicacion": "Carlos Bianchi se volvió tendencia a partir de homenajes nostálgicos y comparaciones con el presente futbolístico de Boca Juniors. Las marcas pueden apelar a su figura para hablar de liderazgo positivo, estrategia y momentos dorados del deporte.",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"hashtags": [
+"#CarlosBianchi",
+"#Bianchi",
+"#Boca"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Rinde perfecto para rememorar anécdotas futboleras entrañables y frases célebres del Virrey al aire."
+},
+{
+"cliente": "Juntala Podcast",
+"por_que": "Se puede usar su modelo de gestión exitosa como analogía para ordenar y sostener finanzas personales en el tiempo."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"masonrudolph": {
+"id": "masonrudolph",
+"titulo": "Mason Rudolph — Desempeño del quarterback en la NFL",
+"explicacion": "El mariscal de campo Mason Rudolph concentra comentarios en las redes estadounidenses a raíz de su rendimiento en el último partido de la liga. Al ser una conversación orientada exclusivamente al público de fútbol americano, no presenta oportunidades de conexión para marcas locales.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#MasonRudolph",
+"#NFL",
+"#Titans"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"buffon": {
+"id": "buffon",
+"titulo": "Buffon — Reconocimiento a la leyenda del arco italiano",
+"explicacion": "Gianluigi Buffon es tendencia gracias a recuerdos virales de sus mejores atajadas y elogios a su intachable carrera profesional. Las marcas pueden subirse asociando su nombre a la durabilidad, el cuidado personal a lo largo de los años y el profesionalismo.",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"hashtags": [
+"#Buffon",
+"#GigiBuffon",
+"#Calcio"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Sirve para armar rankings en vivo y debatir si fue o no el mejor arquero del siglo."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"avengersdoomsdayopeningweekend": {
+"id": "avengersdoomsdayopeningweekend",
+"titulo": "Avengers: Doomsday — Taquilla récord en su fin de semana de estreno",
+"explicacion": "La esperada película de Marvel arrasó en la taquilla global durante sus primeros días y monopoliza la conversación en TikTok y X. Las marcas de retail y entretenimiento pueden capitalizar el fenómeno recomendando looks temáticos o proponiendo el cine como plan de fin de semana.",
+"tipo": "Noticia",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#AvengersDoomsday",
+"#Marvel",
+"#Doomsday"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Permite armar contenido invitando a vivir la experiencia completa de fin de semana: compras, cena premium y salida al cine."
+},
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para destinar un bloque del programa a opinar sin spoilers sobre el megaestreno del año."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"raulpadovanimurio": {
+"id": "raulpadovanimurio",
+"titulo": "Raúl Padovani — Fallecimiento del recordado actor y cantante",
+"explicacion": "Se confirmó la muerte de Raúl Padovani, una figura muy querida que brilló en la música y en la pantalla argentina desde la época de El Club del Clan. No conviene para marcas por tratarse de un hecho luctuoso.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#RaulPadovani",
+"#QEPD"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Fallecimiento de una persona pública.",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"giggs": {
+"id": "giggs",
+"titulo": "Giggs — Debate en redes sobre el histórico volante galés",
+"explicacion": "Ryan Giggs reaparece en las tendencias futboleras por clips retro de su paso por el Manchester United y debates sobre su lugar en la historia de la Premier League. Debido a sus controversias legales y denuncias pasadas en el ámbito personal, se desaconseja asociarlo a acciones comerciales.",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"hashtags": [
+"#Giggs",
+"#ManUtd",
+"#PremierLeague"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Historial de polémicas y causas judiciales personales en su vida privada.",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"alnassralkholoodclub": {
+"id": "alnassralkholoodclub",
+"titulo": "Al-Nassr vs. Al-Kholood — Partido de la liga saudí con Cristiano Ronaldo",
+"explicacion": "El enfrentamiento entre Al-Nassr y Al-Kholood captó la atención de los fanáticos del fútbol internacional que siguen cada jugada de Cristiano Ronaldo. Las marcas enfocadas en streamings o contenidos dinámicos pueden sumarse comentando los mejores momentos del partido.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#AlNassr",
+"#CristianoRonaldo",
+"#SaudiProLeague"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Permite reaccionar a los goles de Cristiano y discutir su impacto mediático en la mesa del programa."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"donluis": {
+"id": "donluis",
+"titulo": "Don Luis — Menciones virales y referencias populares en redes",
+"explicacion": "El nombre 'Don Luis' creció en menciones dentro de X Argentina, presumiblemente ligado a una anécdota costumbrista o un local clásico que se volvió meme. Conviene investigar a fondo la causa antes de subirse para evitar malinterpretar el tono del chiste.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#DonLuis",
+"#HumorArgentino"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Contexto difuso y origen del término no confirmado fehacientemente.",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"danquinn": {
+"id": "danquinn",
+"titulo": "Dan Quinn — El entrenador de los Commanders destaca en la NFL",
+"explicacion": "Dan Quinn se convirtió en tendencia por sus decisiones tácticas al frente de los Washington Commanders en la fecha de la NFL. Siendo una figura técnica de un deporte sin impacto masivo en Argentina, carece de tracción para marcas del mercado nacional.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#DanQuinn",
+"#Commanders",
+"#NFL"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"arevalo": {
+"id": "arevalo",
+"titulo": "Arévalo — Debate en redes en torno a la información deportiva",
+"explicacion": "El periodista deportivo Martín Arévalo suele posicionarse en tendencias en Argentina a partir de sus primicias o cruces de opiniones sobre el fútbol argentino. Las marcas deben evitar involucrarse en disputas periodísticas, aunque el streaming puede hacer guiños humorísticos a las coberturas de vestuario.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Arevalo",
+"#PeriodismoDeportivo",
+"#Boca"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Blanco habitual de chicanas y confrontaciones acaloradas en redes sociales.",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Se presta para parodiar en tono humorístico el estilo clásico de tirar 'bombas' periodísticas en vivo."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"mauriciomacri": {
+"id": "mauriciomacri",
+"titulo": "Mauricio Macri — Novedades y debate político sobre el expresidente",
+"explicacion": "El expresidente Mauricio Macri generó repercusiones tras sus recientes apariciones públicas y definiciones sobre el rumbo del PRO y el gobierno nacional. No conviene para marcas debido a la profunda polarización ideológica que despierta su figura.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#MauricioMacri",
+"#Macri",
+"#PoliticaArgentina"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Alta polarización política partidaria e ideológica.",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"ferdinand": {
+"id": "ferdinand",
+"titulo": "Rio Ferdinand — declaraciones y debate futbolero internacional",
+"explicacion": "El exfutbolista inglés y comentarista Rio Ferdinand es tendencia por sus recientes análisis picantes sobre la Premier League y figuras mundiales. Una marca de streaming o entretenimiento deportivo puede subirse al debate futbolero para generar interacción con la audiencia.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Ferdinand",
+"#PremierLeague",
+"#Futbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Pueden usar sus polémicas declaraciones para debatir en vivo en los programas de la grilla."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"andydalton": {
+"id": "andydalton",
+"titulo": "Andy Dalton — novedades y titularidad en la NFL",
+"explicacion": "El veterano mariscal de campo de la NFL es conversación tras novedades clave sobre su rendimiento o cambios en la alineación titular. En Argentina es un tema de nicho deportivo anglosajón, por lo que resulta poco relevante para la mayoría de las marcas locales.",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"hashtags": [
+"#AndyDalton",
+"#NFL",
+"#Football"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"disney": {
+"id": "disney",
+"titulo": "Disney — novedades y estrenos en streaming y cine",
+"explicacion": "La compañía genera conversación masiva por anuncios de cartelera, novedades de Disney+ y promociones para las vacaciones. Una marca de entretenimiento o consumo masivo puede apalancarse recomendando planes para ver en familia o debatiendo clásicos.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#Disney",
+"#Cine",
+"#Estrenos"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para armar debates sobre clásicos animados versus remakes o estrenos en los ciclos de la tarde."
+},
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Permite vincular planes de cine y salidas en familia dentro del shopping."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"carolina": {
+"id": "carolina",
+"titulo": "Carolina — recuerdo de Carolina Fadic y menciones culturales",
+"explicacion": "El nombre cobró fuerza en búsquedas y redes a partir del recuerdo de la actriz Carolina Fadic y charlas sobre telenovelas de época. No conviene para marcas al tratarse de un contenido nostálgico vinculado a una figura fallecida y de interés muy específico.",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Carolina",
+"#Actrices",
+"#Nostalgia"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Contenido sensible vinculado a figuras fallecidas y poco accionable comercialmente.",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"janeremoverblaccentcafe": {
+"id": "janeremoverblaccentcafe",
+"titulo": "Jane Remover Blaccent Cafe — meme de la escena hyperpop",
+"explicacion": "Es un meme y drama de nicho originado en Twitter y TikTok sobre la artista Jane Remover y un supuesto audio o situación viral en un café. No conviene para marcas debido a que es un chiste interno de nicho con riesgo de tocar temas raciales o cancelaciones.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#JaneRemover",
+"#Meme",
+"#Hyperpop"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Involucra polémicas sobre apropiación cultural y humor de nicho de internet.",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"zerotohero": {
+"id": "zerotohero",
+"titulo": "#zerotohero — transformaciones personales y superación",
+"explicacion": "Usuarios de TikTok muestran su antes y después en el gimnasio, hábitos saludables o proyectos de vida bajo la premisa de superarse. Las marcas de bienestar y finanzas pueden sumarse celebrando los pequeños hábitos que construyen grandes cambios.",
+"tipo": "Formato",
+"categoria": "Bienestar y Fitness",
+"hashtags": [
+"#ZeroToHero",
+"#GlowUp",
+"#Fitness"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Pasito",
+"por_que": "Alinea perfecto con la idea de empezar a caminar de a poco para transformar la salud y sumar recompensas."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Sirve para mostrar el cambio de alimentación hacia hábitos más proteicos y saludables."
+},
+{
+"cliente": "Juntala Podcast",
+"por_que": "Aplica para contar historias de recuperación financiera o progreso desde cero con educación económica."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"bonucci": {
+"id": "bonucci",
+"titulo": "Leonardo Bonucci — declaraciones y actualidad del defensor",
+"explicacion": "El exfutbolista italiano es tendencia tras recientes entrevistas sobre su trayectoria, cruces con técnicos y actualidad deportiva. Para marcas locales se puede capitalizar en formatos de charla descontracturada sobre líderes de vestuario o fútbol internacional.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Bonucci",
+"#Futbol",
+"#SerieA"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Buen disparador para mesas de debate futbolero y anécdotas de vestuario."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"raisehail": {
+"id": "raisehail",
+"titulo": "#RaiseHail — arenga deportiva de los Washington Commanders",
+"explicacion": "Es el hashtag oficial y grito de aliento de los Washington Commanders de la NFL, tendencia por un partido decisivo o logro del equipo. Al ser un fenómeno hiperlocal de Estados Unidos, no tiene relevancia directa para audiencias ni marcas en Argentina.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#RaiseHail",
+"#Commanders",
+"#NFL"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"bronzemedal": {
+"id": "bronzemedal",
+"titulo": "Bronze Medal — meme de celebrar el tercer puesto como campeones",
+"explicacion": "Se popularizó nuevamente el meme clásico donde el ganador de la medalla de bronce festeja eufórico mientras los otros lo miran. Una marca puede aplicarlo con humor y autocrítica para festejar logros cotidianos pequeños pero muy valiosos.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#BronzeMedal",
+"#Meme",
+"#Humor"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Pasito",
+"por_que": "Ideal para reírse de festejar cumplir la meta diaria de pasos como si fuera una medalla olímpica."
+},
+{
+"cliente": "Luzu TV",
+"por_que": "Formato infalible para contenido en redes sobre pequeñas victorias de la vida diaria de los conductores."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"zactaylor": {
+"id": "zactaylor",
+"titulo": "Zac Taylor — cuestionamientos al coach de los Cincinnati Bengals",
+"explicacion": "El head coach de los Bengals es tendencia en Estados Unidos por decisiones tácticas polémicas y el momento deportivo de su franquicia en la NFL. Al ser un tópico centrado en el fútbol americano estadounidense, no tiene tracción para marcas argentinas.",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"hashtags": [
+"#ZacTaylor",
+"#Bengals",
+"#NFL"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"paro21dediciembre": {
+"id": "paro21dediciembre",
+"titulo": "Paro 21 de diciembre — rumores y medidas de fuerza de la CGT",
+"explicacion": "Crecen las búsquedas y debates en Argentina ante versiones de un paro general o medidas de fuerza gremiales convocadas por la CGT. No conviene para marcas comerciales por tratarse de un conflicto gremial y político sensible.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#ParoGeneral",
+"#CGT",
+"#Argentina"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Contenido sindical y político partidario altamente polarizante.",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"lacunza": {
+"id": "lacunza",
+"titulo": "Hernán Lacunza — opiniones del exministro sobre la economía",
+"explicacion": "El exministro de Economía Hernán Lacunza volvió al debate público tras brindar entrevistas con críticas y diagnósticos sobre el rumbo económico del país. Es un tema sensible para marcas comerciales generales, pero muy pertinente para el análisis financiero técnico.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Lacunza",
+"#Economia",
+"#Finanzas"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Tema vinculado a la coyuntura política y económica nacional.",
+"encaja": [
+{
+"cliente": "Juntala Podcast",
+"por_que": "Permite retomar datos y proyecciones económicas para explicarle a la audiencia cómo impactan en su bolsillo."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"shedeur": {
+"id": "shedeur",
+"titulo": "Shedeur Sanders — furor por el mariscal de cara al Draft",
+"explicacion": "La joven figura del fútbol americano universitario e hijo de Deion Sanders es tendencia por sus actuaciones y proyecciones para la NFL. Es una conversación circunscrita al deporte de Estados Unidos y no tiene anclaje relevante en el mercado argentino.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Shedeur",
+"#CFB",
+"#NFLDraft"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"rivercontraclubatleticobelgrano": {
+"id": "rivercontraclubatleticobelgrano",
+"titulo": "River vs. Belgrano — cruce caliente y antecedentes del Ruso",
+"explicacion": "La expectativa por el choque futbolístico entre River Plate y Belgrano de Córdoba despierta memoria emotiva por el historial con Ricardo Zielinski. Una marca puede sumarse con previas, encuestas de resultados o contenido de reacción en vivo.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#River",
+"#Belgrano",
+"#LigaArgentina"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Excelente disparador para chicanas al aire entre conductores hinchas de River y debatir la previa deportiva."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"murioraulpadovani": {
+"id": "murioraulpadovani",
+"titulo": "Murió Raúl Padovani — despedida al cantante y actor argentino",
+"explicacion": "Se confirmó el fallecimiento de Raúl Padovani, recordado integrante de El Club del Clan y figura de la música popular argentina de los años 70. No conviene para marcas comerciales por tratarse de un duelo y fallecimiento.",
+"tipo": "Noticia",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#RaulPadovani",
+"#QEPD",
+"#MusicaNacional"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Fallecimiento de una persona pública; no apto para comunicación publicitaria.",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"howard": {
+"id": "howard",
+"titulo": "Will Howard — El mariscal de Ohio State en el foco",
+"explicacion": "El quarterback es tendencia por su desempeño clave en la definición del fútbol americano universitario estadounidense. Es una conversación muy de nicho deportivo anglo, por lo que a marcas locales les rinde poco salvo para memes sobre presión.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Howard",
+"#CFB",
+"#CollegeFootball"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"bucs": {
+"id": "bucs",
+"titulo": "Tampa Bay Buccaneers — La franquicia de NFL en tendencia",
+"explicacion": "Los Tampa Bay Buccaneers están en boca de todos por su reciente partido y definición de temporada en la NFL. Sirve para marcas que quieran sumarse a la fiebre del fútbol americano o hablar de hazañas deportivas en redes.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Bucs",
+"#GoBucs",
+"#NFL"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Permite abrir debate deportivo descontracturado sobre la NFL en alguno de sus programas."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"blough": {
+"id": "blough",
+"titulo": "David Blough — El rol del entrenador asistente en la NFL",
+"explicacion": "El ex quarterback y entrenador asistente es tendencia por su impacto en las jugadas y el rendimiento ofensivo en la liga estadounidense. Por ser un tema súper técnico y foráneo, no tiene tracción para la audiencia argentina de nuestras marcas.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Blough",
+"#NFL",
+"#Commanders"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"jayden": {
+"id": "jayden",
+"titulo": "Jayden Daniels — La joya de los Commanders revoluciona la NFL",
+"explicacion": "El quarterback novato es furor por sus actuaciones decisivas y jugadas electrizantes que no paran de compartirse en redes. Una marca de entretenimiento juvenil puede subirse destacando el valor de animarse a brillar desde el primer día.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#JaydenDaniels",
+"#RaiseHail",
+"#NFL"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para comentar los mejores highlights de la semana y conectar con el público fierrero y deportivo."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"virrey": {
+"id": "virrey",
+"titulo": "Carlos Bianchi — Homenajes y nostalgia por El Virrey en redes",
+"explicacion": "El histórico DT de Boca y Vélez es tendencia en Argentina por recuerdos de sus títulos épicos y comparaciones con el presente futbolero. Una marca puede aprovechar su figura de liderazgo y mística ganadora para generar complicidad popular.",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"hashtags": [
+"#Virrey",
+"#Bianchi",
+"#Boca"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Es carne de debate y folklore futbolero clásico para la mesa de los programas de streaming."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"colon": {
+"id": "colon",
+"titulo": "Colón de Santa Fe — El Sabalero y su actualidad en debate",
+"explicacion": "El club santafesino está marcando tendencia en el país por novedades de su plantel e hinchada de cara a la temporada. Puede utilizarse para apelar al sentido de pertenencia y la pasión federal del fútbol argentino.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Colon",
+"#Sabalero",
+"#FutbolArgentino"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Sirve para interactuar con la comunidad federal que sigue el stream desde Santa Fe y el interior."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"ponteperrotapalacara": {
+"id": "ponteperrotapalacara",
+"titulo": "TAPA LA CARA — El hit de Ponte Perro que explota en Spotify",
+"explicacion": "El tema de RKT y música urbana escaló en el ranking argentino y se volvió viral para challenges de baile en TikTok. Es perfecto para sumarlo de fondo en videos dinámicos, reels de energía o transmisiones en vivo.",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#PontePerro",
+"#TapaLaCara",
+"#RKT"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Re va para musicalizar aperturas de bloques, clips en TikTok o bailes espontáneos al aire."
+},
+{
+"cliente": "Pasito",
+"por_que": "Funciona para musicalizar reels dinámicos de desafíos urbanos caminando por la ciudad."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"bryceyoung": {
+"id": "bryceyoung",
+"titulo": "Bryce Young — Discusión sobre el rendimiento del mariscal",
+"explicacion": "El jugador de los Carolina Panthers genera conversación por sus jugadas y el balance de su año en la NFL. No presenta una conexión relevante para el consumo de marcas y audiencias en Argentina.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#BryceYoung",
+"#Panthers",
+"#NFL"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"chaseyoung": {
+"id": "chaseyoung",
+"titulo": "Chase Young — Comentarios sobre el ala defensiva en la liga",
+"explicacion": "El jugador defensivo acapara menciones en Estados Unidos debido a su actuación y situaciones de juego en la NFL. Siendo un tema deportivo foráneo y puntual, no resulta estratégico para marcas locales.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#ChaseYoung",
+"#NFL",
+"#Football"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"netanyahucallstotoppleeisenkot": {
+"id": "netanyahucallstotoppleeisenkot",
+"titulo": "Netanyahu vs. Eisenkot — Tensión política y protestas en Israel",
+"explicacion": "El primer ministro israelí convocó a desplazar políticamente a Gadi Eisenkot en medio de tensas manifestaciones en Tel Aviv. No conviene para marcas.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Netanyahu",
+"#Israel",
+"#TelAviv"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Conflicto bélico y polarización política internacional de alta sensibilidad.",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"ciclone": {
+"id": "ciclone",
+"titulo": "Ciclón en Brasil — Alerta meteorológica en Rio Grande do Sul",
+"explicacion": "La Defensa Civil de Brasil emitió alertas críticas ante la formación de un ciclón extratropical con riesgo de inundaciones. No conviene para marcas.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Ciclone",
+"#Brasil",
+"#DefesaCivil"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Catástrofe climática y riesgo humanitario con daños graves a la población.",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"castellongranada": {
+"id": "castellongranada",
+"titulo": "Castellón vs. Granada — Duelo clave en la Segunda de España",
+"explicacion": "Ambos clubes españoles concentran búsquedas por su enfrentamiento directo en LaLiga Hypermotion. Al tratarse de un cruce del ascenso español, no aporta relevancia para el ecosistema de marcas argentinas.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#CastellonGranada",
+"#LaLigaHypermotion",
+"#Futbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"chiellini": {
+"id": "chiellini",
+"titulo": "Giorgio Chiellini — El referente italiano viral en la red",
+"explicacion": "El legendario defensor italiano se volvió viral en Argentina por declaraciones y anécdotas compartidas sobre su carrera futbolística. Puede utilizarse en tono de humor para hablar de mañas defensivas, solidez y liderazgo de vieja escuela.",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"hashtags": [
+"#Chiellini",
+"#Calcio",
+"#Futbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Genial para tirar anécdotas de fútbol internacional y reaccionar a sus jugadas icónicas."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"burrow": {
+"id": "burrow",
+"titulo": "Joe Burrow — El quarterback estrella marca tendencia",
+"explicacion": "El líder de los Bengals concentra miradas en redes por su estilo dentro y fuera de la cancha en la temporada de NFL. Por ser una figura del fútbol americano sin arraigo masivo local, no ofrece un gancho claro para marcas argentinas.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#JoeBurrow",
+"#Bengals",
+"#NFL"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"ramscowboys": {
+"id": "ramscowboys",
+"titulo": "Rams vs. Cowboys — Choque de pesos pesados de la NFL",
+"explicacion": "El cruce entre Los Angeles Rams y Dallas Cowboys generó un pico de búsquedas en la región por tratarse de dos franquicias muy populares. Las marcas locales podrían usarlo solo como guiño si tienen una comunidad muy fanática del fútbol americano.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Rams",
+"#Cowboys",
+"#NFL"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"afcnorth": {
+"id": "afcnorth",
+"titulo": "AFC North — División de la NFL en definición clave",
+"explicacion": "Es la división del fútbol americano norteamericano que está generando conversación en redes por sus cruces decisivos. Se puede aprovechar con contenidos en tiempo real si la marca conecta con el público aficionado a los deportes.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#AFCNorth",
+"#NFL"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"nfcsouth": {
+"id": "nfcsouth",
+"titulo": "NFC South — División del fútbol americano en plena fecha",
+"explicacion": "Es otra de las divisiones de la NFL que es tendencia por el desarrollo de la jornada deportiva en Estados Unidos. Podría usarse para interactuar con audiencias futboleras o generar conversación sobre resultados deportivos.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NFCSouth",
+"#NFL"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"balvspit": {
+"id": "balvspit",
+"titulo": "#BALvsPIT — El clásico partido entre Baltimore y Pittsburgh",
+"explicacion": "Es la etiqueta del enfrentamiento de la NFL entre Baltimore Ravens y Pittsburgh Steelers que concentra la conversación en vivo. Las marcas pueden sumarse con memes sobre rivalidades históricas o cobertura de momentos destacados.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#BALvsPIT",
+"#NFL",
+"#RavensFlock"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"aldanamasset": {
+"id": "aldanamasset",
+"titulo": "Aldana Masset — Modelo y cantante en boca de todos",
+"explicacion": "Es una cantante y modelo argentina que se volvió tendencia en búsquedas por novedades relacionadas a su pareja, el futbolista Fausto Vera. Sirve para generar contenido sobre espectáculos, farándula y tendencias de redes sociales.",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#AldanaMasset",
+"#FaustoVera"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para sumar al debate de farándula y novedades de celebridades en los programas en vivo."
+}
+],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"biggboss20": {
+"id": "biggboss20",
+"titulo": "#BiggBoss20 — Nueva edición del popular reality indio",
+"explicacion": "Es el hashtag oficial del reality show Bigg Boss en India que genera alto volumen de conversación internacional. Al ser una tendencia muy focalizada en el público indio, no resulta relevante para marcas locales.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#BiggBoss20",
+"#BiggBoss"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"bakermayfield": {
+"id": "bakermayfield",
+"titulo": "Baker Mayfield — Mariscal de campo de la NFL en tendencia",
+"explicacion": "Es el mariscal de campo de Tampa Bay que es tendencia por su desempeño reciente en la NFL. Podría usarse para contenidos sobre superación personal o momentos destacados del deporte si la marca apela a esa narrativa.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#BakerMayfield",
+"#NFL",
+"#TampaBay"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1797805686.4772243,
+"lite": false
+},
+"raidersbroncos": {
+"id": "raidersbroncos",
+"titulo": "Raiders vs Broncos — partido de la NFL",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"bigblue": {
+"id": "bigblue",
+"titulo": "BigBlue — tendencia sobre los New York Giants",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"qazitouqeer": {
+"id": "qazitouqeer",
+"titulo": "Qazi Touqeer — artista y personalidad en redes",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"posicionesdealavescontraelchecf": {
+"id": "posicionesdealavescontraelchecf",
+"titulo": "Alavés vs Elche — alineaciones y posiciones",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"hora": {
+"id": "hora",
+"titulo": "Hora — novedades sobre el solsticio de invierno",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"marcobezzecchi": {
+"id": "marcobezzecchi",
+"titulo": "Marco Bezzecchi — piloto italiano de MotoGP",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"sonnystyles": {
+"id": "sonnystyles",
+"titulo": "Sonny Styles — jugador destacado de fútbol americano",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"rocketsvsraptors": {
+"id": "rocketsvsraptors",
+"titulo": "Rockets vs Raptors — partido de la NBA",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"deathinparadisechristmasspecial2026": {
+"id": "deathinparadisechristmasspecial2026",
+"titulo": "Death in Paradise — especial de Navidad de la serie",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"cjvanston": {
+"id": "cjvanston",
+"titulo": "C.J. Vanston — reconocido tecladista y productor",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"alnassrxalkholood": {
+"id": "alnassrxalkholood",
+"titulo": "Al-Nassr vs Al Kholood — partido de la liga saudí",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"dianamoranthospitalizada": {
+"id": "dianamoranthospitalizada",
+"titulo": "Diana Morant — ministra española hospitalizada",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"rooney": {
+"id": "rooney",
+"titulo": "Rooney — banda de rock alternativo o figura deportiva",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"broncosvsraiders": {
+"id": "broncosvsraiders",
+"titulo": "Broncos vs Raiders — encuentro de la NFL",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"steps": {
+"id": "steps",
+"titulo": "Steps — banda británica de pop",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"joesleybatista": {
+"id": "joesleybatista",
+"titulo": "Joesley Batista — empresario brasileño",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"النصر": {
+"id": "النصر",
+"titulo": "Al-Nassr — club de fútbol de Arabia Saudita",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"bowles": {
+"id": "bowles",
+"titulo": "Bowles — discusión sobre entrenadores de la NFL",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"cardinalsjets": {
+"id": "cardinalsjets",
+"titulo": "Cardinals vs Jets — partido de fútbol americano",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"anthonybarry": {
+"id": "anthonybarry",
+"titulo": "Anthony Barry — candidato a DT del Ipswich Town",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"ferroviariaxpalmeiras": {
+"id": "ferroviariaxpalmeiras",
+"titulo": "Ferroviária vs Palmeiras — fútbol femenino brasileño",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"wizardsvsnets": {
+"id": "wizardsvsnets",
+"titulo": "Wizards vs Nets — partido de básquet de la NBA",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"carlosgonzalez": {
+"id": "carlosgonzalez",
+"titulo": "Carlos González — figura pública en España",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"ramsxcowboys": {
+"id": "ramsxcowboys",
+"titulo": "Rams vs Cowboys — partidazo de la NFL",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"palaciodelamoncloa": {
+"id": "palaciodelamoncloa",
+"titulo": "Palacio de la Moncloa — sede del gobierno español",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"bijan": {
+"id": "bijan",
+"titulo": "Bijan Robinson — estrella de la NFL",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"sunsvsgrizzlies": {
+"id": "sunsvsgrizzlies",
+"titulo": "Suns vs Grizzlies — encuentro de la NBA",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"michellenunezponce": {
+"id": "michellenunezponce",
+"titulo": "Michelle Núñez Ponce — política mexicana y gestión",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"maliknabers": {
+"id": "maliknabers",
+"titulo": "Malik Nabers — receptor estrella de la NFL",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"judelaw": {
+"id": "judelaw",
+"titulo": "Jude Law — reconocido actor británico",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"depor": {
+"id": "depor",
+"titulo": "Depor — medio deportivo peruano",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"epsteinfilesdisclosure": {
+"id": "epsteinfilesdisclosure",
+"titulo": "Epstein Files — filtración de documentos y asociados",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"manubahtidao": {
+"id": "manubahtidao",
+"titulo": "Manu Bahtidão — cantante brasileña de tecnobrega",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"jermodmccoy": {
+"id": "jermodmccoy",
+"titulo": "Jermod McCoy — destacado jugador de fútbol americano",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"tezjohnson": {
+"id": "tezjohnson",
+"titulo": "Tez Johnson — atleta de fútbol americano universitario",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"pangramaidetectioninpublishing": {
+"id": "pangramaidetectioninpublishing",
+"titulo": "Pangram AI — debate sobre detección de IA en novelas",
+"tipo": "Noticia",
+"categoria": "IA y Tech",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"cowboysvsrams": {
+"id": "cowboysvsrams",
+"titulo": "Cowboys vs Rams — clásico duelo de la NFL",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"jetsvscardinals": {
+"id": "jetsvscardinals",
+"titulo": "Jets vs Cardinals — partido de la NFL",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"nfceast": {
+"id": "nfceast",
+"titulo": "NFC East — división de la NFL en tendencia",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"senatedefensebillvote": {
+"id": "senatedefensebillvote",
+"titulo": "Senate Defense Bill — votación clave en el Senado",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"amos": {
+"id": "amos",
+"titulo": "Amos — tendencia sobre figura del deporte",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"royalvarietyperformance2026": {
+"id": "royalvarietyperformance2026",
+"titulo": "Royal Variety Performance — gala benéfica británica",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"anthonyrichardson": {
+"id": "anthonyrichardson",
+"titulo": "Anthony Richardson — mariscal de campo de la NFL",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"tjwatt": {
+"id": "tjwatt",
+"titulo": "TJ Watt — estrella defensiva de la NFL",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"ديبورتيفو": {
+"id": "ديبورتيفو",
+"titulo": "Deportivo — menciones al club en redes",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"lucianopereyrasinoesmuytardeversioncumbiawezequielylaclaveunpocoderuidopinkysd": {
+"id": "lucianopereyrasinoesmuytardeversioncumbiawezequielylaclaveunpocoderuidopinkysd",
+"titulo": "Luciano Pereyra — versión cumbia con Un Poco de Ruido",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"pinkysdconmigotegustowunpocoderuidouriellozano": {
+"id": "pinkysdconmigotegustowunpocoderuidouriellozano",
+"titulo": "Pinky SD — Conmigo Te Gustó con Uriel Lozano",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"tiagopzkpielwkepersonajes": {
+"id": "tiagopzkpielwkepersonajes",
+"titulo": "Tiago PZK — Piel junto a Ke Personajes",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"cazzuconotra": {
+"id": "cazzuconotra",
+"titulo": "Cazzu — Con Otra, nuevo lanzamiento",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"luckraholaperdidawkhea": {
+"id": "luckraholaperdidawkhea",
+"titulo": "Luck Ra — Hola Perdida junto a KHEA",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"qlokuramilpreguntaswluckra": {
+"id": "qlokuramilpreguntaswluckra",
+"titulo": "Q' Lokura — Mil Preguntas junto a Luck Ra",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"tribunalconstitucionaldeespana": {
+"id": "tribunalconstitucionaldeespana",
+"titulo": "Tribunal Constitucional — decisiones clave en España",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"algolden": {
+"id": "algolden",
+"titulo": "Al Golden — entrenador de fútbol americano universitario",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"empresario": {
+"id": "empresario",
+"titulo": "Empresário — debate sobre Manuel Zau Polo",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"sunderlandxcrystalpalace": {
+"id": "sunderlandxcrystalpalace",
+"titulo": "Sunderland vs Crystal Palace — fútbol inglés",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"abdulcarter": {
+"id": "abdulcarter",
+"titulo": "Abdul Carter — destacado prospecto de la NFL",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"burela": {
+"id": "burela",
+"titulo": "Burela — operativo con planeadora en Galicia",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"cjstroud": {
+"id": "cjstroud",
+"titulo": "CJ Stroud — quarterback estrella de la NFL",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"trumpsclassifiedelectioninterferencereport": {
+"id": "trumpsclassifiedelectioninterferencereport",
+"titulo": "Trump Report — desclasificación sobre interferencia",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"uconn": {
+"id": "uconn",
+"titulo": "UConn — actualidad de los Huskies en básquet y fútbol",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"camward": {
+"id": "camward",
+"titulo": "Cam Ward — Atleta o figura destacada en tendencia",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"patricioreyysusredonditosdericotaunangelparatusoledad": {
+"id": "patricioreyysusredonditosdericotaunangelparatusoledad",
+"titulo": "Los Redondos — Un Ángel para Tu Soledad en streaming",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"malumaborrocassette": {
+"id": "malumaborrocassette",
+"titulo": "Maluma — Borro Cassette en listas de reproducción",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"princewilliamkatechristmasphotos": {
+"id": "princewilliamkatechristmasphotos",
+"titulo": "Príncipe William y Kate — Fotos navideñas reales",
+"tipo": "Estilo de vida",
+"categoria": "Cultura y Memes",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"possibleusmilitaryactioncuba": {
+"id": "possibleusmilitaryactioncuba",
+"titulo": "Cuba — Posible acción militar de EE. UU.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1797805686.4772243,
+"lite": true
+},
+"massiewontapologizetomelania": {
+"id": "massiewontapologizetomelania",
+"titulo": "Massie — Niega disculparse con Melania por dichos",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1797805686.4772243,
 "lite": true
 }
 }
