@@ -57767,11 +57767,18 @@
 },
 "majul": {
 "id": "majul",
-"titulo": "Majul — debate político y medios en Argentina",
+"titulo": "Majul — menciones al periodista en el debate público",
+"explicacion": "Se volvió tendencia a partir de entrevistas o editoriales periodísticas emitidas en su programa de televisión. No conviene para marcas debido a la fuerte polarización política asociada a su figura.",
 "tipo": "Noticia",
 "categoria": "Noticias y Política",
-"ts": 1797902898.1256993,
-"lite": true
+"hashtags": [
+"#Majul"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Periodismo político polarizante y expuesto a fuertes controversias",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
 },
 "スープの日": {
 "id": "スープの日",
@@ -62745,11 +62752,29 @@
 },
 "christmaseve": {
 "id": "christmaseve",
-"titulo": "Christmas Eve — preparativos para la Nochebuena",
+"titulo": "Christmas Eve — La víspera de Navidad y la superluna fría",
+"explicacion": "Es la conversación global por la Nochebuena sumada al fenómeno astronómico de la superluna de diciembre. Las marcas pueden sumarse con mensajes festivos, promociones de último momento o contenido nocturno especial.",
 "tipo": "Estilo de vida",
-"categoria": "Cultura y Memes",
-"ts": 1797958190.39906,
-"lite": true
+"categoria": "Otros",
+"hashtags": [
+"#ChristmasEve",
+"#Nochebuena",
+"#Superluna"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Ideal para promocionar las compras festivas de último momento y la propuesta del shopping para las fiestas."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Permite proponer recetas saludables o snacks nutritivos para la mesa de Nochebuena."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
 },
 "cyclops": {
 "id": "cyclops",
@@ -67462,11 +67487,27 @@
 },
 "lilianarodriguez": {
 "id": "lilianarodriguez",
-"titulo": "Liliana Rodríguez — figura del espectáculo",
+"titulo": "Liliana Rodríguez — cantante y figura pública en tendencia",
+"explicacion": "Liliana Rodríguez es una cantante argentina que está apareciendo en los trending de Google tras lanzar su nuevo single. Las marcas pueden aprovechar su influencia para colaboraciones de moda o belleza.",
 "tipo": "Cultura pop",
-"categoria": "Música y Entretenimiento",
-"ts": 1798020175.278232,
-"lite": true
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#LilianaRodriguez"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "su estilo musical atrae al público fashion"
+},
+{
+"cliente": "Kérastase",
+"por_que": "es referente de estilo y cuidado personal"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
 },
 "クリント・イーストウッド": {
 "id": "クリント・イーストウッド",
@@ -70999,11 +71040,20 @@
 },
 "utsa": {
 "id": "utsa",
-"titulo": "UTSA — novedades de la Universidad de Texas en San Antonio",
-"tipo": "Cultura pop",
+"titulo": "UTSA — Novedades sobre la Universidad de Texas en San Antonio",
+"explicacion": "Es tendencia en Estados Unidos por eventos académicos o de su equipo deportivo universitario. No resulta relevante para el mercado local ni para los clientes de la agencia.",
+"tipo": "Noticia",
 "categoria": "Otros",
-"ts": 1798063384.8666081,
-"lite": true
+"hashtags": [
+"#UTSA",
+"#SanAntonio",
+"#College"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
 },
 "mascarilla": {
 "id": "mascarilla",
@@ -71579,6 +71629,2250 @@
 "tipo": "Audio",
 "categoria": "Música y Entretenimiento",
 "ts": 1798063384.8666081,
+"lite": true
+},
+"coldplay": {
+"id": "coldplay",
+"titulo": "Coldplay — Su tema navideño clásico vuelve a sonar en las fiestas",
+"explicacion": "La banda británica se vuelve tendencia por estas fechas gracias al reimpulso de su canción 'Christmas Lights'. Se puede usar el audio o la temática festiva para crear reels emotivos de balance de fin de año.",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#Coldplay",
+"#ChristmasLights",
+"#Musica"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Sirve como cortina musical para repasar los mejores momentos del año en los programas."
+},
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Banda sonora perfecta para contenidos estéticos de moda y ambiente festivo en el mall."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"alberto": {
+"id": "alberto",
+"titulo": "Alberto — Menciones vinculadas a la agenda política nacional e internacional",
+"explicacion": "Es tendencia por discusiones y noticias políticas relacionadas con figuras públicas como Alberto Fernández o Núñez Feijóo. No conviene para marcas.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Politica",
+"#Actualidad"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Contenido polarizado sobre política partidaria.",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"pedrorosemblat": {
+"id": "pedrorosemblat",
+"titulo": "Pedro Rosemblat — El conductor de Gelatina genera conversación en redes",
+"explicacion": "El streamer y humorista es tendencia por sus análisis de actualidad y recortes virales en su canal. Se puede aprovechar interactuando con guiños al streaming o debates de la cultura pop argentina.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#PedroRosemblat",
+"#Gelatina",
+"#Streaming"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Figura pública fuertemente identificada con la política.",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Excelente disparador para interactuar entre canales de streaming y hacer humor de nicho."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"stanfordvsoregonstate": {
+"id": "stanfordvsoregonstate",
+"titulo": "Stanford vs Oregon State — Partido decisivo del fútbol americano colegial",
+"explicacion": "Se trata del choque deportivo universitario en Estados Unidos que genera volumen de conversación internacional. Supongo que por ser muy específico del mercado estadounidense no aporta valor comercial local.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Stanford",
+"#OregonState",
+"#NCAA"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"airforce": {
+"id": "airforce",
+"titulo": "Air Force — El equipo universitario de EE.UU. causa impacto deportivo",
+"explicacion": "Corresponde a las tendencias alrededor del partido de fútbol americano universitario de la Academia de la Fuerza Aérea estadounidense. Es un tema de nicho norteamericano que no ofrece oportunidad clara para las marcas de la agencia.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#AirForce",
+"#NCAAFootball"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"juez": {
+"id": "juez",
+"titulo": "Juez — Conversaciones entorno a fallos y novedades del sistema judicial",
+"explicacion": "La palabra cobra fuerza en redes a partir de decisiones judiciales de alto impacto mediático. No conviene para marcas.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Justicia",
+"#Actualidad"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Temática delicada ligada a causas judiciales y polémica institucional.",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"lali": {
+"id": "lali",
+"titulo": "Lali — La artista pop argentina revoluciona la conversación en redes",
+"explicacion": "Lali Espósito es tendencia recurrente por sus novedades musicales, presentaciones en vivo y declaraciones. Las marcas pueden sumarse celebrando su estilo, usando sus canciones o inspirándose en su impronta vanguardista.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#Lali",
+"#LaliEsposito",
+"#PopArgentino"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Suele quedar envuelta en cruces de debate ideológico en redes.",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Permite reaccionar a sus lanzamientos, comentarla en el stream o proponer debates en vivo."
+},
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Ideal para mostrar looks de moda inspirados en el estilo pop y urbano de la cantante."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"pasapalabra": {
+"id": "pasapalabra",
+"titulo": "#Pasapalabra — El clásico Rosco vuelve a encender a la audiencia",
+"explicacion": "El formato del programa de juegos se vuelve viral cuando hay momentos de tensión o definiciones en el Rosco. Es una excelente oportunidad para adaptar el juego con preguntas temáticas del universo de la marca.",
+"tipo": "Formato",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#Pasapalabra",
+"#ElRosco"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Entrenuts",
+"por_que": "Pueden armar un Rosco en redes para que la gente adivine ingredientes y productos saludables."
+},
+{
+"cliente": "Pasito",
+"por_que": "Ideal para hacer una trivia interactiva de lugares para caminar en CABA y regalar puntos."
+},
+{
+"cliente": "Juntala Podcast",
+"por_que": "Permite crear un juego de palabras financieras de manera didáctica y entretenida."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"daviswarren": {
+"id": "daviswarren",
+"titulo": "Davis Warren — Destacada actuación del mariscal de campo norteamericano",
+"explicacion": "Supongo que es tendencia por la actuación de este jugador de fútbol americano universitario en EE.UU. Al carecer de contexto y relevancia en Argentina, no resulta utilizable para las marcas.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#DavisWarren",
+"#CollegeFootball"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"alahlisaudialnassr": {
+"id": "alahlisaudialnassr",
+"titulo": "Al-Ahli vs Al-Nassr — Choque estelar en la liga de fútbol de Arabia",
+"explicacion": "El partido de la liga saudí genera gran atención por la presencia de estrellas globales como Cristiano Ronaldo. Las marcas pueden sumarse a la conversación en tiempo real con memes sobre jugadas destacadas.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#AlNassr",
+"#CristianoRonaldo",
+"#Futbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Sirve para reaccionar en vivo a los goles y debatir entre los conductores del stream."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"superluna": {
+"id": "superluna",
+"titulo": "Superluna — El fenómeno astronómico deslumbra en las redes",
+"explicacion": "El evento natural genera miles de fotos y comentarios por la luna llena visible en su máximo esplendor. Las marcas pueden invitar a disfrutar la noche, salir a caminar o conectar con rutinas de cuidado nocturno.",
+"tipo": "Estilo de vida",
+"categoria": "Otros",
+"hashtags": [
+"#Superluna",
+"#Astronomia",
+"#Noche"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Pasito",
+"por_que": "Perfecto para incitar a los usuarios a dar una caminata nocturna bajo la superluna y sumar pasos."
+},
+{
+"cliente": "Kérastase",
+"por_que": "Ideal para vincular el fenómeno cósmico con rutinas nocturnas de cuidado capilar y su concepto de origen."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"pedroeslibertario": {
+"id": "pedroeslibertario",
+"titulo": "#pedroeslibertario — Trending topic irónico de debate político",
+"explicacion": "Hashtag impulsado en redes con tono de chicana hacia el comunicador Pedro Rosemblat. No conviene para marcas.",
+"tipo": "Humor",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#pedroeslibertario",
+"#PoliticaArgentina"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Controversia y troleo de política partidaria.",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"10river": {
+"id": "10river",
+"titulo": "10 River — Debate futbolero por la icónica camiseta del club",
+"explicacion": "La hinchada discute en redes quién debería portar la mítica camiseta número 10 de River Plate. Es una oportunidad para marcas con tono cercano de armar encuestas o interactuar con la pasión del hincha.",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"hashtags": [
+"#RiverPlate",
+"#La10DeRiver",
+"#FutbolArgentino"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Disparador ideal para abrir mesa de debate deportivo relajado con la comunidad futbolera."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"netsspurs": {
+"id": "netsspurs",
+"titulo": "Nets vs Spurs — Enfrentamiento directo en la temporada de la NBA",
+"explicacion": "Es el cruce entre Brooklyn Nets y San Antonio Spurs en la liga de básquet norteamericana. Se puede usar en cuentas deportivas o de entretenimiento, aunque tiene una audiencia bastante específica.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NBA",
+"#Spurs",
+"#Nets"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"domado": {
+"id": "domado",
+"titulo": "Domado — meme de cosas 'domadas' en redes",
+"explicacion": "Es un formato de meme donde la gente muestra situaciones que han 'domado' o controlado, y se ha viralizado en X Argentina. Una marca puede usarlo para lanzar piezas humorísticas que conecten con la audiencia joven.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Domado"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Puede crear clips humorísticos con el meme"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"hablo": {
+"id": "hablo",
+"titulo": "Habló — declaraciones públicas o políticas en debate",
+"explicacion": "Se volvió tendencia a partir de las declaraciones recientes de una figura pública o política que encendieron la conversación. No conviene para marcas involucrarse en polémicas o internas mediáticas.",
+"tipo": "Real time",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Habló",
+"#Actualidad"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Vinculado a cruces políticos o polémicas de la agenda mediática",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"aewholidaybash": {
+"id": "aewholidaybash",
+"titulo": "AEW Holiday Bash — evento especial de lucha libre",
+"explicacion": "Es el especial navideño del show de lucha libre All Elite Wrestling que es tendencia entre los fanáticos de la disciplina. Las marcas de entretenimiento pueden aprovecharlo comentando los momentos más insólitos de la jornada.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#AEWHolidayBash",
+"#AEW",
+"#Wrestling"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Es ideal para armar clips humorísticos o debatir sobre los momentos bizarros del evento en la grilla de streaming."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"perdio": {
+"id": "perdio",
+"titulo": "Perdió — reacciones tras la derrota de un equipo o figura",
+"explicacion": "Es tendencia masiva cuando un equipo de fútbol o referente sufre un resultado adverso en una competencia. No conviene para marcas sumarse al festejo o burla para no generar rechazo en la comunidad afectada.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Perdió",
+"#Fútbol"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Suele provocar discusiones acaloradas e hinchadas enfrentadas",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"respondio": {
+"id": "respondio",
+"titulo": "Respondió — cruces y descargos en redes o televisión",
+"explicacion": "Surge como tendencia a raíz del descargo de una celebridad o dirigente ante acusaciones previas. Al ser un formato basado en el conflicto personal o político, no conviene para marcas.",
+"tipo": "Real time",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Respondió",
+"#Polémica"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Se relaciona con discusiones conflictivas y enfrentamientos mediáticos",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"roberto": {
+"id": "roberto",
+"titulo": "Roberto — menciones a personajes de la agenda pública",
+"explicacion": "Es tendencia por discusiones o memes sobre una figura pública de nombre Roberto en la televisión o política local (suposición). Al no ser un trend de consumo claro, no conviene forzar presencia de marca.",
+"tipo": "Real time",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Roberto"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Puede asociarse a controversias personales o políticas de la farándula",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"ladri": {
+"id": "ladri",
+"titulo": "Ladri — término usado para criticar o burlarse en redes",
+"explicacion": "Es tendencia por usuarios que acusan de oportunistas o estafadores a distintas personalidades de la escena mediática. Ninguna marca debería usar terminología despectiva o sumarse a escraches.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Ladri"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Uso de jerga ofensiva asociada a escraches y agresiones",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"presidente": {
+"id": "presidente",
+"titulo": "Presidente — debates sobre decisiones de gestión gubernamental",
+"explicacion": "Es tendencia debido a anuncios o novedades vinculadas a la máxima autoridad ejecutiva o institucional. Al tratarse de un tema de altísima sensibilidad partidaria, no conviene para marcas.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Presidente",
+"#Política"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Involucra debate político partidario e ideológico",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"miguelmerentiel": {
+"id": "miguelmerentiel",
+"titulo": "Miguel Merentiel — actualidad del delantero de Boca Juniors",
+"explicacion": "Es tendencia por actuaciones destacadas, goles o novedades sobre el futbolista uruguayo. Las marcas de entretenimiento o streaming pueden subirse desde el humor futbolero neutro.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Merentiel",
+"#Boca",
+"#Fútbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Permite reaccionar a sus mejores jugadas o debatir sobre el presente deportivo de Boca en vivo."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"libra": {
+"id": "libra",
+"titulo": "Libra — conversación sobre astrología y rasgos del signo",
+"explicacion": "Es tendencia por usuarios compartiendo memes y análisis sobre el signo zodiacal de Libra (suposición). Las marcas pueden usarlo para dinámicas simpáticas sobre personalidades e indecisiones típicas del signo.",
+"tipo": "Estilo de vida",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Libra",
+"#Astrología",
+"#Zodíaco"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Sirve para armar selecciones de looks o productos de belleza según el gusto estético de Libra."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Permite jugar con la indecisión de los de Libra a la hora de elegir entre sus diferentes productos."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"電撃復帰": {
+"id": "電撃復帰",
+"titulo": "電撃復帰 — retornos sorpresa en el entretenimiento japonés",
+"explicacion": "El término significa 'regreso deslumbrante' y es tendencia en Japón tras la vuelta inesperada de una celebridad a los medios (suposición). Al pertenecer a un nicho internacional específico, no conviene forzarlo en marcas locales.",
+"tipo": "Noticia",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#電撃復帰"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"festivus": {
+"id": "festivus",
+"titulo": "Festivus — la festividad alternativa nacida en Seinfeld",
+"explicacion": "Cada 23 de diciembre los fans celebran esta fecha con la tradicional sesión de 'descargo de quejas' surgida en la serie Seinfeld. Es una oportunidad excelente para que las marcas inviten a su comunidad a hacer catarsis con humor.",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Festivus",
+"#Seinfeld",
+"#FestivusForTheRestOfUs"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para abrir una sección de aire donde los oyentes manden sus quejas del año en tono cómico."
+},
+{
+"cliente": "Pasito",
+"por_que": "Se puede invitar a la comunidad a 'caminar para despejar la bronca' y sumar puntos en la app."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"gago": {
+"id": "gago",
+"titulo": "Gago — opiniones y memes sobre el director técnico",
+"explicacion": "Es tendencia constante a raíz de los planteos tácticos, decisiones o conferencias de prensa de Fernando Gago. Las marcas pueden sumarse compartiendo memes futboleros siempre que se mantenga un tono simpático.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Gago",
+"#Boca",
+"#Fútbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Da pie para debatir sobre su estilo de juego o reaccionar a sus gestos en los partidos."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"comeoverhereandkissmeonmyhotmouth": {
+"id": "comeoverhereandkissmeonmyhotmouth",
+"titulo": "Kiss Me On My Hot Mouth — audio viral de comedia absurda",
+"explicacion": "La gente usa este audio dramático y gracioso en TikTok y Reels para pedir un 'beso en la boca caliente' en situaciones ridículas. Las marcas pueden parodiarlo mostrando un amor exagerado por algún producto o beneficio.",
+"tipo": "Audio",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#KissMeOnMyHotMouth",
+"#Meme",
+"#Viral"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Entrenuts",
+"por_que": "Ideal para hacer un video humorístico de alguien declarándole su amor a un frasco de manteca de maní."
+},
+{
+"cliente": "Kérastase",
+"por_que": "Permite crear un reel cómico sobre la devoción por un tratamiento o aceite capilar de la marca."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"wuwacreator": {
+"id": "wuwacreator",
+"titulo": "Wuwacreator — reto de transformación rápida en TikTok",
+"explicacion": "Es un formato de videos cortos donde los creadores hacen cambios de look o escenario al ritmo de la canción ‘Wuwa’. Está en auge porque la gente busca contenido visualmente impactante y fácil de replicar. Una marca puede lanzar su propio challenge para mostrar productos de moda o belleza.",
+"tipo": "Formato",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#wuwacreator",
+"#challenge",
+"#trend"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Puede crear challenges de moda y accesorios"
+},
+{
+"cliente": "Luzu TV",
+"por_que": "Formato ideal para contenido de entretenimiento"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"loteriadenavidad": {
+"id": "loteriadenavidad",
+"titulo": "Lotería de Navidad — tradición de premios y buena vibra",
+"explicacion": "Se trata del sorteo de la Lotería de Navidad, que vuelve a ser tendencia en TikTok por videos de gente celebrando o mostrando sus décimos. Es popular ahora porque la temporada festiva genera expectativa y contenido emotivo. Las marcas pueden asociarse con sorteos o promociones temáticas.",
+"tipo": "Noticia",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#loteriadenavidad",
+"#navidad",
+"#sorteo"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Puede lanzar promociones de compras con décimos"
+},
+{
+"cliente": "Pasito",
+"por_que": "Gamificar pasos con premios de la lotería"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"hernancoronel": {
+"id": "hernancoronel",
+"titulo": "Hernán Coronel — figura pública en auge",
+"explicacion": "Nombre que aparece en búsquedas de Google en Argentina, probablemente relacionado con política o polémica reciente. Está en tendencia por la cobertura mediática y debates en redes. No conviene para marcas por la posible carga política.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#hernancoronel"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Asociación política/polémica",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"huyo": {
+"id": "huyo",
+"titulo": "Huyó — meme de escapada inesperada",
+"explicacion": "Frase que se viraliza en X Argentina para comentar situaciones en que alguien huye de forma cómica. Es tendencia porque la gente la usa para reaccionar a noticias o chismes. Las marcas pueden usarlo en tono humorístico para lanzar mensajes de “no te quedes atrás”.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#huyo",
+"#meme",
+"#humor"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Formato ideal para clips de humor"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"triangleofmadness": {
+"id": "triangleofmadness",
+"titulo": "Triangle of Madness — tendencia musical/viral",
+"explicacion": "Se trata de una canción o audio que se está usando en videos de TikTok y X para crear loops caóticos. Gana tracción porque su ritmo pegajoso invita a coreografías y memes. Una marca puede usar el audio para promocionar eventos o lanzar su propio contenido creativo.",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#triangleofmadness",
+"#audio",
+"#trend"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Puede incluir el audio en sus streams y promos"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"crazyiwascrazyoncetheylockedmeinaroomarubberroomarubberroomwithratsandrats": {
+"id": "crazyiwascrazyoncetheylockedmeinaroomarubberroomarubberroomwithratsandrats",
+"titulo": "Crazy? I Was Crazy Once… — formato de relato absurdo",
+"explicacion": "Meme donde usuarios cuentan historias exageradas y surrealistas, iniciando con esa frase. Está en tendencia porque genera humor inesperado y fácil de replicar. Las marcas pueden usarlo para contar anécdotas de producto de forma divertida.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#crazy",
+"#meme",
+"#humor"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Formato adaptable a sketches y clips"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"abeto": {
+"id": "abeto",
+"titulo": "Abeto — DIY de árbol de Navidad en TikTok",
+"explicacion": "Hashtag que agrupa videos de gente decorando o creando árboles de abeto caseros. La temporada navideña lo impulsa y los usuarios buscan ideas creativas. Una marca de decoración o moda puede lanzar tutoriales patrocinados.",
+"tipo": "Formato",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#abeto",
+"#navidad",
+"#DIY"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Puede promocionar productos de decoración y moda navideña"
+},
+{
+"cliente": "Luzu TV",
+"por_que": "Contenido de lifestyle para su audiencia"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"paratiiiiiiiiiiiiiiiiiii": {
+"id": "paratiiiiiiiiiiiiiiiiiii",
+"titulo": "ParaTi… — algoritmo de recomendación exagerado",
+"explicacion": "Hashtag que se usa para señalar contenidos que supuestamente están “hechos para vos”, a veces de forma irónica. Es tendencia porque los usuarios critican y celebran el algoritmo de TikTok. Las marcas pueden usarlo para personalizar mensajes y generar cercanía.",
+"tipo": "Formato",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#parati",
+"#algoritmo",
+"#trend"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Puede crear series “para ti” y reforzar engagement"
+},
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Personalizar ofertas de moda según intereses"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"brodyking": {
+"id": "brodyking",
+"titulo": "Brody King — estrella del wrestling y música",
+"explicacion": "Artista estadounidense que combina lucha libre con performances musicales, ganando notoriedad en redes. Su auge se debe a colaboraciones con músicos y videos virales. Las marcas pueden asociarse para eventos o contenido de estilo de vida.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#BrodyKing",
+"#wrestling",
+"#music"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Puede transmitir shows o entrevistas con él"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"cinemzel26": {
+"id": "cinemzel26",
+"titulo": "Cinemzel26 — creador de contenido de cine en TikTok",
+"explicacion": "Usuario que publica reseñas rápidas y memes de películas, viralizando con el número 26 como su sello. La tendencia surge por la demanda de contenido cinematográfico breve. Una marca de streaming o cine puede colaborar para promocionar estrenos.",
+"tipo": "Formato",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#cinemzel26",
+"#cine",
+"#review"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Puede crear series de reseñas con su estilo"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"2xpimpy3xbapepimpysonopp": {
+"id": "2xpimpy3xbapepimpysonopp",
+"titulo": "2X Pimpy 3X Bape — meme de moda streetwear",
+"explicacion": "Formato de meme que exagera la combinación de marcas de streetwear como Pimpy y Bape, usado para criticar el exceso de logos. Está en tendencia porque la moda urbana sigue generando debates. Las marcas pueden usarlo para lanzar colecciones limitadas o jugar con la ironía.",
+"tipo": "Humor",
+"categoria": "Belleza y Moda",
+"hashtags": [
+"#Pimpy",
+"#Bape",
+"#streetwear"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Puede promocionar marcas de moda urbana dentro del shopping"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"quinieladetucuman": {
+"id": "quinieladetucuman",
+"titulo": "Quiniela de Tucumán — Búsqueda de resultados de apuestas locales",
+"explicacion": "Es la búsqueda masiva de los extractos y números sorteados en la lotería tucumana. No conviene para marcas por estar vinculado a juegos de azar y apuestas.",
+"tipo": "Noticia",
+"categoria": "Otros",
+"hashtags": [
+"#QuinielaTucuman",
+"#Sorteos"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Relacionado con juegos de azar y apuestas",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"kingston": {
+"id": "kingston",
+"titulo": "Kingston — Tendencia en EE. UU. relacionada a la marca o ciudad",
+"explicacion": "Es tendencia en Estados Unidos, posiblemente por lanzamientos de hardware o noticias de la ciudad (suposición). Al no tener un impacto local claro, no conviene forzar una acción de marca.",
+"tipo": "Noticia",
+"categoria": "IA y Tech",
+"hashtags": [
+"#Kingston"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"moria": {
+"id": "moria",
+"titulo": "Moria — Moria Casán se vuelve viral por sus frases o apariciones",
+"explicacion": "La diva argentina volvió a ser tendencia en redes por alguna de sus icónicas declaraciones o cruces mediáticos. Es ideal para que las marcas se sumen con humor usando sus frases emblemáticas o reacciones.",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#MoriaCasan",
+"#Moria",
+"#LaOne"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para reaccionar en vivo o usar sus frases icónicas en clips de streaming."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"keyshawnhall": {
+"id": "keyshawnhall",
+"titulo": "Keyshawn Hall — Destacada actuación de la figura del básquet universitario",
+"explicacion": "Es un destacado jugador de básquet universitario de la NCAA que generó conversación por su desempeño reciente (suposición). Por ser un tema muy específico del deporte estadounidense, no resulta relevante para marcas locales.",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"hashtags": [
+"#KeyshawnHall",
+"#NCAA"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"clinteastwooddiesat96": {
+"id": "clinteastwooddiesat96",
+"titulo": "Fallecimiento de Clint Eastwood — Noticia sobre la muerte del actor",
+"explicacion": "Se viralizó la triste noticia sobre el fallecimiento del legendario actor y director Clint Eastwood a los 96 años. No conviene para marcas por tratarse de una tragedia y la muerte de una persona.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#ClintEastwood"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Fallecimiento de una persona / tragedia",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"termino": {
+"id": "termino",
+"titulo": "Terminó — Reacción viral para anunciar el fin de un evento o ciclo",
+"explicacion": "Los usuarios usan esta palabra para expresar alivio o dramatismo cuando concluye un partido, un reality o un evento. Las marcas pueden aprovecharlo con humor para anunciar el fin de una promo o el cierre de una etapa.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Termino"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Perfecto para anunciar el cierre de un programa, ciclo o sección con tono cómplice."
+},
+{
+"cliente": "Pasito",
+"por_que": "Para comunicar el fin de un desafío mensual o la entrega de un gran beneficio."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"松井新監督": {
+"id": "松井新監督",
+"titulo": "Nuevo DT Matsui — Nombramiento de director técnico en el deporte japonés",
+"explicacion": "Es tendencia global en Japón por el anuncio de un nuevo entrenador deportivo en su liga local (suposición). Carece de tracción y sentido para el mercado argentino y nuestras marcas.",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"hashtags": [
+"#BaseballJapan"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"jokepantoolannouncements": {
+"id": "jokepantoolannouncements",
+"titulo": "Memes de apps 'Pan' — Parodia colectiva a lanzamientos de startups de IA",
+"explicacion": "Los usuarios inventan nombres de startups de IA falsas usando el prefijo 'Pan' para burlarse del exceso de lanzamientos tech. Es una oportunidad divertida para que marcas con perfil educativo o financiero parodien el hype de la IA.",
+"tipo": "Humor",
+"categoria": "IA y Tech",
+"hashtags": [
+"#AITools",
+"#TechMemes"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Juntala Podcast",
+"por_que": "Sirve para armar un contenido irónico sobre en qué startups de IA conviene o no invertir."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"marinashafir": {
+"id": "marinashafir",
+"titulo": "Marina Shafir — Tendencia sobre la luchadora profesional de MMA y AEW",
+"explicacion": "La luchadora profesional de MMA y AEW generó conversación tras su última presentación en el ring (suposición). Es un contenido muy nicho que no conecta de forma directa con nuestros clientes.",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"hashtags": [
+"#MarinaShafir",
+"#AEW"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"esperanza": {
+"id": "esperanza",
+"titulo": "Esperanza — Búsqueda viral vinculada a la ciudad santafesina o evento",
+"explicacion": "Es una palabra muy buscada en Argentina, ligada a la ciudad santafesina o a expresiones sociales recientes (suposición). Al no estar claro el detonante, conviene esperar antes de usarla en comunicación.",
+"tipo": "Real time",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Esperanza"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Término ambiguo que podría estar vinculado a política o noticias sensibles",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"setonhall": {
+"id": "setonhall",
+"titulo": "Seton Hall — Conversación sobre el equipo universitario de EE. UU.",
+"explicacion": "El equipo universitario de básquet de Seton Hall se volvió tendencia tras disputar un partido decisivo en la NCAA. No representa una oportunidad clara para el público local ni para los clientes de la agencia.",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"hashtags": [
+"#SetonHall",
+"#NCAA"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"ロッキーズ": {
+"id": "ロッキーズ",
+"titulo": "Colorado Rockies — Tendencia en Japón sobre la franquicia de béisbol",
+"explicacion": "Es tendencia en Japón debido a novedades o resultados del equipo de béisbol Colorado Rockies en la MLB (suposición). No tiene relevancia cultural ni comercial para las marcas en Argentina.",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"hashtags": [
+"#Rockies",
+"#MLB"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"ancientdemonheadatheathrow": {
+"id": "ancientdemonheadatheathrow",
+"titulo": "Cabeza demoníaca en Heathrow — Hallazgo insólito de una reliquia en equipaje",
+"explicacion": "Incautaron una estatua milenaria del demonio Pazuzu valuada en 100.000 libras en el aeropuerto de Londres. Es una noticia desopilante e intrigante ideal para generar debate o contenido de entretenimiento.",
+"tipo": "Noticia",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Heathrow",
+"#Pazuzu",
+"#Curiosidades"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Un tema desopilante e ideal para debate insólito de mesa en los programas de streaming."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"spursvsnets": {
+"id": "spursvsnets",
+"titulo": "Spurs vs Nets — Partido de la NBA entre San Antonio y Brooklyn",
+"explicacion": "Se disputó un nuevo choque de la NBA entre San Antonio Spurs y Brooklyn Nets despertando el interés de los fans del básquet. Puede aprovecharse si la marca trabaja contenido vinculado al deporte o la cultura urbana.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NBA",
+"#Spurs",
+"#Nets"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"sipedro": {
+"id": "sipedro",
+"titulo": "Si Pedro — Frase y meme viral en redes sociales",
+"explicacion": "Es una frase viral que se volvió tendencia en X Argentina a partir de bromas o discusiones entre usuarios; se asume que es un chiste de nicho local. Se puede aprovechar desde el humor institucional para subirse a la conversación cotidiana de forma descontracturada.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#SiPedro",
+"#Meme",
+"#Argentina"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para meter la frase en el pase de los programas o en los zócalos de streaming."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"marido": {
+"id": "marido",
+"titulo": "Marido — Conversación humorística sobre dinámicas de pareja",
+"explicacion": "Se volvió tendencia en X Argentina por usuarios compartiendo anécdotas, quejas cómicas y memes sobre la vida en pareja. Las marcas pueden usarlo para generar encuestas o memes sobre hábitos cotidianos en convivencia.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Marido",
+"#Parejas",
+"#Humor"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Perfecto para debatir anécdotas de convivencia al aire y abrir consignas para el oyente."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Sirve para publicar memes relacionables sobre quién se come el último frasco de manteca de maní."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"1mtlepretend": {
+"id": "1mtlepretend",
+"titulo": "1M TLE PRETEND — Logro de reproducciones impulsado por fans",
+"explicacion": "Es una meta alcanzada por la comunidad de fans en redes tras superar el millón de reproducciones o interacciones en un contenido musical; se asume que es una campaña de fandom. Las marcas pueden sumarse felicitando a la comunidad o creando dinámicas con metas de reproducciones propias.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#1MTLEPRETEND",
+"#Music",
+"#Fandom"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"grumpiestcomicsopinions": {
+"id": "grumpiestcomicsopinions",
+"titulo": "Grumpiest comics opinions — Quejas y debates sobre el mundo de los cómics",
+"explicacion": "Es un formato en Bluesky donde fanáticos comparten sus opiniones más polémicas y fastidiosas sobre cómics, manga y superhéroes. Se puede adaptar el formato tipo 'opiniones impopulares' para que la audiencia exprese sus mañas sobre un producto o temática específica.",
+"tipo": "Formato",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Comics",
+"#Geek",
+"#UnpopularOpinion"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Permite trasladar el formato a la mesa del programa para hablar de gustos impopulares en la cultura pop."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"luisito": {
+"id": "luisito",
+"titulo": "Luisito — Tendencia vinculada al famoso influencer",
+"explicacion": "Se popularizó en redes argentinas por comentarios o contenido reciente sobre el streamer y creador Luisito Comunica; se asume que es una conversación de cultura pop. Una marca de viajes o streaming podría reaccionar a sus videos o citar sus frases célebres.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#Luisito",
+"#Youtube",
+"#Influencers"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Es un referente del contenido digital al que pueden reaccionar o mencionar en directo."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"hegsethleadstroopsinchristianprayer": {
+"id": "hegsethleadstroopsinchristianprayer",
+"titulo": "Hegseth leads troops in Christian prayer — Oración militar del Secretario de Defensa de EE.UU.",
+"explicacion": "El Secretario de Defensa Pete Hegseth lideró una oración cristiana con soldados en Fort Bliss, generando debate sobre la separación de Iglesia y Estado en EE.UU. No conviene para marcas por tocar temas delicados de religión y política internacional.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Hegseth",
+"#USPolitics",
+"#FortBliss"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Involucra política gubernamental estadounidense y debate religioso.",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"rocketsvs76ers": {
+"id": "rocketsvs76ers",
+"titulo": "rockets vs 76ers — Partido de la temporada regular de la NBA",
+"explicacion": "Es el enfrentamiento deportivo entre Houston Rockets y Philadelphia 76ers que generó búsquedas globales de resultados y jugadas destacadas. Se puede usar para contenidos de tiempo real en marcas vinculadas al deporte o al lifestyle saludable.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NBA",
+"#Rockets",
+"#76ers"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Pasito",
+"por_que": "Permite sumar trivias o comentarios deportivos conectándolo con la motivación de mantenerse en movimiento."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"mauriciopochettino": {
+"id": "mauriciopochettino",
+"titulo": "mauricio pochettino — Novedades sobre el director técnico argentino",
+"explicacion": "Es tendencia por declaraciones o partidos recientes del entrenador argentino al frente de la selección masculina de EE.UU. Las marcas de deportes o medios pueden sumarse compartiendo datos o frases sobre su liderazgo.",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"hashtags": [
+"#Pochettino",
+"#Futbol",
+"#Argentina"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Resulta ideal para el bloque de deportes y debates futboleros del canal."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"jazzvsknicks": {
+"id": "jazzvsknicks",
+"titulo": "jazz vs knicks — Cruce picante en la jornada de la NBA",
+"explicacion": "Tendencia por el partido entre Utah Jazz y New York Knicks, atrayendo la atención de los fanáticos del básquet en todo el mundo. Las marcas pueden hacer encuestas de predicciones o destacar el alto rendimiento físico de los deportistas.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NBA",
+"#Knicks",
+"#Jazz"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Pasito",
+"por_que": "Funciona para desafiar a la comunidad a hacer los mismos pasos que corre un jugador en un partido de NBA."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"pepito": {
+"id": "pepito",
+"titulo": "Pepito — Tendencia viral por galletitas o figura pública",
+"explicacion": "Se volvió tendencia en X Argentina, pudiendo hacer referencia a las clásicas galletitas con chips de chocolate o a un personaje famoso local; se supone que es una conversación de humor o antojos. Se puede usar para generar contenido nostálgico o chistes sobre momentos de merienda.",
+"tipo": "Humor",
+"categoria": "Comida y Bebida",
+"hashtags": [
+"#Pepito",
+"#Merienda",
+"#Argentina"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Entrenuts",
+"por_que": "Sirve para hacer una comparación divertida entre los antojos dulces tradicionales y opciones saludables."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"zachcollins": {
+"id": "zachcollins",
+"titulo": "Zach Collins — Actuación destacada del jugador de San Antonio Spurs",
+"explicacion": "Tendencia en EE.UU. debido a jugadas o estadísticas recientes del basquetbolista en la NBA. No aplica estratégicamente para marcas locales fuera del nicho de básquet estadounidense.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#ZachCollins",
+"#Spurs",
+"#NBA"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"corrio": {
+"id": "corrio",
+"titulo": "Corrió — Expresión popular en la jerga de cancha o memes",
+"explicacion": "Palabra muy usada en el folklore del fútbol argentino y en memes de X para burlarse de un rival que escapó o perdió una discusión. Una marca descontracturada puede usar el concepto 'alguien corrió' para sumarse a un meme de actualidad.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Corrio",
+"#FutbolArgentino",
+"#Memes"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Encaja perfecto con la jerga que usan los conductores al hablar de fútbol o anécdotas de la calle."
+},
+{
+"cliente": "Pasito",
+"por_que": "Permite hacer un juego de palabras literal entre el meme y la acción de salir a correr/caminar."
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"neemiasqueta": {
+"id": "neemiasqueta",
+"titulo": "Neemias Queta — Destacada labor del pívot de Boston Celtics",
+"explicacion": "Tendencia en EE.UU. por la actuación del jugador portugués de los Celtics en la jornada de la NBA. Es una temática de nicho deportivo internacional sin afinidad directa con el portfolio actual.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NeemiasQueta",
+"#Celtics",
+"#NBA"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"spacexrestrictedstarlinkinukraine": {
+"id": "spacexrestrictedstarlinkinukraine",
+"titulo": "SpaceX restricted Starlink in Ukraine — Restricciones de Starlink en zona de conflicto",
+"explicacion": "SpaceX limitó la velocidad del servicio satelital en Ucrania por el uso no autorizado de terminales en drones militares. No conviene para marcas por tratar sobre la guerra en Ucrania y geopolítica delicada.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#SpaceX",
+"#Starlink",
+"#Ukraine"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Conflicto bélico internacional y tensiones geopolíticas.",
+"encaja": [],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"cavaliersvswizards": {
+"id": "cavaliersvswizards",
+"titulo": "Cavaliers vs Wizards — partido de la NBA en vivo",
+"explicacion": "El duelo entre Cleveland y Washington genera gran expectativa en redes y conversaciones en tiempo real. Una marca puede activar promociones o contenido en vivo para conectar con fans del baloncesto.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Cavaliers",
+"#Wizards",
+"#NBA"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "ropa urbana y sneakers para fans"
+},
+{
+"cliente": "Luzu TV",
+"por_que": "transmisión y contenido deportivo"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"poinsettiabowl": {
+"id": "poinsettiabowl",
+"titulo": "Poinsettia Bowl — bowl festivo de colores rojos y verdes",
+"explicacion": "Es una tendencia gastronómica que propone bowls con ingredientes rojos y verdes inspirados en la flor de pascua, ideal para la temporada de fiestas. Las marcas pueden lanzar recetas o kits de ingredientes para que su comunidad los prepare en casa.",
+"tipo": "Consumo",
+"categoria": "Comida y Bebida",
+"hashtags": [
+"#PoinsettiaBowl",
+"#FoodTrend",
+"#Holiday"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "puede crear experiencias gastronómicas en sus eventos y atraer público foodie"
+},
+{
+"cliente": "Entrenuts",
+"por_que": "puede ofrecer versiones saludables del bowl y promocionar sus productos como base"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"timberwolvesvsbucks": {
+"id": "timberwolvesvsbucks",
+"titulo": "Timberwolves vs Bucks — hype de partido NBA con cobertura Netflix",
+"explicacion": "El enfrentamiento entre Timberwolves y Bucks se volvió trending por la cobertura de Netflix y los memes en redes, generando conversación en tiempo real. Las marcas pueden activar campañas en vivo, giveaways o contenido relacionado con el baloncesto para conectar con fans.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Timberwolves",
+"#Bucks",
+"#NBA"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "puede organizar viewing parties y eventos de marca en sus espacios"
+},
+{
+"cliente": "Luzu TV",
+"por_que": "puede difundir contenido o highlights del partido en su plataforma"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"sufieladmiradoroutnow": {
+"id": "sufieladmiradoroutnow",
+"titulo": "Su Fiel Admirador OUT NOW — lanzamiento musical argentino",
+"explicacion": "Es el nuevo single de un artista argentino que está generando mucho ruido en X Argentina, con un video que mezcla estética retro y urbano. Las marcas pueden usar la canción en campañas, patrocinar el video o crear challenges en redes.",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#SuFielAdmirador",
+"#NuevoLanzamiento",
+"#MúsicaARG"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "puede incluir el tema en su playlist y promocionar al artista"
+},
+{
+"cliente": "Alcorta Shopping",
+"por_que": "puede organizar conciertos o presentaciones en sus eventos"
+}
+],
+"ts": 1798080148.2428017,
+"lite": false
+},
+"finland": {
+"id": "finland",
+"titulo": "Finlandia — menciones y discusiones globales en redes",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"fanatico": {
+"id": "fanatico",
+"titulo": "FANÁTICO — tendencia de conversación en Argentina",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"巨人復帰": {
+"id": "巨人復帰",
+"titulo": "Gigantes — rumores o anuncios de retornos deportivos",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"departmentofseafood": {
+"id": "departmentofseafood",
+"titulo": "Department of Seafood — debate o meme sobre organismos",
+"tipo": "Cultura pop",
+"categoria": "Comida y Bebida",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"herefordchristmastractors": {
+"id": "herefordchristmastractors",
+"titulo": "Tractores navideños — desfile tradicional en Hereford",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"celticsxtrailblazers": {
+"id": "celticsxtrailblazers",
+"titulo": "Celtics vs Trail Blazers — partido de la NBA",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"wonbinatbvlgaribzero1": {
+"id": "wonbinatbvlgaribzero1",
+"titulo": "Wonbin en Bvlgari — aparición de la estrella K-Pop",
+"tipo": "Estilo de vida",
+"categoria": "Belleza y Moda",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"thundervspelicans": {
+"id": "thundervspelicans",
+"titulo": "Thunder vs Pelicans — encuentro de básquetbol en EE.UU.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"76ersxrockets": {
+"id": "76ersxrockets",
+"titulo": "76ers vs Rockets — partido destacado de la NBA",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"5sos": {
+"id": "5sos",
+"titulo": "5SOS — novedades de la banda 5 Seconds of Summer",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"starlink": {
+"id": "starlink",
+"titulo": "Starlink — actualizaciones del servicio de internet satelital",
+"tipo": "Noticia",
+"categoria": "IA y Tech",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"willriley": {
+"id": "willriley",
+"titulo": "Will Riley — desempeño de la joven promesa del básquet",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"werwulf": {
+"id": "werwulf",
+"titulo": "Werwulf — reseñas y expectativa por la nueva película",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"missa": {
+"id": "missa",
+"titulo": "Missa — búsquedas sobre ceremonias religiosas",
+"tipo": "Cultura pop",
+"categoria": "Otros",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"bronwyn": {
+"id": "bronwyn",
+"titulo": "Bronwyn — discusiones sobre personaje o figura pública",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"libertyvsnewmexico": {
+"id": "libertyvsnewmexico",
+"titulo": "Liberty vs New Mexico — partido de fútbol americano colegial",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"alahlisaudixalnassr": {
+"id": "alahlisaudixalnassr",
+"titulo": "Al-Ahli vs Al-Nassr — partidazo de la liga saudí",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"スガコバ": {
+"id": "スガコバ",
+"titulo": "SugaKoba — tendencia de parejas o duplas en Japón",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"bilal": {
+"id": "bilal",
+"titulo": "Bilal — menciones al talentoso cantante de R&B",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"jorditurull": {
+"id": "jorditurull",
+"titulo": "Jordi Turull — declaraciones del político catalán",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"maleducado": {
+"id": "maleducado",
+"titulo": "Maleducado — debate y menciones en redes en Argentina",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"armedforcesbowl": {
+"id": "armedforcesbowl",
+"titulo": "Armed Forces Bowl — emociones del tazón universitario",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"hornetsvsmagic": {
+"id": "hornetsvsmagic",
+"titulo": "Hornets vs Magic — duelo de la NBA en la noche",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"russellhoult": {
+"id": "russellhoult",
+"titulo": "Russell Hoult — noticias sobre el exarquero inglés",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"nasceuofilhodasabrinasato": {
+"id": "nasceuofilhodasabrinasato",
+"titulo": "Nació el hijo de Sabrina Sato — gran noticia de farándula",
+"tipo": "Noticia",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"netsxspurs": {
+"id": "netsxspurs",
+"titulo": "Nets vs Spurs — partido de la temporada regular de la NBA",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"enzodiaz": {
+"id": "enzodiaz",
+"titulo": "Enzo Díaz — novedades sobre el jugador del fútbol argentino",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"ポケモンと一緒": {
+"id": "ポケモンと一緒",
+"titulo": "Con Pokémon — contenido nostálgico y fan art en Japón",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"pacersvssuns": {
+"id": "pacersvssuns",
+"titulo": "Pacers vs Suns — partidazo de la NBA",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"homelessness": {
+"id": "homelessness",
+"titulo": "Personas sin hogar — debate social en el Reino Unido",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"fimdeanofrifas": {
+"id": "fimdeanofrifas",
+"titulo": "Sorteos de fin de año — movida comercial en TikTok",
+"tipo": "Consumo",
+"categoria": "Consumo y Productos",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"edilene silvanamoradaderobertocarlos": {
+"id": "edilene silvanamoradaderobertocarlos",
+"titulo": "Edilene Silva — la nueva novia del cantante Roberto Carlos",
+"tipo": "Noticia",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"celticstrailblazers": {
+"id": "celticstrailblazers",
+"titulo": "Celtics vs Trail Blazers — cruce de la NBA",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"juezcalama": {
+"id": "juezcalama",
+"titulo": "Juez Calama — resoluciones y actualidad judicial en España",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"bienpedro": {
+"id": "bienpedro",
+"titulo": "Bien Pedro — tendencia viral en redes en Argentina",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"メリクリー": {
+"id": "メリクリー",
+"titulo": "MeriKuri — festejos y saludos anticipados de Navidad",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"actorclinteastwooddied": {
+"id": "actorclinteastwooddied",
+"titulo": "Clint Eastwood — rumores y verificaciones sobre el actor",
+"tipo": "Noticia",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"lakersnuggets": {
+"id": "lakersnuggets",
+"titulo": "Lakers vs Nuggets — clásico moderno de la NBA",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"gabrielrufian": {
+"id": "gabrielrufian",
+"titulo": "Gabriel Rufián — declaraciones políticas en el Congreso",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"netsvsspurs": {
+"id": "netsvsspurs",
+"titulo": "Nets vs Spurs — duelo interconferencia de la NBA",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"br070": {
+"id": "br070",
+"titulo": "BR-070 — estado del tráfico y alertas viales en Brasil",
+"tipo": "Noticia",
+"categoria": "Otros",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"76ersrockets": {
+"id": "76ersrockets",
+"titulo": "76ers vs Rockets — enfrentamiento de la liga de básquet",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"mcdonnelldouglasfa18hornet": {
+"id": "mcdonnelldouglasfa18hornet",
+"titulo": "F/A-18 Hornet — interés militar y aeronáutico en Finlandia",
+"tipo": "Noticia",
+"categoria": "IA y Tech",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"voyager1": {
+"id": "voyager1",
+"titulo": "Voyager 1 — nuevos descubrimientos de la histórica sonda",
+"tipo": "Noticia",
+"categoria": "IA y Tech",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"크리스마스이  브": {
+"id": "크리스마스이  브",
+"titulo": "Nochebuena — preparativos y festejos navideños globales",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"サンタクロース": {
+"id": "サンタクロース",
+"titulo": "Santa Claus — la ilusión navideña en tendencia",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"ludort": {
+"id": "ludort",
+"titulo": "Lu Dort — jugadas destacadas del alero en la NBA",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"muereluchadoracentellaaccidente": {
+"id": "muereluchadoracentellaaccidente",
+"titulo": "Trágica muerte de la luchadora Centella en accidente",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"primerib": {
+"id": "primerib",
+"titulo": "Prime Rib — recetas y antojos de corte vacuno premium",
+"tipo": "Estilo de vida",
+"categoria": "Comida y Bebida",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"tornadowarningsinsouthgeorgia": {
+"id": "tornadowarningsinsouthgeorgia",
+"titulo": "Alertas de tornado — tormentas severas en Georgia, EE.UU.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"christmasdogfostershelterplea": {
+"id": "christmasdogfostershelterplea",
+"titulo": "Adopción temporal navideña — campaña para refugios de animales",
+"tipo": "Cultura pop",
+"categoria": "Otros",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"lottoresultsnationallotteryresults": {
+"id": "lottoresultsnationallotteryresults",
+"titulo": "Resultados de la Lotería — números ganadores del sorteo",
+"tipo": "Noticia",
+"categoria": "Consumo y Productos",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"martahazas": {
+"id": "martahazas",
+"titulo": "Marta Hazas — proyectos y apariciones de la actriz española",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"ドスパラ": {
+"id": "ドスパラ",
+"titulo": "Dospara — ofertas de hardware y gaming en Japón",
+"tipo": "Consumo",
+"categoria": "IA y Tech",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"marquette": {
+"id": "marquette",
+"titulo": "Marquette — actualidad del equipo universitario de básquet",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"liverpoolcouncilchristmasmarketguidance": {
+"id": "liverpoolcouncilchristmasmarketguidance",
+"titulo": "Mercado navideño de Liverpool — nuevas normas del municipio",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"クリぼっち": {
+"id": "クリぼっち",
+"titulo": "Kuribocchi — pasar la Navidad en solitario en Japón",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"tylerrobinson": {
+"id": "tylerrobinson",
+"titulo": "Tyler Robinson — actualizaciones sobre el caso judicial",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"重大コンプラ違反": {
+"id": "重大コンプラ違反",
+"titulo": "Infracción de cumplimiento — escándalo corporativo en Japón",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"venmo": {
+"id": "venmo",
+"titulo": "Venmo — problemas técnicos y pagos digitales en EE.UU.",
+"tipo": "Consumo",
+"categoria": "IA y Tech",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"mlbclaimslossesinlettertocongress": {
+"id": "mlbclaimslossesinlettertocongress",
+"titulo": "MLB — pérdidas reportadas al congreso",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"倉科カナさん": {
+"id": "倉科カナさん",
+"titulo": "Kana Kurashina — tendencia sobre la actriz japonesa",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"在日ファンク": {
+"id": "在日ファンク",
+"titulo": "Zainichi Funk — banda japonesa en tendencia",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"chickfila": {
+"id": "chickfila",
+"titulo": "Chick-fil-A — novedades de la cadena",
+"tipo": "Consumo",
+"categoria": "Comida y Bebida",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"ignore": {
+"id": "ignore",
+"titulo": "Ignore — debate y conversación en redes",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"mejorroscondesupermercado": {
+"id": "mejorroscondesupermercado",
+"titulo": "Mejor roscón de supermercado — debate navideño",
+"tipo": "Cultura pop",
+"categoria": "Comida y Bebida",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"hornertoferrari": {
+"id": "hornertoferrari",
+"titulo": "Horner a Ferrari — rumores en la Fórmula 1",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"thekla": {
+"id": "thekla",
+"titulo": "Thekla — debate o evento cultural",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"giang": {
+"id": "giang",
+"titulo": "Giáng — festividades y menciones",
+"tipo": "Cultura pop",
+"categoria": "Otros",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"zefelipe": {
+"id": "zefelipe",
+"titulo": "Zé Felipe — novedades del cantante brasileño",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"phantomarcade": {
+"id": "phantomarcade",
+"titulo": "Phantom Arcade — desarrollador y arte de videojuegos",
+"tipo": "Cultura pop",
+"categoria": "IA y Tech",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"ewanmcgregor": {
+"id": "ewanmcgregor",
+"titulo": "Ewan McGregor — novedades del actor",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"owenmccown": {
+"id": "owenmccown",
+"titulo": "Owen McCown — actualidad del mariscal de campo",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"steamgiveawayendingdecember24": {
+"id": "steamgiveawayendingdecember24",
+"titulo": "Sorteo de Steam — cierre de regalos navideños",
+"tipo": "Consumo",
+"categoria": "IA y Tech",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"prision": {
+"id": "prision",
+"titulo": "Prisión — temas judiciales y policiales",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"めりくりいぶ": {
+"id": "めりくりいぶ",
+"titulo": "Feliz Nochebuena — saludos festivos en Japón",
+"tipo": "Cultura pop",
+"categoria": "Otros",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"holidaybaking": {
+"id": "holidaybaking",
+"titulo": "Repostería navideña — recetas y dulces caseros",
+"tipo": "Estilo de vida",
+"categoria": "Comida y Bebida",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"chinacoronavirusmers": {
+"id": "chinacoronavirusmers",
+"titulo": "Coronavirus MERS en China — alerta sanitaria",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"性的行為と動画撮影": {
+"id": "性的行為と動画撮影",
+"titulo": "Actos sexuales y grabación — debate legal",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"manfred": {
+"id": "manfred",
+"titulo": "Manfred — menciones sobre el comisionado de la MLB",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"game": {
+"id": "game",
+"titulo": "Game — lanzamientos y tendencias en videojuegos",
+"tipo": "Consumo",
+"categoria": "IA y Tech",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"indenavarrette": {
+"id": "indenavarrette",
+"titulo": "Inde Navarrette — novedades de la actriz",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"furto": {
+"id": "furto",
+"titulo": "Furto — noticias sobre robos y seguridad",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"bitnoticias": {
+"id": "bitnoticias",
+"titulo": "Bitnotícias — portal de noticias y actualidad",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"genesis": {
+"id": "genesis",
+"titulo": "Génesis — debate cultural y religioso",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"pulte": {
+"id": "pulte",
+"titulo": "Pulte — donaciones y filantropía en redes",
+"tipo": "Cultura pop",
+"categoria": "Consumo y Productos",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"farmbillandsnapcuts": {
+"id": "farmbillandsnapcuts",
+"titulo": "Farm Bill y recortes SNAP — debate legislativo",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"lucescamaraaaronxvix": {
+"id": "lucescamaraaaronxvix",
+"titulo": "Luces Cámara Aarón — tendencia de streaming",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"longevidad": {
+"id": "longevidad",
+"titulo": "Longevidad — hábitos para una vida saludable",
+"tipo": "Estilo de vida",
+"categoria": "Bienestar y Fitness",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"2026farmbill": {
+"id": "2026farmbill",
+"titulo": "Ley Agrícola 2026 — debate político en EE. UU.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"olympiacosaek": {
+"id": "olympiacosaek",
+"titulo": "Olympiacos vs AEK — partido de fútbol",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"alahlivsalnassr": {
+"id": "alahlivsalnassr",
+"titulo": "Al Ahli vs Al Nassr — encuentro de la liga saudí",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"bandaiddotheyknowitschristmas1984version": {
+"id": "bandaiddotheyknowitschristmas1984version",
+"titulo": "Band Aid — clásico navideño de 1984 en streaming",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"gpro": {
+"id": "gpro",
+"titulo": "GoPro — movimientos bursátiles de la acción",
+"tipo": "Consumo",
+"categoria": "Consumo y Productos",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"kellyholmes": {
+"id": "kellyholmes",
+"titulo": "Kelly Holmes — actualidad de la atleta británica",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"lotofacil3862": {
+"id": "lotofacil3862",
+"titulo": "Lotofácil 3862 — resultados de la lotería brasileña",
+"tipo": "Consumo",
+"categoria": "Consumo y Productos",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"trumpdoubtsredcrosssale": {
+"id": "trumpdoubtsredcrosssale",
+"titulo": "Trump duda sobre venta de la Cruz Roja",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"schumerontrumpscotuspicks": {
+"id": "schumerontrumpscotuspicks",
+"titulo": "Schumer sobre nominaciones judiciales de Trump",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
+"lite": true
+},
+"somalirefugeeremovalcourtcase": {
+"id": "somalirefugeeremovalcourtcase",
+"titulo": "Juicio por deportación de refugiados somalíes",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798080148.2428017,
 "lite": true
 }
 }
