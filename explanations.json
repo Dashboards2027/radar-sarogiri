@@ -5313,20 +5313,11 @@
 },
 "sasuke": {
 "id": "sasuke",
-"titulo": "Sasuke — Edits nostálgicos y tendencias del coprotagonista de Naruto",
-"explicacion": "El personaje de animé es tendencia recurrente en TikTok mediante trends de cosplay, clips de peleas y memes de estética emo. Su nicho es muy particular y no tiene una bajada orgánica para marcas de consumo masivo o premium.",
+"titulo": "Sasuke-kun — cultura anime y entretenimiento",
 "tipo": "Cultura pop",
 "categoria": "Música y Entretenimiento",
-"hashtags": [
-"Sasuke",
-"Naruto",
-"AnimeTok"
-],
-"riesgo": "bajo",
-"riesgo_motivo": "",
-"encaja": [],
-"ts": 1797383754.9812944,
-"lite": false
+"ts": 1798134513.426927,
+"lite": true
 },
 "mastantuono": {
 "id": "mastantuono",
@@ -9234,11 +9225,20 @@
 },
 "demar": {
 "id": "demar",
-"titulo": "DeMar — Actualidad y jugadas del basquetbolista en la NBA",
-"tipo": "Noticia",
+"titulo": "Demar — Conversación en EE. UU. sobre el basquetbolista DeMar DeRozan",
+"explicacion": "El escolta de la NBA es tendencia tras una jugada decisiva o partido destacado en la liga de básquet norteamericana. No ofrece una oportunidad de contenido relevante para el perfil de nuestros clientes en Argentina.",
+"tipo": "Real time",
 "categoria": "Deportes",
-"ts": 1797424094.3556564,
-"lite": true
+"hashtags": [
+"#Demar",
+"#NBA",
+"#Basketball"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
 },
 "miami": {
 "id": "miami",
@@ -12273,11 +12273,25 @@
 },
 "ferrantorres": {
 "id": "ferrantorres",
-"titulo": "Ferran Torres — actualidad del delantero del FC Barcelona",
+"titulo": "Ferran Torres — Tendencia por su rendimiento y goles en el fútbol español",
+"explicacion": "El delantero del FC Barcelona está en boca de todos tras una actuación destacada en la cancha. Las marcas de entretenimiento o deportes pueden reaccionar en tiempo real al rendimiento del jugador.",
 "tipo": "Real time",
 "categoria": "Deportes",
-"ts": 1797457694.896014,
-"lite": true
+"hashtags": [
+"#FerranTorres",
+"#FCBarcelona",
+"#Futbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Perfecto para reaccionar en vivo a las jugadas y memes del partido en la mesa de deportes."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
 },
 "southalabama": {
 "id": "southalabama",
@@ -49606,11 +49620,25 @@
 },
 "moneda": {
 "id": "moneda",
-"titulo": "Moneda — debate económico y financiero actual",
+"titulo": "moneda — Búsquedas por el lanzamiento de una moneda conmemorativa",
+"explicacion": "Es la curiosidad del público ante la emisión de una nueva pieza de colección por parte del Banco Central. Un contenido de finanzas puede aprovecharlo para explicar el valor simbólico vs. el valor real del dinero y la inflación.",
 "tipo": "Noticia",
-"categoria": "Noticias y Política",
-"ts": 1797818874.0349581,
-"lite": true
+"categoria": "Consumo y Productos",
+"hashtags": [
+"#Moneda",
+"#Economia",
+"#Finanzas"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Juntala Podcast",
+"por_que": "Ideal para hacer un video corto explicando el valor de los bienes de colección vs. el valor real de la moneda."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
 },
 "mylesgarrett": {
 "id": "mylesgarrett",
@@ -52884,11 +52912,20 @@
 },
 "ondadefrio": {
 "id": "ondadefrio",
-"titulo": "Onda de frio — Alerta meteorológica por descenso de temperatura",
-"tipo": "Noticia",
-"categoria": "Noticias y Política",
-"ts": 1797879698.1640496,
-"lite": true
+"titulo": "Onda de frío — Alertas por frentes fríos inusuales en la región",
+"explicacion": "La conversación en Brasil gira en torno a alertas meteorológicas por descensos abruptos de temperatura. No conviene para marcas locales al tratarse de un parte climático puntual que no afecta directamente a nuestro país.",
+"tipo": "Real time",
+"categoria": "Otros",
+"hashtags": [
+"#OndaDeFrio",
+"#Clima",
+"#Invierno"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
 },
 "alittihadjeddah": {
 "id": "alittihadjeddah",
@@ -62623,11 +62660,25 @@
 },
 "borjaalonso": {
 "id": "borjaalonso",
-"titulo": "Borja Alonso — búsqueda sobre el ex Míster España",
+"titulo": "Borja Alonso — Tendencia mediática y conversación en redes de España",
+"explicacion": "Es tendencia en España por su reciente exposición en medios y la reacción de la audiencia online. Una marca puede sumarse con memes livianos o comentarios sobre el suceso viral. (Deducido de las fuentes).",
 "tipo": "Cultura pop",
-"categoria": "Otros",
-"ts": 1797976928.6561313,
-"lite": true
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#BorjaAlonso",
+"#Virales",
+"#Tendencias"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Para repasar personajes virales y momentos desopilantes de la televisión internacional."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
 },
 "wrestlerthtsparkedwrestlingfandom": {
 "id": "wrestlerthtsparkedwrestlingfandom",
@@ -63672,11 +63723,29 @@
 },
 "heroeovillano": {
 "id": "heroeovillano",
-"titulo": "#HéroeoVillano — debate en tendencia de TikTok",
-"tipo": "Cultura pop",
+"titulo": "#héroeovillano? — Trend de TikTok para debatir actitudes cotidianas",
+"explicacion": "Es un formato viral de TikTok donde la gente expone anécdotas o dilemas cotidianos para que la comunidad decida de qué lado están. Una marca puede sumarse con humor planteando debates sobre pequeños hábitos o mañas de consumo.",
+"tipo": "Formato",
 "categoria": "Cultura y Memes",
-"ts": 1797992627.1575856,
-"lite": true
+"hashtags": [
+"#heroeovillano",
+"#TikTokTrend",
+"#Humor"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Permite que los programas debatan al aire con la comunidad dilemas graciosos del staff o de los oyentes."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Sirve para jugar en reels preguntando si bajonearse la pasta de maní a cucharadas de noche te hace héroe o villano."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
 },
 "unsafesquishytoysuk": {
 "id": "unsafesquishytoysuk",
@@ -66734,11 +66803,29 @@
 },
 "24dediciembre": {
 "id": "24dediciembre",
-"titulo": "24 de diciembre — Horarios de supermercados",
-"tipo": "Consumo",
-"categoria": "Consumo y Productos",
-"ts": 1798046459.2363935,
-"lite": true
+"titulo": "24 de diciembre — Consultas sobre preparativos, clima y compras festivas",
+"explicacion": "Es la búsqueda masiva de las personas resolviendo compras de último momento, organizando la cena y chequeando el clima para Nochebuena. Las marcas pueden generar contenidos útiles como guías de regalos express o propuestas gastronómicas para la mesa.",
+"tipo": "Real time",
+"categoria": "Estilo de vida",
+"hashtags": [
+"#24DeDiciembre",
+"#Nochebuena",
+"#Navidad"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Perfecto para comunicar horarios especiales de compras navideñas de último momento y propuestas gastronómicas."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Excelente para publicar ideas de picadas y postres saludables para sumar a la mesa de Nochebuena."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
 },
 "roscondereyes": {
 "id": "roscondereyes",
@@ -66814,11 +66901,29 @@
 },
 "musician": {
 "id": "musician",
-"titulo": "Musician — Búsqueda sobre músicos",
-"tipo": "Cultura pop",
+"titulo": "musician — tendencia sobre artistas y música emergente",
+"explicacion": "Google muestra un aumento de búsquedas relacionadas con músicos, indicando interés en descubrir nuevos talentos. Las marcas de entretenimiento pueden patrocinar playlists o crear contenido con artistas para ganar visibilidad.",
+"tipo": "Audio",
 "categoria": "Música y Entretenimiento",
-"ts": 1798046459.2363935,
-"lite": true
+"hashtags": [
+"#Musician",
+"#NewMusic",
+"#Streaming"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Patrocinar streams y eventos con músicos emergentes"
+},
+{
+"cliente": "Kérastase",
+"por_que": "Colaborar con artistas para experiencias de belleza y música"
+}
+],
+"ts": 1798134513.426927,
+"lite": false
 },
 "milliondollarbaby": {
 "id": "milliondollarbaby",
@@ -68166,11 +68271,20 @@
 },
 "tankbigsby": {
 "id": "tankbigsby",
-"titulo": "Tank Bigsby — desempeño del corredor de la NFL",
-"tipo": "Cultura pop",
+"titulo": "Tank Bigsby — Rendimiento del corredor de la NFL en la fecha navideña",
+"explicacion": "El jugador de los Jacksonville Jaguars generó impacto en redes tras su actuación en la jornada especial de fútbol americano disputada en Navidad. No conviene para marcas locales ya que el interés se limita a los fanáticos de la NFL en Estados Unidos.",
+"tipo": "Real time",
 "categoria": "Deportes",
-"ts": 1798063384.8666081,
-"lite": true
+"hashtags": [
+"#TankBigsby",
+"#NFL",
+"#Jaguars"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
 },
 "lottoresults": {
 "id": "lottoresults",
@@ -71010,11 +71124,33 @@
 },
 "holidaybaking": {
 "id": "holidaybaking",
-"titulo": "Repostería navideña — recetas y dulces caseros",
-"tipo": "Estilo de vida",
+"titulo": "Holiday baking — usuarios comparten recetas y resultados de repostería navideña",
+"explicacion": "En Bluesky y otras redes, la gente publica fotos y videos de galletas, tartas y panes de temporada, mostrando aciertos y errores. Marcas de alimentos pueden presentar sus productos como ingredientes estrella o lanzar retos de cocina.",
+"tipo": "Consumo",
 "categoria": "Comida y Bebida",
-"ts": 1798080148.2428017,
-"lite": true
+"hashtags": [
+"#HolidayBaking",
+"#ReposteríaNavideña",
+"#Foodie"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Entrenuts",
+"por_que": "Mostrar sus productos como ingredientes saludables en recetas navideñas"
+},
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Promover su oferta gastronómica durante la temporada"
+},
+{
+"cliente": "Pasito",
+"por_que": "Premiar pasos al hornear con puntos"
+}
+],
+"ts": 1798134513.426927,
+"lite": false
 },
 "chinacoronavirusmers": {
 "id": "chinacoronavirusmers",
@@ -72576,19 +72712,55 @@
 },
 "novelli": {
 "id": "novelli",
-"titulo": "Novelli — Tendencia en redes sociales",
-"tipo": "Cultura pop",
-"categoria": "Cultura y Memes",
-"ts": 1798107987.369248,
-"lite": true
+"titulo": "Novelli — Polémicas arbitrales de Lucas Novelli en el fútbol argentino",
+"explicacion": "El árbitro argentino es tendencia por fallos polémicos y reclamos en partidos del fútbol local. Puede aprovecharse desde el streaming para hacer catarsis futbolera con humor, cuidando de no quedar pegado a quejas partidarias.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Novelli",
+"#FutbolArgentino",
+"#AFA"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Genera hostilidad entre hinchadas y sospechas de corrupción arbitral.",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Permite que los programas con perfil futbolero hagan humor y debatan la bronca de los hinchas con el arbitraje."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
 },
 "felicesfiestas": {
 "id": "felicesfiestas",
-"titulo": "Felices Fiestas — Saludos por Navidad",
-"tipo": "Estilo de vida",
+"titulo": "Felices Fiestas — Mensajes de fin de año que copan la conversación digital",
+"explicacion": "El saludo clásico se viraliza por el cierre de ciclo anual y la reunión de familias y amigos alrededor de la mesa. Resulta perfecto para que las marcas cierren el año destacando sus valores de comunidad y proyectando el futuro.",
+"tipo": "Real time",
 "categoria": "Cultura y Memes",
-"ts": 1798107987.369248,
-"lite": true
+"hashtags": [
+"#FelicesFiestas",
+"#Navidad",
+"#FinDeAño"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Permite transmitir el espíritu festivo desde su propuesta de moda, gastronomía y experiencias de lujo."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Para proponer un brindis saludable que cierre un año de hábitos conscientes y nutrición real."
+},
+{
+"cliente": "Pasito",
+"por_que": "Para alentar a la comunidad a celebrar en movimiento y agradecer los pasos compartidos en CABA."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
 },
 "beliemasdigopay": {
 "id": "beliemasdigopay",
@@ -72656,11 +72828,29 @@
 },
 "santaclaus": {
 "id": "santaclaus",
-"titulo": "Santa Claus — Ícono de la temporada navideña",
-"tipo": "Cultura pop",
+"titulo": "Santa Claus — Seguimiento global de la entrega de regalos en Nochebuena",
+"explicacion": "La gente está pendiente del clásico recorrido de Santa y compartiendo el entusiasmo infantil en la previa de Nochebuena. Las marcas pueden sumarse con contenidos festivos de último minuto o promociones express de regalos.",
+"tipo": "Real time",
 "categoria": "Cultura y Memes",
-"ts": 1798107987.369248,
-"lite": true
+"hashtags": [
+"#SantaClaus",
+"#SantaTracker",
+"#Navidad"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Permite posicionar al shopping como el aliado definitivo para encontrar los regalos de Papá Noel a tiempo."
+},
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para hacer segmentos divertidos en vivo siguiendo el recorrido y recordando anécdotas de la infancia."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
 },
 "scotteastwood": {
 "id": "scotteastwood",
@@ -72712,11 +72902,20 @@
 },
 "ffgip": {
 "id": "ffgip",
-"titulo": "#ffgip — Tendencia viral en TikTok",
+"titulo": "#ffgip — Trend y clips de la comunidad gamer de Free Fire",
+"explicacion": "Se trata de un hashtag de TikTok donde jugadores de Free Fire comparten jugadas destacadas y clips competitivos. Es un nicho específico de videojuegos mobile que no cruza con los territorios de nuestras marcas.",
 "tipo": "Cultura pop",
 "categoria": "Cultura y Memes",
-"ts": 1798107987.369248,
-"lite": true
+"hashtags": [
+"#ffgip",
+"#FreeFire",
+"#Gaming"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
 },
 "americavsvenados": {
 "id": "americavsvenados",
@@ -72944,11 +73143,29 @@
 },
 "joyeuxnoel": {
 "id": "joyeuxnoel",
-"titulo": "Joyeux Noël — Saludo navideño francés",
-"tipo": "Estilo de vida",
+"titulo": "Joyeux Noël — Saludos globales y espíritu festivo por Nochebuena",
+"explicacion": "Es el tradicional saludo navideño en francés que se viraliza mundialmente en vísperas de Nochebuena. Una marca puede sumarse para enviar buenos deseos de fin de año con un tono estético, cálido o sofisticado.",
+"tipo": "Real time",
 "categoria": "Cultura y Memes",
-"ts": 1798107987.369248,
-"lite": true
+"hashtags": [
+"#JoyeuxNoel",
+"#Navidad",
+"#Fiestas"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Ideal para cerrar la campaña de compras de las Fiestas con un saludo elegante y aspiracional para sus clientes."
+},
+{
+"cliente": "Kérastase",
+"por_que": "Acompaña un mensaje de celebración y lujo para regalar rutinas de cuidado capilar premium."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
 },
 "川田さん": {
 "id": "川田さん",
@@ -73372,6 +73589,2445 @@
 "tipo": "Real time",
 "categoria": "Noticias y Política",
 "ts": 1798107987.369248,
+"lite": true
+},
+"leeknowtracklistforknow": {
+"id": "leeknowtracklistforknow",
+"titulo": "Lee Know Tracklist — Lanzamiento de canciones del debut solista del idol",
+"explicacion": "El fandom de K-pop volvió tendencia la revelación del listado de temas para el nuevo proyecto solista de Lee Know. Una marca de streaming o entretenimiento puede capitalizarlo interactuando con la comunidad Stay que está hiperactiva.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#LeeKnow",
+"#TracklistForKnow",
+"#StrayKids"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Sirve para sumar guiños al fandom K-pop en redes y debatir el lanzamiento en sus programas juveniles."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"grinch": {
+"id": "grinch",
+"titulo": "Grinch — Memes y quejas divertidas de quienes rechazan los festejos",
+"explicacion": "El personaje se vuelve protagonista en redes gracias a quienes hacen catarsis con humor sobre el estrés navideño y las reuniones familiares. Las marcas pueden apelar a la complicidad y al humor autoconsciente para empatizar con los menos festivos.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Grinch",
+"#AntiNavidad",
+"#Navidad"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Da pie a debates descontracturados al aire sobre las cosas insoportables de las reuniones familiares de fin de año."
+},
+{
+"cliente": "Pasito",
+"por_que": "Permite proponer salir a caminar como la excusa perfecta para escapar del caos de la cena navideña."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"masterclass": {
+"id": "masterclass",
+"titulo": "Masterclass — Expresión viral para elogiar actuaciones sobresalientes",
+"explicacion": "Los usuarios en redes usan el término con tono de admiración o meme para destacar cuando alguien se lució totalmente en un evento o disciplina. Una marca puede sumarse usándolo en clave irónica o para ponderar un producto estrella que nunca falla.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Masterclass",
+"#Cine",
+"#Tendencia"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Es un modismo natural para los conductores al reaccionar a momentos épicos de sus invitados o del streaming."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Permite armar un reel presentando una receta o snack saludable como una 'verdadera masterclass'."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"leeknowsolodebut": {
+"id": "leeknowsolodebut",
+"titulo": "#LeeKnowSoloDebut — Festejo por el debut individual del cantante",
+"explicacion": "El anuncio del debut individual de Lee Know, integrante de Stray Kids, desató una ola de interacciones de fans celebrando el hito. Las marcas de entretenimiento pueden aprovechar la enorme tracción de la comunidad para ganar alcance en X.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#LeeKnowSoloDebut",
+"#LeeKnow",
+"#StrayKids"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Permite conectar orgánicamente con el público joven incluyendo la noticia en su agenda pop."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"straykids": {
+"id": "straykids",
+"titulo": "Stray Kids — La banda surcoreana marca agenda entre el público joven",
+"explicacion": "El grupo de K-pop es tendencia continua en Argentina impulsado por sus lanzamientos, novedades de sus miembros y un fandom muy participativo. Es una gran oportunidad para marcas juveniles que quieran generar simpatía mediante guiños a la cultura pop asiática.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#StrayKids",
+"#SKZ",
+"#Stay"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Permite sumar tracks de la banda a la musicalización de los programas y armar interacción con las oyentes 'Stay'."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"jesus": {
+"id": "jesus",
+"titulo": "Jesús — Menciones sobre el sentido religioso tradicional de la Navidad",
+"explicacion": "El nombre es tendencia en vísperas de Nochebuena por quienes recuerdan el significado litúrgico del nacimiento cristiano. No conviene para marcas comerciales, ya que involucrarse en aspectos religiosos puede polarizar o generar rechazo en la audiencia.",
+"tipo": "Real time",
+"categoria": "Otros",
+"hashtags": [
+"#Jesús",
+"#Navidad",
+"#Nochebuena"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Contenido de índole religiosa sensible que puede leerse como oportunismo comercial.",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"navidad2026": {
+"id": "navidad2026",
+"titulo": "#Navidad2026 — Deseos, preparativos y postales de la Nochebuena",
+"explicacion": "La conversación social está repleta de saludos, mesas servidas y balances emocionales en torno a la celebración navideña. Es el momento clave para que las marcas emitan mensajes de agradecimiento y conecten desde la cercanía afectiva.",
+"tipo": "Real time",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Navidad2026",
+"#FelizNavidad",
+"#Nochebuena"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Ideal para compartir un saludo refinado y celebrar la moda de las fiestas junto a su comunidad."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Sirve para mostrar opciones de mesa dulce saludable con manteca de maní y frutos secos."
+},
+{
+"cliente": "Kérastase",
+"por_que": "Ocasión perfecta para desear felices fiestas asociando el festejo al cuidado personal y la elegancia."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"papanoel": {
+"id": "papanoel",
+"titulo": "Papá Noel — Búsqueda de regalos y tracking de su llegada a los hogares",
+"explicacion": "Los usuarios comparten memes, preguntas sobre regalos de última hora y la ilusión de los chicos al esperar las doce. Las marcas de retail o estilo de vida pueden subirse destacando compras de apuro o planes familiares.",
+"tipo": "Real time",
+"categoria": "Consumo y Productos",
+"hashtags": [
+"#PapaNoel",
+"#RegalosNavidad",
+"#Nochebuena"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Para reforzar la comunicación de promociones y regalos de último momento en sus locales exclusivos."
+},
+{
+"cliente": "Pasito",
+"por_que": "Permite proponer un desafío de pasos para quienes recorrieron la ciudad buscando los regalos del arbolito."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"noel": {
+"id": "noel",
+"titulo": "Noel — Menciones y saludos festivos acortados durante la Nochebuena",
+"explicacion": "El término crece en redes empujado por la figura de Papá Noel y las frases tradicionales de felicitación en esta fecha. Las marcas pueden utilizarlo en placas institucionales o copys breves de salutación navideña.",
+"tipo": "Real time",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Noel",
+"#Navidad",
+"#Fiestas"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Funciona para acompañar una estética visual premium en historias y posts de saludo navideño."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"jakepaulvscedricdoumbetime": {
+"id": "jakepaulvscedricdoumbetime",
+"titulo": "Jake Paul vs Cédric Doumbé — Horarios de la pelea estelar de deportes de combate",
+"explicacion": "El público aficionado al boxeo y las MMA está buscando ansiosamente a qué hora ver el esperado combate en streaming. Un medio de entretenimiento o streaming puede capitalizarlo armando una cobertura previa con debate y pronósticos.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#JakePaul",
+"#CedricDoumbe",
+"#Boxing"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Excelente contenido para debatir en vivo el show mediático de los combates de influencers y profesionales."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"muchasfelicidades": {
+"id": "muchasfelicidades",
+"titulo": "Muchas Felicidades — El mensaje universal de afecto durante Nochebuena",
+"explicacion": "Es una de las frases más repetidas en redes sociales para enviar buenos deseos a familiares, amigos y comunidades. Es una oportunidad sencilla y directa para que las marcas saluden a su público de manera genuina y cálida.",
+"tipo": "Real time",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#MuchasFelicidades",
+"#Navidad",
+"#FelicesFiestas"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Ideal para una placa elegante agradeciendo a sus clientes por elegirlos durante todo el año."
+},
+{
+"cliente": "Juntala Podcast",
+"por_que": "Para brindar por un año de aprendizajes económicos y felicitar a los oyentes que lograron sus metas de ahorro."
+},
+{
+"cliente": "Kérastase",
+"por_que": "Para conectar con las clientas y salones asociados mediante un saludo sofisticado y afectuoso."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"combustible": {
+"id": "combustible",
+"titulo": "Combustible — Búsquedas ante subas de precios y colas en estaciones de servicio",
+"explicacion": "La tendencia se reactivó por aumentos de tarifas o la previsión de cargar nafta antes de salir a la ruta para las fiestas. Un espacio de finanzas personales puede abordarlo con consejos prácticos para optimizar el gasto de movilidad cotidiana.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Combustible",
+"#Nafta",
+"#Economía"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Tema económico sensible vinculado a la inflación y el aumento del costo de vida.",
+"encaja": [
+{
+"cliente": "Juntala Podcast",
+"por_que": "Permite a Lara explicar el impacto del aumento en el bolsillo y dar tips para optimizar consumos con descuentos."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"meteorologia": {
+"id": "meteorologia",
+"titulo": "Meteorología — La eterna duda del clima para armar la mesa de Nochebuena",
+"explicacion": "Todo el mundo está consultando el pronóstico para resolver la gran incógnita de si se come adentro o afuera por la lluvia. Las marcas pueden sumarse con humor a la típica discusión argentina sobre el clima en las fiestas.",
+"tipo": "Real time",
+"categoria": "Otros",
+"hashtags": [
+"#Meteorología",
+"#Clima",
+"#MesaAfuera"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Excelente disparador para abrir encuestas al aire sobre si la mesa navideña se arma en el patio o en el living."
+},
+{
+"cliente": "Pasito",
+"por_que": "Ideal para mandar una notificación push invitando a caminar antes de que cambie el tiempo o llueva."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"vuelo": {
+"id": "vuelo",
+"titulo": "Vuelo — Búsquedas masivas por viajes y estado de vuelos",
+"explicacion": "Creció el interés de búsqueda sobre vuelos por la temporada alta de vacaciones y posibles reprogramaciones en aeropuertos. Una marca de viajes o estilo de vida puede compartir tips de equipaje liviano o apps útiles para chequear el estado del viaje.",
+"tipo": "Real time",
+"categoria": "Consumo y Productos",
+"hashtags": [
+"#Vuelos",
+"#Vacaciones",
+"#Aeropuertos"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Posible asociación con quejas por demoras, paros gremiales o cancelaciones.",
+"encaja": [
+{
+"cliente": "Pasito",
+"por_que": "Ideal para proponer sumar pasos durante las largas esperas en los aeropuertos."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"laburen": {
+"id": "laburen",
+"titulo": "Laburen — El reclamo viral y chicana clásica en redes",
+"explicacion": "El término se volvió tendencia en X como chicana colectiva para apurar a figuras públicas o cuestionar la productividad ajena. No conviene para marcas meterse en conversaciones cargadas de agresividad o trasfondo partidario.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Laburen",
+"#TwitterArg"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Chicana confrontativa asociada a polarización política y quejas laborales.",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"charliesheen": {
+"id": "charliesheen",
+"titulo": "Charlie Sheen — El actor vuelve a ser noticia internacional",
+"explicacion": "El actor estadounidense volvió a ser conversación global tras entrevistas recientes y el recuerdo nostálgico de sus comedias icónicas. Una marca de entretenimiento puede sumarse debatiendo sus papeles más memorables o el impacto de las sitcoms clásicas.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#CharlieSheen",
+"#SeriesRetro",
+"#Hollywood"
+],
+"riesgo": "medio",
+"riesgo_motivo": "El actor tiene un historial público vinculado a adicciones y polémicas delicadas.",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Pueden debatir en vivo anécdotas de series clásicas o la figura del actor en clave pop."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"ekosistem": {
+"id": "ekosistem",
+"titulo": "#EkoSistem — Conversación global sobre tecnología y comunidad",
+"explicacion": "El hashtag reúne discusiones internacionales sobre redes tecnológicas, sustentabilidad y comunidades digitales. Es una conversación demasiado dispersa y de nicho global como para generar impacto directo en marcas locales.",
+"tipo": "Real time",
+"categoria": "IA y Tech",
+"hashtags": [
+"#EkoSistem",
+"#Tech",
+"#Community"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"torino": {
+"id": "torino",
+"titulo": "Torino — Pasión fierrera y automovilismo argentino",
+"explicacion": "El mítico auto nacional es tendencia en redes por novedades vinculadas al automovilismo local y la nostalgia de los fierreros. Una marca puede sumarse rescatando la mística del diseño argentino y las historias de viajes ruteros.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Torino",
+"#TurismoCarretera",
+"#Fierreros"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Da pie a charlas en el streaming sobre autos clásicos argentinos y anécdotas de ruta."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"nancy": {
+"id": "nancy",
+"titulo": "Nancy — Polémica mediática por declaraciones públicas",
+"explicacion": "El nombre escaló en tendencias en X por declaraciones y cruces mediáticos de figuras del espectáculo y el periodismo. No conviene para marcas porque la charla deriva rápidamente en grieta política y agresiones cruzadas.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Nancy",
+"#MediosArg",
+"#Debate"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Conversación atravesada por disputas ideológicas y polémicas de farándula política.",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"pami": {
+"id": "pami",
+"titulo": "PAMI — Consultas y novedades sobre trámites previsionales",
+"explicacion": "La obra social estatal es tendencia de búsqueda por anuncios vinculados a prestaciones, coberturas y trámites para afiliados. No conviene para marcas involucrarse en reclamos o gestiones de organismos públicos sensibles.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#PAMI",
+"#Jubilados",
+"#Salud"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Temática de salud pública estatal y reclamos previsionales de alta sensibilidad.",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"christianwatson": {
+"id": "christianwatson",
+"titulo": "Christian Watson — Destacada actuación en la NFL",
+"explicacion": "El jugador de los Green Bay Packers se volvió tendencia tras jugadas decisivas y anotaciones en su último partido. Una marca orientada al deporte puede capitalizar el momento analizando el alto rendimiento atlético del fin de semana.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#ChristianWatson",
+"#NFL",
+"#Packers"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"joseluisrodriguezelpuma": {
+"id": "joseluisrodriguezelpuma",
+"titulo": "El Puma Rodríguez — El icónico cantante es tendencia regional",
+"explicacion": "El popular artista latinoamericano generó interés en búsquedas por apariciones televisivas recientes y homenajes a su extensa carrera. Una marca puede apelar al humor sano o a la nostalgia musical usando referencias de sus grandes hits.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#ElPuma",
+"#ElPumaRodriguez",
+"#MusicaLatina"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Pueden usar sus canciones emblemáticas como cortina musical o disparador de anécdotas retro."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"probowlvote": {
+"id": "probowlvote",
+"titulo": "#ProBowlVote — Campaña de votación para el All-Star de la NFL",
+"explicacion": "Los fanáticos del fútbol americano inundan las redes con votos para mandar a sus jugadores favoritos al partido de las estrellas. No resulta orgánica para marcas de consumo masivo en Argentina salvo para inspirar dinámicas de votación comunitaria.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#ProBowlVote",
+"#NFL",
+"#ProBowl"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"belen": {
+"id": "belen",
+"titulo": "Belén — Conversación en redes sobre reality show",
+"explicacion": "El nombre cobró impulso en X debido a debates y recortes de participantes de programas de telerrealidad. No conviene para marcas involucrarse en internas de fandoms fanáticos que suelen ser muy agresivas.",
+"tipo": "Real time",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#Belen",
+"#Reality",
+"#Fandoms"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Conversación polarizada entre fandoms de realities propensa a la hostilidad.",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"gordodan": {
+"id": "gordodan",
+"titulo": "Gordo Dan — Polémica por declaraciones de influencer político",
+"explicacion": "El streamer libertario es foco de debate en redes tras declaraciones confrontativas en su espacio de streaming. No conviene para marcas participar en discusiones de alto voltaje partidario.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#GordoDan",
+"#PoliticaArgentina",
+"#StreamingArg"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Figura altamente polarizante asociada a la confrontación política explícita.",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"anonuevo": {
+"id": "anonuevo",
+"titulo": "Año Nuevo — Preparativos, balances y rituales para despedir el año",
+"explicacion": "Llega el fin de año y las redes se llenan de balances, ideas de mesas festivas, cábalas y planes para arrancar renovados. Las marcas pueden activar contenidos sobre metas personales, looks de nochevieja y propuestas gastronómicas especiales.",
+"tipo": "Estilo de vida",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#AñoNuevo",
+"#FinDeAño",
+"#ChauAño"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Ideal para promocionar looks de fiesta, regalos de último momento y propuestas de gastronomía premium."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Perfecto para proponer recetas de mesa dulce saludable y opciones nutritivas para el brindis."
+},
+{
+"cliente": "Juntala Podcast",
+"por_que": "Excelente para plantear el balance financiero anual y fijar metas de ahorro para el nuevo año."
+},
+{
+"cliente": "Pasito",
+"por_que": "Sirve para impulsar el clásico propósito de año nuevo de caminar más y adoptar hábitos activos."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"ulas": {
+"id": "ulas",
+"titulo": "Ulas (Uñas) — Búsqueda masiva de inspiración para manicura",
+"explicacion": "Se trata de búsquedas en Pinterest asociadas a nail art, impulsadas por un error de tipeo muy común al buscar tendencias de uñas. Las marcas de belleza pueden optimizar contenidos estéticos respondiendo al interés visual de las usuarias.",
+"tipo": "Consumo",
+"categoria": "Belleza y Moda",
+"hashtags": [
+"#NailArt",
+"#UñasTendencia",
+"#InspoBeauty"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Kérastase",
+"por_que": "Permite complementar rutinas de cuidado capilar con estética integral y mimos personales."
+},
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Ideal para destacar los espacios de belleza, estética y estilismo presentes en el shopping."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"unasverano20262027": {
+"id": "unasverano20262027",
+"titulo": "Uñas verano 2026/2027 — Tendencias de color y nail art estival",
+"explicacion": "Crecen fuertemente las búsquedas en Pinterest sobre paletas de colores, estilos minimalistas y manicura de verano. Las marcas de lifestyle y belleza pueden curar guías visuales para complementar looks veraniegos de pies a cabeza.",
+"tipo": "Estilo de vida",
+"categoria": "Belleza y Moda",
+"hashtags": [
+"#UñasVerano",
+"#NailsInspo",
+"#ModaVerano"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Excelente para curar tendencias de moda y belleza estival junto a marcas exclusivas."
+},
+{
+"cliente": "Kérastase",
+"por_que": "Funciona perfecto para conectar el cuidado capilar de verano con las tendencias estéticas de la temporada."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"karakuyu": {
+"id": "karakuyu",
+"titulo": "#Karakuyu — Suposición: tendencia en X vinculada a novelas o cultura turca",
+"explicacion": "Suposición: Es un hashtag en tendencia internacional en X, aparentemente ligado a producciones televisivas o tópicos locales de Turquía. Por su alcance tan específico y lejano a la agenda local, no conviene para marcas.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#Karakuyu",
+"#Tendencias"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"bannersdetiktok": {
+"id": "bannersdetiktok",
+"titulo": "banners de tiktok — Búsqueda de diseños y estéticas para perfiles",
+"explicacion": "Es la búsqueda activa de plantillas y recursos visuales para personalizar las portadas de los perfiles en la red social. Las marcas enfocadas en tendencias estéticas pueden sumarse ofreciendo plantillas descargables o mostrándole a su audiencia cómo armar un feed armónico.",
+"tipo": "Estilo de vida",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#BannersTikTok",
+"#Diseño",
+"#TikTokAesthetic"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Permite compartir imágenes inspiradoras de moda para que las usuarias usen como fondo de pantalla o banner."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"budholidaydelivery": {
+"id": "budholidaydelivery",
+"titulo": "#BudHolidayDelivery — Promoción festiva de Budweiser en EE.UU.",
+"explicacion": "Es una campaña navideña estadounidense donde la marca cervecera activa entregas y regalos sorpresa a domicilio. Las marcas pueden tomar la idea como inspiración para realizar acciones de entrega express o regalos navideños para su comunidad.",
+"tipo": "Consumo",
+"categoria": "Comida y Bebida",
+"hashtags": [
+"#BudHolidayDelivery",
+"#HolidaySeason",
+"#Navidad"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"stayselcaday": {
+"id": "stayselcaday",
+"titulo": "#stayselcaday — Día de selfies del fandom del grupo K-pop Stray Kids",
+"explicacion": "Es una dinámica habitual en X donde los fanáticos del grupo Stray Kids publican fotos personales emulando poses de los integrantes. Salvo que una marca tenga un vínculo orgánico con la comunidad K-pop, no conviene sumarse de forma forzada.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#stayselcaday",
+"#StrayKids",
+"#STAY"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"merrypicksmas": {
+"id": "merrypicksmas",
+"titulo": "#MerryPicksmas — Apuestas y pronósticos deportivos por las fiestas",
+"explicacion": "Es una tendencia norteamericana orientada a las predicciones de apuestas para los partidos de fútbol americano y básquet de Navidad. No conviene para marcas porque está ligada al mundo de las apuestas deportivas.",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"hashtags": [
+"#MerryPicksmas",
+"#SportsPicks"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Relacionado con apuestas deportivas, un rubro delicado para promocionar sin contexto adecuado.",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"eaglescout": {
+"id": "eaglescout",
+"titulo": "Eagle Scout — Máxima distinción de los Boy Scouts en EE.UU.",
+"explicacion": "Es la conversación generada alrededor del máximo rango alcanzable en el movimiento scout estadounidense debido a un hito reciente. Por tratarse de una temática híper específica de la cultura de EE.UU., no representa valor para marcas locales.",
+"tipo": "Cultura pop",
+"categoria": "Otros",
+"hashtags": [
+"#EagleScout",
+"#BoyScouts"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"bumpsintoyoudirectlyinjectingxintoyoury": {
+"id": "bumpsintoyoudirectlyinjectingxintoyoury",
+"titulo": "Bumps Into You, Directly Injecting... — Meme sobre contagiar obsesiones",
+"explicacion": "Es un formato humorístico en el que se simula chocar a alguien para inyectarle una obsesión o gusto muy específico al instante. Las marcas pueden usarlo de forma muy divertida para mostrar cómo contagian la adicción por sus productos a sus clientes.",
+"tipo": "Formato",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Memes",
+"#Humor"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Entrenuts",
+"por_que": "Permite hacer un Reel gracioso donde le 'inyectás' a un amigo la fanatización por la pasta de maní."
+},
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para mostrar en un video corto cómo los conductores le inyectan sus tics o manías al público."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"hboharrypotterboycottcalls": {
+"id": "hboharrypotterboycottcalls",
+"titulo": "HBO Harry Potter boycott calls — Llamados a boicotear la nueva serie",
+"explicacion": "Se trata de la polémica en redes donde usuarios piden no mirar la nueva producción por el financiamiento de la autora a causas anti-trans. No conviene para marcas porque involucra debates ideológicos, derechos de minorías y controversias públicas.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#HarryPotter",
+"#HBO",
+"#Boycott"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Polémica sensible sobre la comunidad LGBTQ+, discriminación y debates ideológicos en redes.",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"souto": {
+"id": "souto",
+"titulo": "Souto — Suposición: debate o comentarios sobre un periodista deportivo",
+"explicacion": "Suposición: Es la conversación generada en torno a los dichos o análisis de un periodista o personaje de la televisión argentina. Las marcas pueden sumarse solo si la discusión es amigable y de índole puramente futbolera o de entretenimiento.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Souto",
+"#Futbol"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Puede derivar en discusiones acaloradas sobre fútbol o grieta mediática.",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"whokilledhannibal": {
+"id": "whokilledhannibal",
+"titulo": "Who Killed Hannibal? — Meme de culpar a otros por decisiones propias",
+"explicacion": "Es la plantilla donde un personaje destruye algo o toma una mala decisión y se pregunta indignado quién fue el culpable. Sirve perfecto para que las marcas parodien los típicos auto-sabotajes cotidianos de la gente.",
+"tipo": "Formato",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#WhoKilledHannibal",
+"#Memes",
+"#Humor"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Juntala Podcast",
+"por_que": "Sirve para graficar en meme a alguien que se gasta la plata en salidas y culpa a la economía por no ahorrar."
+},
+{
+"cliente": "Pasito",
+"por_que": "Ideal para hacer un chiste sobre no salir a caminar en todo el día y preguntarse por qué no se suman puntos."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"todonoticias": {
+"id": "todonoticias",
+"titulo": "todo noticias — Búsqueda de información política y cobertura en vivo",
+"explicacion": "Es el pico de búsquedas impulsado por la audiencia para seguir novedades del gobierno y la coyuntura política nacional en TN. No conviene para marcas por tratarse de agenda informativa gubernamental y temas de política partidaria.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#TN",
+"#Noticias",
+"#Argentina"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Contenido directamente vinculado con política nacional y decisiones gubernamentales.",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"tulane": {
+"id": "tulane",
+"titulo": "Tulane — Suposición: tendencia sobre el equipo deportivo de la universidad",
+"explicacion": "Suposición: Es una conversación en redes motivada por la participación del equipo universitario de Tulane en los torneos deportivos de EE.UU. Al ser un evento de nicho local estadounidense, no tiene valor estratégico para la audiencia argentina.",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"hashtags": [
+"#Tulane",
+"#CollegeSports"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"happy2027": {
+"id": "happy2027",
+"titulo": "Happy 2027 — Chiste de Fin de Año salteándose el año entrante",
+"explicacion": "Es una broma recurrente de fin de año donde la gente saltea el 2026 para decir que el tiempo pasa demasiado rápido. Las marcas de entretenimiento pueden sumarse jugando con ideas sobre el futuro o lo rápido que se pasa el año.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Happy2027",
+"#AñoNuevo",
+"#Humor"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Perfecto para hacer bromas en el programa sobre la grilla del futuro y lo rápido que se pasó la programación."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"merryxmas": {
+"id": "merryxmas",
+"titulo": "Merry Xmas — Saludos globales por las fiestas navideñas",
+"explicacion": "La gente en todo el mundo está compartiendo sus deseos, fotos y regalos en plena Nochebuena y Navidad. Es el momento ideal para que las marcas saluden a su comunidad con mensajes cálidos o muestren el detrás de escena de las fiestas.",
+"tipo": "Real time",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#MerryXmas",
+"#Navidad",
+"#FelicesFiestas"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Ideal para publicar un saludo navideño elegante agradeciendo a los clientes que eligieron el shopping para sus compras."
+},
+{
+"cliente": "Luzu TV",
+"por_que": "Permite armar reels y publicaciones relajadas con el brindis de los conductores y saludos a la comunidad."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Sirve para mandar un saludo festivo mostrando opciones de snacks saludables para compartir en la mesa navideña."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"grido": {
+"id": "grido",
+"titulo": "Grido — Búsquedas y memes por el consumo de helado en Navidad",
+"explicacion": "La cadena argentina es tendencia por las compras de último momento de postres para la cena navideña y los clásicos memes al respecto. Una marca puede sumarse con humor sobre el típico momento en que alguien cae con el pote de helado a la mesa familiar.",
+"tipo": "Humor",
+"categoria": "Comida y Bebida",
+"hashtags": [
+"#Grido",
+"#Helado",
+"#Navidad"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Excelente para abrir debate con la audiencia sobre qué postre salvó la mesa navideña y anécdotas bizarras de las fiestas."
+},
+{
+"cliente": "Pasito",
+"por_que": "Viene genial para hacer chistes sobre cuántos pasos hay que caminar para compensar el kilo de helado de la cena."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"woodymarks": {
+"id": "woodymarks",
+"titulo": "Woody Marks — Rendimiento del running back en el fútbol colegial de EE. UU.",
+"explicacion": "El corredor de USC es conversación en Estados Unidos a partir de su destacada actuación en los tazones de postemporada del fútbol americano universitario. No conviene para marcas locales por ser un tema deportivo exclusivo del público estadounidense sin eco en Argentina.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#WoodyMarks",
+"#CollegeFootball",
+"#USC"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"qazishatteredigliverecord": {
+"id": "qazishatteredigliverecord",
+"titulo": "Qazi Shattered IG Live Record — Nuevo récord de audiencia en Instagram Live",
+"explicacion": "El creador digital se volvió viral tras superar una marca histórica de espectadores en simultáneo durante una transmisión en vivo de Instagram. Una marca de contenidos puede usar el hito para conversar sobre el alcance de las plataformas digitales y el poder de las comunidades en directo.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#Qazi",
+"#IGLive",
+"#StreamingRecord"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Encaja de diez para debatir al aire sobre los récords de audiencia en streaming y la fidelización de las comunidades online."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"gmmtvlivehouse": {
+"id": "gmmtvlivehouse",
+"titulo": "#GMMTVLiveHouse — Show en vivo de las estrellas del entretenimiento tailandés",
+"explicacion": "La reconocida productora asiática GMMTV realizó una emisión especial con sus talentos y actores, movilizando a una legión internacional de fanáticos de dramas y pop asiático. No conviene para marcas locales porque responde a un fandom muy específico sin anclaje en el consumo masivo argentino.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#GMMTVLiveHouse",
+"#GMMTV",
+"#ThaiSeries"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"wishing": {
+"id": "wishing",
+"titulo": "Wishing — Deseos de prosperidad y buenas intenciones por fin de año",
+"explicacion": "La palabra creció con fuerza en redes globales por usuarios compartiendo sus deseos de paz, salud y nuevos comienzos de cara a 2026. Es una oportunidad para conectar emocionalmente con la comunidad a través de mensajes inspiracionales y metas compartidas.",
+"tipo": "Real time",
+"categoria": "Estilo de vida",
+"hashtags": [
+"#Wishing",
+"#HolidayWishes",
+"#FinDeAño"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Permite publicar una pieza audiovisual aspiracional con deseos de sofisticación, disfrute y bienestar para el año nuevo."
+},
+{
+"cliente": "Kérastase",
+"por_que": "Ideal para transmitir un mensaje de autocuidado y renovación personal invitando a proyectar el mejor cuidado capilar para el nuevo año."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"nyamanberliburbersama": {
+"id": "nyamanberliburbersama",
+"titulo": "Nyaman Berlibur Bersama — Campaña indonesia sobre escapadas de vacaciones",
+"explicacion": "Se trata de un eslogan viral en Indonesia que promueve los viajes cómodos y en familia durante las vacaciones de fin de año. No conviene para marcas locales por tratarse de un contenido idiomática y geográficamente ajeno a nuestra región.",
+"tipo": "Real time",
+"categoria": "Otros",
+"hashtags": [
+"#NyamanBerliburBersama",
+"#Liburan",
+"#Indonesia"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"wyoming": {
+"id": "wyoming",
+"titulo": "Wyoming — Repercusión en redes por eventos deportivos y clima invernal",
+"explicacion": "El estado norteamericano cobró notoriedad en la conversación estadounidense presumiblemente por competencias deportivas colegiales y alertas climáticas de nieve. No conviene para marcas locales por no tener ningún punto de contacto con el día a día argentino.",
+"tipo": "Real time",
+"categoria": "Otros",
+"hashtags": [
+"#Wyoming",
+"#USA",
+"#WinterWeather"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"ukrainerussiachristmasceasefirebegins": {
+"id": "ukrainerussiachristmasceasefirebegins",
+"titulo": "Ceasefire begins — Tregua navideña de 48 horas en el conflicto Rusia-Ucrania",
+"explicacion": "Entró en vigencia un cese al fuego temporal por las fiestas entre ambos países tras intensos bombardeos sobre Kiev, mientras se evalúan extensiones diplomáticas. No conviene para marcas por ser un conflicto bélico de alta sensibilidad humanitaria y gravedad internacional.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#UkraineWar",
+"#Ceasefire",
+"#Geopolitics"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Guerra activa, víctimas humanas y conflicto geopolítico sensible.",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"tomasaranda": {
+"id": "tomasaranda",
+"titulo": "Tomás Aranda — Búsquedas en torno a la promesa juvenil del fútbol local",
+"explicacion": "El joven futbolista argentino concentra consultas en buscadores, presumiblemente por novedades sobre su futuro contractual o actualidad de divisiones formativas. Salvo coberturas estrictamente periodísticas, no conviene para marcas comerciales por ser una conversación muy cerrada del nicho futbolero.",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"hashtags": [
+"#TomasAranda",
+"#FutbolArgentino",
+"#Promesas"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"metaglassesdutchcourtcase": {
+"id": "metaglassesdutchcourtcase",
+"titulo": "Meta glasses Dutch case — Demanda legal en Ámsterdam por privacidad y cámaras",
+"explicacion": "Organizaciones de derechos digitales demandaron a Meta en la justicia neerlandesa por el riesgo de invasión a la privacidad que representan sus anteojos inteligentes. Una marca enfocada en análisis o tecnología puede aprovecharlo para abrir una charla sobre privacidad de datos y el futuro de los gadgets cotidianos.",
+"tipo": "Noticia",
+"categoria": "IA y Tech",
+"hashtags": [
+"#MetaGlasses",
+"#SmartGlasses",
+"#PrivacyLaw"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Litigio judicial corporativo en torno a vigilancia, privacidad y uso de datos personales.",
+"encaja": [
+{
+"cliente": "Juntala Podcast",
+"por_que": "Es un disparador perfecto para debatir el negocio de los datos personales, los riesgos regulatorios de las big tech y su impacto financiero."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"supermarketbluebadgepolicychanges": {
+"id": "supermarketbluebadgepolicychanges",
+"titulo": "Blue badge policy changes — Polémica por estacionamientos en súper de Reino Unido",
+"explicacion": "Supermercados británicos revisaron los controles sobre los permisos de estacionamiento reservado para personas con discapacidad, generando quejas y debate ciudadano. No conviene para marcas de nuestro mercado por responder a una política comercial y reglamentaria local del Reino Unido.",
+"tipo": "Noticia",
+"categoria": "Consumo y Productos",
+"hashtags": [
+"#BlueBadge",
+"#UKRetail",
+"#Accessibility"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"receitafederaldobrasil": {
+"id": "receitafederaldobrasil",
+"titulo": "Receita Federal do Brasil — Novedades impositivas y trámites de fin de año",
+"explicacion": "El ente recaudador de Brasil es tendencia debido al cierre del calendario fiscal y consultas ciudadanas por normativas impositivas y aduaneras. No conviene para marcas comerciales por tratarse de un asunto burocrático e impositivo propio del marco brasileño.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#ReceitaFederal",
+"#Brasil",
+"#Economia"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"pedrowaddington": {
+"id": "pedrowaddington",
+"titulo": "Pedro Waddington — Actor brasileño tendencia por novedades profesionales",
+"explicacion": "El actor e hijo de reconocidas figuras de la TV de Brasil es tendencia en redes del país vecino por novedades sobre su carrera artística. No conviene para marcas locales ya que carece de impacto en el público argentino.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#PedroWaddington",
+"#Novelas",
+"#Entretenimiento"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"ジグソーパズル": {
+"id": "ジグソーパズル",
+"titulo": "Jigsaw Puzzle — Tendencia en Japón vinculada al ocio y rompecabezas",
+"explicacion": "El término japonés para rompecabezas creció en búsquedas globales probablemente impulsado por pasatiempos festivos o lanzamientos culturales nipones. No ofrece un anclaje orgánico ni directo para las marcas de nuestro portfolio.",
+"tipo": "Estilo de vida",
+"categoria": "Otros",
+"hashtags": [
+"#JigsawPuzzle",
+"#Hobbies",
+"#Relax"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"finca": {
+"id": "finca",
+"titulo": "Finca — Búsquedas en España sobre turismo rural y propiedades exclusivas",
+"explicacion": "Es tendencia en España por consultas vinculadas a escapadas turísticas para fin de año o al exclusivo barrio La Finca de Madrid. Salvo para contenidos de turismo internacional, no tiene relevancia para marcas en Argentina.",
+"tipo": "Real time",
+"categoria": "Estilo de vida",
+"hashtags": [
+"#Finca",
+"#Escapadas",
+"#Turismo"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"calendariodobolsafamilia2027": {
+"id": "calendariodobolsafamilia2027",
+"titulo": "Bolsa Família 2027 — Búsquedas sobre el beneficio social en Brasil",
+"explicacion": "Usuarios en Brasil buscan información sobre fechas de cobro del programa estatal de asistencia social. No conviene para marcas por tratarse de un trámite gubernamental y socioeconómico ajeno a la agenda comercial.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#BolsaFamilia",
+"#Brasil",
+"#Economia"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Tema de asistencia social y coyuntura política estatal de otro país.",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"arvellreese": {
+"id": "arvellreese",
+"titulo": "Arvell Reese — Jugador universitario de fútbol americano en EE. UU.",
+"explicacion": "El deportista de Ohio State destaca en las conversaciones de Estados Unidos por las definiciones del fútbol colegial (CFP). No tiene afinidad temática ni repercusión en el público local para que una marca se sume.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#ArvellReese",
+"#CollegeFootball",
+"#CFB"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"covid19": {
+"id": "covid19",
+"titulo": "COVID-19 — Actualizaciones epidemiológicas del Ministerio de Salud",
+"explicacion": "El virus vuelve a ser tendencia en Brasil por anuncios sanitarios y reportes epidemiológicos oficiales. No conviene para marcas subirse a temas de enfermedades e indicaciones sanitarias.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#COVID19",
+"#SaludPublica",
+"#Prevencion"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Tema sensible de salud pública y epidemias.",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"バニーガール焼肉": {
+"id": "バニーガール焼肉",
+"titulo": "Bunny Girl Yakiniku — Polémica por restaurante temático en Japón",
+"explicacion": "Es tendencia mundial por la apertura de una barbacoa japonesa atendida por camareras en trajes de conejita. No conviene para marcas por el tono cosificador y la controversia que despierta en redes.",
+"tipo": "Real time",
+"categoria": "Comida y Bebida",
+"hashtags": [
+"#BunnyGirlYakiniku",
+"#Viral",
+"#Japon"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Propuesta hipersexualizada que genera cuestionamientos éticos y rechazo.",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"whattimedoesthestockmarketcloseonchristmaseve": {
+"id": "whattimedoesthestockmarketcloseonchristmaseve",
+"titulo": "Stock Market Christmas Eve — Horario reducido de mercados por Nochebuena",
+"explicacion": "Ahorristas e inversores buscan en qué horario cierran Wall Street y las bolsas durante la jornada reducida de Nochebuena. Es un excelente gancho para generar contenido educativo sobre cómo operan las finanzas en fechas festivas.",
+"tipo": "Consumo",
+"categoria": "Consumo y Productos",
+"hashtags": [
+"#StockMarket",
+"#WallStreet",
+"#Finanzas"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Juntala Podcast",
+"por_que": "Excelente disparador para que Lara explique cómo opera el mercado en las Fiestas y dé consejos para inversores."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"daniloluizdasilva": {
+"id": "daniloluizdasilva",
+"titulo": "Danilo — Rumores de mercado de pases sobre el futbolista brasileño",
+"explicacion": "El defensor de la Juventus y de la selección de Brasil es tendencia por especulaciones sobre su futuro deportivo y posible regreso a Sudamérica. No presenta un ángulo comercial o cultural para activar en marcas de consumo masivo locales.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Danilo",
+"#MercadoDePases",
+"#Futbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"coreadelsur": {
+"id": "coreadelsur",
+"titulo": "Corea del Sur — Noticias y conversación sobre cultura y actualidad",
+"explicacion": "Es tendencia por el interés renovado en la cultura pop y novedades del país asiático. Las marcas pueden sumarse compartiendo datos curiosos o tendencias de consumo inspiradas en la cultura coreana.",
+"tipo": "Noticia",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#CoreaDelSur",
+"#KCulture",
+"#Trends"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para armar un bloque sobre fenómenos de la cultura pop y tendencias globales en streaming."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"sanjuandearagon": {
+"id": "sanjuandearagon",
+"titulo": "San Juan de Aragón — Novedades y debate sobre la icónica zona de CDMX",
+"explicacion": "Se volvió tendencia en México por acontecimientos y noticias locales vinculadas a la zona. Al tratarse de un suceso informativo local específico, no conviene para marcas sin presencia directa allí.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#SanJuanDeAragon",
+"#CDMX",
+"#Noticias"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Tema de coyuntura local con potencial trasfondo policial o de protesta",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"adamuz": {
+"id": "adamuz",
+"titulo": "Adamuz — Trágico accidente ferroviario reportado en España",
+"explicacion": "La localidad española está en agenda tras registrarse un choque e incidente de un maquinista. No conviene para marcas por tratarse de una tragedia vial con víctimas.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Adamuz",
+"#España",
+"#UltimaHora"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Accidente grave con posibles víctimas e investigación en curso",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"まっすー": {
+"id": "まっすー",
+"titulo": "まっすー — El idol japonés Takahisa Masuda es tendencia global",
+"explicacion": "El cantante y figura de la televisión japonesa es tendencia por sus apariciones y novedades de agenda. Una marca puede reaccionar a la conversación del fandom o hacer guiños a la cultura J-Pop. (Deducido de las fuentes).",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#まっすー",
+"#JPop",
+"#NEWS"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Permite mostrar tendencias insólitas del mundo geek y musical internacional."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"adelanteandalucia": {
+"id": "adelanteandalucia",
+"titulo": "Adelante Andalucía — Polémica e investidura política en España",
+"explicacion": "Se volvió tendencia a causa de los acalorados debates políticos sobre la investidura regional en España. No conviene para marcas por ser política partidaria.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#AdelanteAndalucia",
+"#Investidura",
+"#PoliticaES"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Debate político partidario y electoral",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"loveletter": {
+"id": "loveletter",
+"titulo": "Love Letter — Tendencia viral de cartas de amor y estética romántica",
+"explicacion": "Los usuarios comparten mensajes afectivos y estética vintage bajo la temática de cartas románticas. Las marcas pueden sumarse escribiendo una 'carta de amor' a sus productos o a su comunidad.",
+"tipo": "Formato",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#LoveLetter",
+"#Romance",
+"#Aesthetic"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Permite crear contenido estético expresando 'amor por la moda y la belleza'."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Ideal para hacer un posteo humorístico con una 'carta de amor a la manteca de maní'."
+},
+{
+"cliente": "Kérastase",
+"por_que": "Permite armar un mensaje emotivo sobre el cuidado del cabello como acto de amor propio."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"shawnmendes": {
+"id": "shawnmendes",
+"titulo": "Shawn Mendes — Rumores de romance con Bruna Marquezine en Brasil",
+"explicacion": "El cantante canadiense causó furor en redes tras mostrarse muy cerca de la actriz brasileña. Es ideal para que marcas de entretenimiento comenten el chisme celebrity con memes livianos.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#ShawnMendes",
+"#BrunaMarquezine",
+"#Celebrities"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Sirve para el segmento de farándula e historias del espectáculo en vivo."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"mediamarkt": {
+"id": "mediamarkt",
+"titulo": "Media Markt — Tendencia por ofertas masivas y campañas en redes",
+"explicacion": "La cadena de retail es tendencia tras lanzar promociones agresivas o publicaciones virales en X. Una marca o podcast puede usarlo de disparador para hablar sobre consumo inteligente y descuentos.",
+"tipo": "Consumo",
+"categoria": "Consumo y Productos",
+"hashtags": [
+"#MediaMarkt",
+"#Ofertas",
+"#Tecno"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Juntala Podcast",
+"por_que": "Útil como disparador para enseñar a planificar compras y no caer en consumismo compulsivo."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"newyear": {
+"id": "newyear",
+"titulo": "New Year — Memes, reflexiones y propósitos para el Año Nuevo",
+"explicacion": "La gente está compartiendo sus deseos, balances de fin de año y metas para el ciclo que arranca. Las marcas pueden aprovechar para lanzar metas saludables o presentar sus colecciones de temporada.",
+"tipo": "Estilo de vida",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#NewYear",
+"#AñoNuevo",
+"#Metas2026"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Excelente para recomendar looks de fiesta y regalos de fin de año."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Ideal para sumar a la conversación de propósitos de vida saludable."
+},
+{
+"cliente": "Pasito",
+"por_que": "Perfecto para incentivar a la gente a arrancar el año cumpliendo metas de pasos diarios."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"richardgerewifeholidaypicture": {
+"id": "richardgerewifeholidaypicture",
+"titulo": "Richard Gere — Fotos virales de sus vacaciones junto a su esposa",
+"explicacion": "Las imágenes relajadas del actor y su pareja durante sus vacaciones familiares causaron furor. Las marcas de moda o turismo pueden sumarse hablando del descanso de lujo o estilos veraniegos.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#RichardGere",
+"#Vacaciones",
+"#Lifestyle"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Para inspirar outfits de vacaciones y mostrar marcas de verano en un entorno aspiracional."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"2027cartaxincreaseoldervehicles": {
+"id": "2027cartaxincreaseoldervehicles",
+"titulo": "2027 car tax increase — Debate impositivo sobre vehículos viejos en UK",
+"explicacion": "Se volvió tendencia tras el anuncio de aumentos fiscales para autos antiguos en el Reino Unido a partir de 2027. Un espacio de finanzas puede abordar el tema para explicar el impacto del mantenimiento vehicular en el presupuesto.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#CarTax",
+"#Finanzas",
+"#Impuestos"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Tema impositivo y regulaciones estatales que generan división",
+"encaja": [
+{
+"cliente": "Juntala Podcast",
+"por_que": "Sirve como caso real para analizar cómo los cambios impositivos afectan las finanzas personales."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"mamute": {
+"id": "mamute",
+"titulo": "Mamute — Meme viral y conversación sobre el mamut en redes brasilera",
+"explicacion": "Es tendencia en Brasil a raíz de bromas virales y curiosidades científicas sobre mamuts. Las marcas pueden sumarse con humor o contenido descontracturado jugando con el concepto de 'fuerza pesada'. (Deducido de las fuentes).",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Mamute",
+"#Memes",
+"#Brasil"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Para reaccionar en el programa a las tendencias más absurdas de las redes sociales."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"trabzonsporxsebatgenclikspor": {
+"id": "trabzonsporxsebatgenclikspor",
+"titulo": "Trabzonspor x Sebat Gençlikspor — Partido clave en el fútbol turco",
+"explicacion": "El choque deportivo generó muchas búsquedas y conversación entre los fanáticos de fútbol. Las marcas de entretenimiento o deportes pueden reaccionar al resultado del encuentro en tiempo real.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Trabzonspor",
+"#SebatGenclikspor",
+"#Futbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para la mesa deportiva al revisar resultados insólitos o internacionales."
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"feliznatal": {
+"id": "feliznatal",
+"titulo": "Feliz Natal — saludo navideño en portugués que se viraliza",
+"explicacion": "Es un meme de temporada donde usuarios comparten mensajes de \"Feliz Natal\" en redes, aprovechando la cercanía de la Navidad en Brasil. Las marcas pueden usarlo para conectar con audiencias lusófonas y lanzar campañas festivas sin parecer forzadas.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#FelizNatal",
+"#Navidad",
+"#Holiday"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Promocionar eventos y ofertas navideñas en su shopping"
+},
+{
+"cliente": "Luzu TV",
+"por_que": "Programar contenido festivo y atraer espectadores"
+},
+{
+"cliente": "Pasito",
+"por_que": "Incentivar caminatas con recompensas navideñas"
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"markwayne": {
+"id": "markwayne",
+"titulo": "Markwayne — formato de memes con fotos del personaje",
+"explicacion": "Se trata de un formato donde la gente publica imágenes de Markwayne acompañadas de textos humorísticos, similar a los memes de celebridades. Las marcas pueden adaptarlo para lanzar mensajes ligeros y conectar con público joven.",
+"tipo": "Formato",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Markwayne",
+"#Meme",
+"#Trend"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Crear contenido viral para su audiencia"
+},
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Diseñar campañas creativas en sus espacios"
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"notasdedinheiro": {
+"id": "notasdedinheiro",
+"titulo": "notas de dinheiro — conversación sobre billetes y finanzas en Brasil",
+"explicacion": "El término aparece en artículos de Paulo Teixeira y Poder360, señalando discusiones sobre la economía y el valor del dinero. Una marca financiera o de consumo puede usarlo para educar o lanzar promociones vinculadas al ahorro.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#NotasDeDinheiro",
+"#Finanzas",
+"#Brasil"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Juntala Podcast",
+"por_que": "Analizar el tema en episodios de finanzas personales"
+},
+{
+"cliente": "Pasito",
+"por_que": "Relacionar pasos con recompensas financieras"
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"saldo": {
+"id": "saldo",
+"titulo": "saldo — conversaciones sobre balances bancarios en español",
+"explicacion": "Las búsquedas de \"saldo\" aumentan, reflejando preocupación por la situación económica personal. Las marcas pueden ofrecer herramientas de gestión o promociones que ayuden a mejorar el saldo de sus clientes.",
+"tipo": "Real time",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Saldo",
+"#FinanzasPersonales",
+"#Ahorro"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Juntala Podcast",
+"por_que": "Crear contenido educativo sobre manejo de saldo"
+},
+{
+"cliente": "Pasito",
+"por_que": "Vincular recompensas de pasos a mejoras de saldo"
+}
+],
+"ts": 1798134513.426927,
+"lite": false
+},
+"sucdegilhayrorgutu": {
+"id": "sucdegilhayrorgutu",
+"titulo": "SuçDeğil HayırOrgütü — movimiento sociopolítico turco en tendencia",
+"explicacion": "Es una organización que surge en redes turcas, vinculada a debates sobre justicia y política, generando controversia. Por su carga política, no es recomendable que marcas la utilicen.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#SuçDeğilHayırOrgütü"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Contenido político sensible",
+"encaja": [],
+"ts": 1798134513.426927,
+"lite": false
+},
+"cosmetico": {
+"id": "cosmetico",
+"titulo": "Cosmético — regulaciones y novedades del sector",
+"tipo": "Consumo",
+"categoria": "Belleza y Moda",
+"ts": 1798134513.426927,
+"lite": true
+},
+"trabzonsporsebatgenclikspor": {
+"id": "trabzonsporsebatgenclikspor",
+"titulo": "Trabzonspor vs Sebat — partido de fútbol",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"partidosocialistaobreroespanol": {
+"id": "partidosocialistaobreroespanol",
+"titulo": "PSOE — actualidad política en España",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"buenosdiasdecembrinos": {
+"id": "buenosdiasdecembrinos",
+"titulo": "Buenos días decembrinos — saludos de fin de año",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"viernesnavideno": {
+"id": "viernesnavideno",
+"titulo": "Viernes navideño — clima festivo de diciembre",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"msdos": {
+"id": "msdos",
+"titulo": "MS-DOS — nostalgia por el sistema operativo clásico",
+"tipo": "Cultura pop",
+"categoria": "IA y Tech",
+"ts": 1798134513.426927,
+"lite": true
+},
+"besiktaseskisehirspor": {
+"id": "besiktaseskisehirspor",
+"titulo": "Beşiktaş vs Eskişehirspor — encuentro deportivo",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"isabelperello": {
+"id": "isabelperello",
+"titulo": "Isabel Perelló — actualidad judicial y política",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"navidad_korea_1": {
+"id": "navidad_korea_1",
+"titulo": "Navidad — celebración en Corea del Sur",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"unlv": {
+"id": "unlv",
+"titulo": "UNLV — deportes universitarios en Estados Unidos",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"pizza": {
+"id": "pizza",
+"titulo": "Pizza — tendencias de consumo y gastronomía",
+"tipo": "Consumo",
+"categoria": "Comida y Bebida",
+"ts": 1798134513.426927,
+"lite": true
+},
+"quemamacuida": {
+"id": "quemamacuida",
+"titulo": "Quem ama cuida — reflexiones sobre el afecto",
+"tipo": "Estilo de vida",
+"categoria": "Bienestar y Fitness",
+"ts": 1798134513.426927,
+"lite": true
+},
+"anacletwamba": {
+"id": "anacletwamba",
+"titulo": "Anaclet Wamba — historia del boxeo",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"buenasnochesdecembrinas": {
+"id": "buenasnochesdecembrinas",
+"titulo": "Buenas noches decembrinas — mensajes nocturnos festivos",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"tend_achilles": {
+"id": "tend_achilles",
+"titulo": "Tendón de Aquiles — lesiones y salud deportiva",
+"tipo": "Estilo de vida",
+"categoria": "Bienestar y Fitness",
+"ts": 1798134513.426927,
+"lite": true
+},
+"monterrey": {
+"id": "monterrey",
+"titulo": "Monterrey — actualidad de la ciudad mexicana",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"humbertomorais": {
+"id": "humbertomorais",
+"titulo": "Humberto Morais — novedades del personaje",
+"tipo": "Noticia",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"simonemendes": {
+"id": "simonemendes",
+"titulo": "Simone Mendes — música y actualidad de la artista",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"navidad_korea_2": {
+"id": "navidad_korea_2",
+"titulo": "Feliz Navidad — festejos de fin de año",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"furkanhareketitertemizdir": {
+"id": "furkanhareketitertemizdir",
+"titulo": "Furkan Hareketi — debate y tendencia en redes",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"bethlehem": {
+"id": "bethlehem",
+"titulo": "Belén — celebraciones y espíritu navideño",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"michaela": {
+"id": "michaela",
+"titulo": "Michaela — tendencia de conversación en redes",
+"tipo": "Cultura pop",
+"categoria": "Otros",
+"ts": 1798134513.426927,
+"lite": true
+},
+"quiniela": {
+"id": "quiniela",
+"titulo": "Quiniela — resultados y sorteos en vivo",
+"tipo": "Real time",
+"categoria": "Consumo y Productos",
+"ts": 1798134513.426927,
+"lite": true
+},
+"mazda3deportivo": {
+"id": "mazda3deportivo",
+"titulo": "Mazda 3 deportivo — lanzamiento y pasión motor",
+"tipo": "Consumo",
+"categoria": "Consumo y Productos",
+"ts": 1798134513.426927,
+"lite": true
+},
+"horariomercadonahoy": {
+"id": "horariomercadonahoy",
+"titulo": "Horario Mercadona hoy — consultas de compras",
+"tipo": "Consumo",
+"categoria": "Consumo y Productos",
+"ts": 1798134513.426927,
+"lite": true
+},
+"laguardia": {
+"id": "laguardia",
+"titulo": "LaGuardia — estado de vuelos y transporte",
+"tipo": "Noticia",
+"categoria": "Consumo y Productos",
+"ts": 1798134513.426927,
+"lite": true
+},
+"earthquake": {
+"id": "earthquake",
+"titulo": "Terremoto — noticias sobre sismos recientes",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"nativity": {
+"id": "nativity",
+"titulo": "Natividad — tradiciones de pesebres y fiestas",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"sensacaotermica": {
+"id": "sensacaotermica",
+"titulo": "Sensación térmica — clima, calor y alertas",
+"tipo": "Real time",
+"categoria": "Bienestar y Fitness",
+"ts": 1798134513.426927,
+"lite": true
+},
+"melate4308": {
+"id": "melate4308",
+"titulo": "Melate 4308 — resultados de lotería",
+"tipo": "Real time",
+"categoria": "Consumo y Productos",
+"ts": 1798134513.426927,
+"lite": true
+},
+"robo": {
+"id": "robo",
+"titulo": "Robo — crónica policial y seguridad",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"trabzonsporvssebatgenclikspor": {
+"id": "trabzonsporvssebatgenclikspor",
+"titulo": "Trabzonspor vs Sebat — historial y partidos",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"nicocollins": {
+"id": "nicocollins",
+"titulo": "Nico Collins — desempeño en la NFL",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"windows3": {
+"id": "windows3",
+"titulo": "Windows 3 — nostalgia por la informática retro",
+"tipo": "Cultura pop",
+"categoria": "IA y Tech",
+"ts": 1798134513.426927,
+"lite": true
+},
+"qazihits1": {
+"id": "qazihits1",
+"titulo": "QAZI HITS 1 — lanzamientos y listas musicales",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"devonta": {
+"id": "devonta",
+"titulo": "Devonta — actualidad deportiva y fichajes",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"tribunalrulingslowerlandlordrents": {
+"id": "tribunalrulingslowerlandlordrents",
+"titulo": "Alquileres — fallos judiciales sobre precios",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"tyrus": {
+"id": "tyrus",
+"titulo": "Tyrus — actualidad del luchador y personalidad",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"walmart": {
+"id": "walmart",
+"titulo": "Walmart — horarios especiales de apertura en fiestas",
+"tipo": "Consumo",
+"categoria": "Consumo y Productos",
+"ts": 1798134513.426927,
+"lite": true
+},
+"santacompleto": {
+"id": "santacompleto",
+"titulo": "Santa misión cumplida — humor navideño",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"whereissantarightnow": {
+"id": "whereissantarightnow",
+"titulo": "Dónde está Santa ahora — radar navideño en vivo",
+"tipo": "Real time",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"anthonyjoshuarematchcalloutboxing": {
+"id": "anthonyjoshuarematchcalloutboxing",
+"titulo": "Anthony Joshua — nuevo desafío en el boxeo",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"papanoel_korea": {
+"id": "papanoel_korea",
+"titulo": "Papá Noel — espíritu navideño en Asia",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"485migviews": {
+"id": "485migviews",
+"titulo": "485M IG Views — récords virales en Instagram",
+"tipo": "Cultura pop",
+"categoria": "IA y Tech",
+"ts": 1798134513.426927,
+"lite": true
+},
+"russiasummonsbenwallace": {
+"id": "russiasummonsbenwallace",
+"titulo": "Rusia convoca a Ben Wallace — geopolítica",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"merrychrysler": {
+"id": "merrychrysler",
+"titulo": "Merry Chrysler — meme clásico de internet",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"horaciobeamonte": {
+"id": "horaciobeamonte",
+"titulo": "Horacio Beamonte — trayectoria del actor",
+"tipo": "Noticia",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"bizum": {
+"id": "bizum",
+"titulo": "Bizum — pagos instantáneos y economía cotidiana",
+"tipo": "Consumo",
+"categoria": "Consumo y Productos",
+"ts": 1798134513.426927,
+"lite": true
+},
+"asda": {
+"id": "asda",
+"titulo": "Asda — ofertas de supermercados y compras",
+"tipo": "Consumo",
+"categoria": "Consumo y Productos",
+"ts": 1798134513.426927,
+"lite": true
+},
+"merry_merry_kr": {
+"id": "merry_merry_kr",
+"titulo": "Muy feliz Navidad — saludos festivos",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"newmexicobowl": {
+"id": "newmexicobowl",
+"titulo": "New Mexico Bowl — fútbol americano universitario",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"kevinoleary": {
+"id": "kevinoleary",
+"titulo": "Kevin O'Leary — declaraciones sobre negocios y finanzas",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"bridgetphillipsononukbirthrate": {
+"id": "bridgetphillipsononukbirthrate",
+"titulo": "Natalidad en UK — debate político sobre la familia",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"regalos_navidad_kr": {
+"id": "regalos_navidad_kr",
+"titulo": "Regalos de Navidad — compras y tradiciones",
+"tipo": "Consumo",
+"categoria": "Consumo y Productos",
+"ts": 1798134513.426927,
+"lite": true
+},
+"maligayangpasko": {
+"id": "maligayangpasko",
+"titulo": "Maligayang Pasko — saludos navideños en filipino",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"robertokovalick": {
+"id": "robertokovalick",
+"titulo": "Roberto Kovalick — periodismo y actualidad TV",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"finlandia": {
+"id": "finlandia",
+"titulo": "Finlandia — turismo, cultura y actualidad",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"yonsen_toushin": {
+"id": "yonsen_toushin",
+"titulo": "Yonsen Toushin — comedia y humor japonés",
+"tipo": "Humor",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"cancun": {
+"id": "cancun",
+"titulo": "Cancún — destinos turísticos y viajes",
+"tipo": "Estilo de vida",
+"categoria": "Comida y Bebida",
+"ts": 1798134513.426927,
+"lite": true
+},
+"kevinsinfield": {
+"id": "kevinsinfield",
+"titulo": "Kevin Sinfield — homenajes y campañas solidarias del deportista",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"centrocriptologiconacional": {
+"id": "centrocriptologiconacional",
+"titulo": "Centro Criptológico Nacional — ciberseguridad y alertas oficiales",
+"tipo": "Noticia",
+"categoria": "IA y Tech",
+"ts": 1798134513.426927,
+"lite": true
+},
+"yearend2026roundups": {
+"id": "yearend2026roundups",
+"titulo": "Year-end 2026 roundups — balances y listas con lo mejor del año",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"ischickfilaopenonchristmaseve": {
+"id": "ischickfilaopenonchristmaseve",
+"titulo": "Chick-fil-A en Navidad — horarios y apertura en Nochebuena",
+"tipo": "Consumo",
+"categoria": "Comida y Bebida",
+"ts": 1798134513.426927,
+"lite": true
+},
+"luchador": {
+"id": "luchador",
+"titulo": "Luchador — luto en la lucha libre por trágicos accidentes",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"desayuno": {
+"id": "desayuno",
+"titulo": "Desayuno — ideas, recetas y tendencias gastronómicas matutinas",
+"tipo": "Estilo de vida",
+"categoria": "Comida y Bebida",
+"ts": 1798134513.426927,
+"lite": true
+},
+"nolongeralittleboy": {
+"id": "nolongeralittleboy",
+"titulo": "No Longer a Little Boy — expresiones de crecimiento personal",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"cookout": {
+"id": "cookout",
+"titulo": "Cookout — cultura de asados y reuniones al aire libre",
+"tipo": "Estilo de vida",
+"categoria": "Comida y Bebida",
+"ts": 1798134513.426927,
+"lite": true
+},
+"harrypotterserie": {
+"id": "harrypotterserie",
+"titulo": "Harry Potter serie — novedades sobre la adaptación de HBO",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"sommongontpopdebut": {
+"id": "sommongontpopdebut",
+"titulo": "Sommong T-Pop Debut — lanzamientos en la escena musical asiática",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"domiialivelyatlivehouse": {
+"id": "domiialivelyatlivehouse",
+"titulo": "Domii a lively at livehouse — presentaciones musicales en vivo",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"christthelord": {
+"id": "christthelord",
+"titulo": "Christ the Lord — referencias religiosas y mensajes festivos",
+"tipo": "Cultura pop",
+"categoria": "Otros",
+"ts": 1798134513.426927,
+"lite": true
+},
+"めりーくりすます": {
+"id": "めりーくりすます",
+"titulo": "Feliz Navidad — saludos y tendencias festivas en Japón",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"ginjayatefm": {
+"id": "ginjayatefm",
+"titulo": "Ginjay at EFM — transmisiones y música en radios juveniles",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"apollo8": {
+"id": "apollo8",
+"titulo": "Apollo 8 — hitos históricos y exploración espacial",
+"tipo": "Noticia",
+"categoria": "IA y Tech",
+"ts": 1798134513.426927,
+"lite": true
+},
+"mullinsmurderdown110claim": {
+"id": "mullinsmurderdown110claim",
+"titulo": "Mullin's murder claim — debate político sobre estadísticas de crimen",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"emilyinparis": {
+"id": "emilyinparis",
+"titulo": "Emily in Paris — moda, viajes y estrenos de la serie",
+"tipo": "Estilo de vida",
+"categoria": "Belleza y Moda",
+"ts": 1798134513.426927,
+"lite": true
+},
+"해피 크리스마스": {
+"id": "해피 크리스마스",
+"titulo": "Feliz Navidad — saludos y celebraciones festivas en Corea",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"aircraftlavatory": {
+"id": "aircraftlavatory",
+"titulo": "Aircraft lavatory — curiosidades y situaciones virales en vuelos",
+"tipo": "Humor",
+"categoria": "Otros",
+"ts": 1798134513.426927,
+"lite": true
+},
+"crowwoodgolfclubadministration": {
+"id": "crowwoodgolfclubadministration",
+"titulo": "Crow Wood Golf Club — problemas financieros en clubes deportivos",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"cliffboothmovie": {
+"id": "cliffboothmovie",
+"titulo": "Cliff Booth movie — especulaciones sobre spin-offs de Tarantino",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"davidasavior": {
+"id": "davidasavior",
+"titulo": "David a Savior — expresiones de fe y contenido espiritual",
+"tipo": "Cultura pop",
+"categoria": "Otros",
+"ts": 1798134513.426927,
+"lite": true
+},
+"fullmoontonight": {
+"id": "fullmoontonight",
+"titulo": "Full moon tonight — avistamientos de superlunas y astronomía",
+"tipo": "Estilo de vida",
+"categoria": "IA y Tech",
+"ts": 1798134513.426927,
+"lite": true
+},
+"stanfordfootball": {
+"id": "stanfordfootball",
+"titulo": "Stanford football — partidos universitarios y torneos de básquet",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"maytecampos": {
+"id": "maytecampos",
+"titulo": "Mayte Campos — polémicas y declaraciones en medios españoles",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"kairi": {
+"id": "kairi",
+"titulo": "Kairi — personajes virales de videojuegos y animación",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"mormonmissionary": {
+"id": "mormonmissionary",
+"titulo": "Mormon missionary — debates e historias sobre misiones religiosas",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"mipobreangelito": {
+"id": "mipobreangelito",
+"titulo": "Mi Pobre Angelito — clásico navideño en maratones de TV",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"legalization": {
+"id": "legalization",
+"titulo": "Legalization — debates legislativos sobre nuevas normativas",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"ppwmagicalparagon": {
+"id": "ppwmagicalparagon",
+"titulo": "PPW Magical Paragon — eventos y novedades de lucha libre",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1798134513.426927,
+"lite": true
+},
+"mykoladmytrovychleontovychcarolofthebellswjohnwilliams": {
+"id": "mykoladmytrovychleontovychcarolofthebellswjohnwilliams",
+"titulo": "Carol of the Bells — versiones sinfónicas navideñas icónicas",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
+"lite": true
+},
+"temperatura": {
+"id": "temperatura",
+"titulo": "Temperatura — olas de calor y pronósticos del clima en playas",
+"tipo": "Real time",
+"categoria": "Bienestar y Fitness",
+"ts": 1798134513.426927,
+"lite": true
+},
+"propublicatracesmoneytotrump": {
+"id": "propublicatracesmoneytotrump",
+"titulo": "ProPublica investiga a Trump — informes sobre criptomonedas y finanzas",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798134513.426927,
+"lite": true
+},
+"jonasbrotherslikeitschristmas": {
+"id": "jonasbrotherslikeitschristmas",
+"titulo": "Jonas Brothers - Like It's Christmas — hits festivos en Spotify",
+"tipo": "Audio",
+"categoria": "Música y Entretenimiento",
+"ts": 1798134513.426927,
 "lite": true
 }
 }
