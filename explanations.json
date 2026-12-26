@@ -7340,11 +7340,19 @@
 },
 "elgranwyoming": {
 "id": "elgranwyoming",
-"titulo": "El Gran Wyoming — actualidad del conductor televisivo",
+"titulo": "El Gran Wyoming — Presentador español en tendencia por monólogos de actualidad",
+"explicacion": "El conductor del programa español El Intermedio es tendencia por sus análisis satíricos sobre la coyuntura política internacional. No conviene para marcas locales por involucrar debates políticos de otro país.",
 "tipo": "Noticia",
-"categoria": "Música y Entretenimiento",
-"ts": 1797501227.373741,
-"lite": true
+"categoria": "Noticias y Política",
+"hashtags": [
+"#ElGranWyoming",
+"#ElIntermedio"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Aborda debates de política partidaria y opinión pública.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
 },
 "tonystark": {
 "id": "tonystark",
@@ -29886,11 +29894,25 @@
 },
 "isak": {
 "id": "isak",
-"titulo": "Isak — rendimiento del delantero en la Premier League",
-"tipo": "Real time",
+"titulo": "Isak — delantero sueco en la Premier League",
+"explicacion": "Alexander Isak se ha convertido en referente ofensivo y su nombre sube en búsquedas por sus goles recientes. Las marcas de moda o calzado pueden asociarse a su estilo de juego para campañas de performance.",
+"tipo": "Cultura pop",
 "categoria": "Deportes",
-"ts": 1797718368.2670653,
-"lite": true
+"hashtags": [
+"#Isak",
+"#Football",
+"#PremierLeague"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Contenido de fútbol y highlights"
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
 },
 "okan": {
 "id": "okan",
@@ -60416,11 +60438,20 @@
 },
 "taiwan": {
 "id": "taiwan",
-"titulo": "Taiwán — actualidad geopolítica y tecnológica",
+"titulo": "Taiwán — Tensiones geopolíticas y defensivas en la región",
+"explicacion": "Taiwán es tendencia internacional por noticias sobre maniobras militares y relaciones bilaterales complejas. No conviene para marcas por ser un conflicto geopolítico delicado.",
 "tipo": "Noticia",
 "categoria": "Noticias y Política",
-"ts": 1798063384.8666081,
-"lite": true
+"hashtags": [
+"#Taiwan",
+"#Geopolitica",
+"#Internacionales"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Tensión militar y conflicto geopolítico internacional.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
 },
 "bobbyshantz": {
 "id": "bobbyshantz",
@@ -62286,11 +62317,25 @@
 },
 "willriley": {
 "id": "willriley",
-"titulo": "Will Riley — desempeño de la joven promesa del básquet",
-"tipo": "Noticia",
+"titulo": "Will Riley — El joven prospecto del básquet deslumbra en EE. UU.",
+"explicacion": "El talentoso jugador es tendencia por desplegar una gran actuación en la liga universitaria norteamericana. Luzu TV podría repasar sus mejores jugadas en los segmentos dedicados a jóvenes promesas.",
+"tipo": "Real time",
 "categoria": "Deportes",
-"ts": 1798080148.2428017,
-"lite": true
+"hashtags": [
+"#WillRiley",
+"#NCAA",
+"#Basketball"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Permite mostrar jugadas espectaculares en sus resúmenes deportivos."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
 },
 "werwulf": {
 "id": "werwulf",
@@ -75307,11 +75352,20 @@
 },
 "maldives": {
 "id": "maldives",
-"titulo": "Maldivas — Destino turístico de lujo",
-"tipo": "Estilo de vida",
-"categoria": "Consumo y Productos",
-"ts": 1798220970.9670227,
-"lite": true
+"titulo": "Maldivas — Polémica por la prohibición de festejos navideños",
+"explicacion": "El archipiélago se volvió tendencia internacional tras tomar medidas para restringir las celebraciones de Navidad. No conviene para marcas por ser un debate religioso y político sensible.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Maldives",
+"#Noticias",
+"#Navidad"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Controversia política y libertad religiosa.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
 },
 "christmasholidayofficeclosures": {
 "id": "christmasholidayofficeclosures",
@@ -81430,11 +81484,25 @@
 },
 "virginiavsnorthwestern": {
 "id": "virginiavsnorthwestern",
-"titulo": "Virginia vs Northwestern — pronóstico del partido",
+"titulo": "Virginia vs Northwestern — duelo de fútbol universitario",
+"explicacion": "El partido entre Virginia y Northwestern genera expectativa en la temporada de college football y está en tendencia por la cobertura mediática. Las marcas pueden aprovecharlo para contenido en tiempo real o promociones dirigidas a estudiantes.",
 "tipo": "Real time",
 "categoria": "Deportes",
-"ts": 1798302541.9203002,
-"lite": true
+"hashtags": [
+"#Virginia",
+"#Northwestern",
+"#CollegeFootball"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Transmisión o highlights del partido"
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
 },
 "blackburnroversvsbirmingham": {
 "id": "blackburnroversvsbirmingham",
@@ -81670,11 +81738,20 @@
 },
 "russiastrikeskyivaftertruce": {
 "id": "russiastrikeskyivaftertruce",
-"titulo": "Ataques en Kiev — misiles tras fin de tregua navideña",
+"titulo": "Russia strikes Kyiv — Ataque con misiles tras fin de la tregua",
+"explicacion": "Noticia sobre los ataques rusos a la capital de Ucrania al finalizar el alto el fuego. No conviene para marcas por tratarse de un conflicto bélico con víctimas y fuerte carga trágica.",
 "tipo": "Noticia",
 "categoria": "Noticias y Política",
-"ts": 1798302541.9203002,
-"lite": true
+"hashtags": [
+"#Ukraine",
+"#Kyiv",
+"#WorldNews"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Conflicto bélico, ataques armados y pérdida de vidas humanas.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
 },
 "southafricavsengland": {
 "id": "southafricavsengland",
@@ -82122,6 +82199,1823 @@
 "tipo": "Audio",
 "categoria": "Música y Entretenimiento",
 "ts": 1798302541.9203002,
+"lite": true
+},
+"liverpool": {
+"id": "liverpool",
+"titulo": "Liverpool — club inglés con gran historia",
+"explicacion": "Liverpool es uno de los equipos más laureados de Inglaterra y vuelve a estar en boca de todos por sus últimos resultados. Una marca puede usarlo para conectar con fans a través de activaciones deportivas o contenido de lifestyle.",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"hashtags": [
+"#Liverpool",
+"#PremierLeague",
+"#Fútbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Puede crear streams o highlights para su audiencia"
+},
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Activaciones de moda y gastronomía para hinchas"
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"chasebrown": {
+"id": "chasebrown",
+"titulo": "Chase Brown — corredor emergente de la NFL",
+"explicacion": "Chase Brown está ganando notoriedad en la NFL como running back prometedor y su nombre aparece en búsquedas. Las marcas deportivas pueden usar su imagen para campañas de performance o contenido de deporte americano.",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"hashtags": [
+"#ChaseBrown",
+"#NFL",
+"#Football"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Cobertura de deportes norteamericanos"
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"jamesmadisonvspittinfenwaybowl": {
+"id": "jamesmadisonvspittinfenwaybowl",
+"titulo": "James Madison vs Pitt — Fenway Bowl",
+"explicacion": "El Fenway Bowl enfrenta a JMU y Pitt, generando conversación en el fútbol universitario estadounidense. Una marca puede crear activaciones de watch‑party o contenido de apuestas deportivas responsable.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#FenwayBowl",
+"#JMU",
+"#Pitt"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Cobertura del bowl para su audiencia"
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"wirtz": {
+"id": "wirtz",
+"titulo": "Wirtz — joven talento del fútbol alemán",
+"explicacion": "Timo Wirtz destaca en la Bundesliga y su nombre aparece en tendencias por su rendimiento. Marcas de ropa deportiva pueden usar su imagen para conectar con público joven y fanático del fútbol.",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"hashtags": [
+"#Wirtz",
+"#Bundesliga",
+"#Football"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Cobertura de fútbol europeo"
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"kwanzaa": {
+"id": "kwanzaa",
+"titulo": "Kwanzaa — celebración afrodescendiente de 7 días",
+"explicacion": "Kwanzaa vuelve a estar en tendencia por eventos y reflexiones sobre cultura afro en América. Las marcas pueden crear activaciones de responsabilidad social o productos temáticos sin caer en apropiación.",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Kwanzaa",
+"#CulturaAfro",
+"#Celebración"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Eventos de moda y gastronomía con temática cultural"
+},
+{
+"cliente": "Pasito",
+"por_que": "Premios por pasos durante la semana de Kwanzaa"
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"fulhamxbrighton": {
+"id": "fulhamxbrighton",
+"titulo": "Fulham vs Brighton — duelo de la Premier League",
+"explicacion": "El encuentro entre Fulham y Brighton genera expectativa en la jornada de la Premier y aparece en búsquedas de aficionados. Las marcas pueden lanzar promos de tiempo real o contenido de fan engagement.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Fulham",
+"#Brighton",
+"#PremierLeague"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Live streaming o highlights del partido"
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"evertonvssunderland": {
+"id": "evertonvssunderland",
+"titulo": "Everton vs Sunderland — clásico inglés",
+"explicacion": "Everton y Sunderland se enfrentan en la liga y el partido está en tendencia por la rivalidad histórica. Es una oportunidad para marcas de cerveza, ropa o experiencias deportivas en tiempo real.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Everton",
+"#Sunderland",
+"#PremierLeague"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Cobertura del clásico para su comunidad"
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"premierleague": {
+"id": "premierleague",
+"titulo": "#PremierLeague — la liga inglesa en foco",
+"explicacion": "El hashtag #PremierLeague sigue en tendencia por los resultados y polémicas de la temporada. Las marcas pueden usarlo para campañas de contenido deportivo o activaciones de consumo en bares y eventos.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#PremierLeague",
+"#Fútbol",
+"#England"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Contenido diario de la liga"
+},
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Eventos de watch‑party en sus locales"
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"wizardstrailblazers": {
+"id": "wizardstrailblazers",
+"titulo": "Wizards vs Trail Blazers — duelo de la NBA",
+"explicacion": "El partido entre Washington Wizards y Portland Trail Blazers vuelve a estar en tendencia por la temporada de la NBA. Marcas de bebidas energéticas o ropa urbana pueden crear activaciones de juego en vivo.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Wizards",
+"#TrailBlazers",
+"#NBA"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Transmisión o clips de la NBA"
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"nancyduplaa": {
+"id": "nancyduplaa",
+"titulo": "Nancy Dupláa — actriz y figura mediática argentina",
+"explicacion": "Nancy Dupláa vuelve a ser buscada tras su participación en series y campañas publicitarias. Las marcas de moda o belleza pueden asociarse a su imagen para conectar con público femenino.",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#NancyDupláa",
+"#TVArgentina",
+"#Estilo"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Colaboraciones de moda con la actriz"
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"maximilianozalazar": {
+"id": "maximilianozalazar",
+"titulo": "Maximiliano Zalazar — futbolista emergente argentino",
+"explicacion": "Maximiliano Zalazar está ganando notoriedad en el fútbol local y su nombre aparece en búsquedas deportivas. Las marcas deportivas pueden usar su imagen para campañas de jóvenes talentos.",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"hashtags": [
+"#MaximilianoZalazar",
+"#Fútbol",
+"#Argentina"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Cobertura de fútbol argentino"
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"ascendente": {
+"id": "ascendente",
+"titulo": "Ascendente — canción o tendencia musical en auge",
+"explicacion": "\"Ascendente\" se posiciona en playlists y redes como tema del momento, generando conversación entre jóvenes. Marcas de streaming o eventos pueden usarlo para playlists temáticas o activaciones en vivo.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#Ascendente",
+"#Música",
+"#Trending"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Crear playlists o eventos musicales"
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"darrenengland": {
+"id": "darrenengland",
+"titulo": "Darren England — Árbitro británico en medio de discusiones por sus fallos",
+"explicacion": "El colegiado es tendencia mundial por polémicas arbitrales durante la jornada de la Premier League. No conviene para marcas al tratarse de controversias deportivas y enojo de la afición.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#DarrenEngland",
+"#PremierLeague"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Discusiones y enojo por fallos arbitrales en el fútbol",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"gomez": {
+"id": "gomez",
+"titulo": "Joe Gomez — El defensor del Liverpool destaca en la jornada inglesa",
+"explicacion": "El futbolista inglés es tendencia global por su rendimiento y titularidad en la Premier League. Luzu TV podría aprovechar la conversación para debatir sobre el desempeño del equipo en sus programas de streaming.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Gomez",
+"#LiverpoolFC",
+"#PremierLeague"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para debates y reacciones futboleras en sus programas en vivo."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"iraola": {
+"id": "iraola",
+"titulo": "Andoni Iraola — El DT del Bournemouth resuena por sus planteos tácticos",
+"explicacion": "El entrenador español se volvió tema de conversación en redes tras dirigir una nueva fecha de la liga inglesa. Luzu TV puede usar su figura para generar análisis deportivo o memes en su grilla diaria.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Iraola",
+"#Bournemouth",
+"#PremierLeague"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Contenido perfecto para la mesa de debate deportivo con tono relajado."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"nunez": {
+"id": "nunez",
+"titulo": "Darwin Núñez — El atacante uruguayo vuelve a ser centro de miradas",
+"explicacion": "El delantero de la selección uruguaya y del Liverpool genera interacciones masivas por sus jugadas en Inglaterra. Luzu TV puede sumarse a la conversación para enganchar al público futbolero rioplatense.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Nunez",
+"#Liverpool",
+"#PremierLeague"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Sumar la figura del delantero uruguayo al show deportivo en vivo."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"perine": {
+"id": "perine",
+"titulo": "Samaje Perine — El corredor de la NFL se destaca en las redes",
+"explicacion": "El atleta estadounidense es tendencia por una actuación determinante en la última jornada de fútbol americano. Luzu TV podría comentarlo dentro de sus resúmenes sobre competencias internacionales.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Perine",
+"#NFL"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Serviría para repasar las mejores jugadas de la NFL en streaming."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"enzo": {
+"id": "enzo",
+"titulo": "Enzo Fernández — El volante argentino causa furor tras su partido",
+"explicacion": "El mediocampista campeón del mundo genera conversación local tras lucirse en Europa. Luzu TV puede reaccionar a sus mejores momentos y enganchar a la audiencia apasionada por la Scaloneta.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Enzo",
+"#EnzoFernandez",
+"#Argentina"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Genera alto enganche en la audiencia joven seguidora del fútbol nacional."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"26dediciembre": {
+"id": "26dediciembre",
+"titulo": "26 de diciembre — Conversación posnavideña y sorteos de fin de año",
+"explicacion": "La fecha registra alto volumen de búsqueda en Argentina por los resultados de quiniela y la vuelta a la rutina tras Navidad. Pasito o Entrenuts pueden usarla para invitar a retomar hábitos saludables.",
+"tipo": "Real time",
+"categoria": "Estilo de vida",
+"hashtags": [
+"#26DeDiciembre",
+"#PosNavidad",
+"#FinDeAño"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Pasito",
+"por_que": "Motivar a salir a caminar para 'compensar' los excesos navideños."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Proponer recetas livianas y nutritivas para los días entre fiestas."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"bringanistoittihad": {
+"id": "bringanistoittihad",
+"titulo": "#BringAnisToIttihad — Hinchas piden la llegada del volante tunecino",
+"explicacion": "Los fanáticos del Al-Ittihad convirtieron en tendencia global este pedido para fichar a Anis Ben Slimane. Luzu TV puede usar el tema para ilustrar el poder de la comunidad digital en las decisiones futbolísticas.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#BringAnisToIttihad",
+"#AlIttihad"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal como disparador sobre la cultura de redes y el fútbol internacional."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"bancodobrasil": {
+"id": "bancodobrasil",
+"titulo": "Banco do Brasil — Novedades sobre el sistema financiero brasileño",
+"explicacion": "La entidad bancaria suma búsquedas en la región por novedades operativas e institucionales. Juntala Podcast podría usarlo de contexto para debatir sobre la banca pública y la inclusión financiera en América Latina.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#BancoDoBrasil",
+"#Finanzas"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Tema de coyuntura bancaria que puede acarrear reclamos de clientes",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"entrerios": {
+"id": "entrerios",
+"titulo": "Entre Ríos — Actualidad informativa y turística de la provincia",
+"explicacion": "La provincia litoraleña registra un aumento de búsquedas locales por noticias de temporada y movimiento regional. No conviene para marcas al tratarse de agendas informativas variables con posible sesgo político o climático.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#EntreRios",
+"#Noticias"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Coyuntura informativa provincial con temáticas políticas o climáticas",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"szoboszlai": {
+"id": "szoboszlai",
+"titulo": "Dominik Szoboszlai — El mediocampista húngaro es furor en redes",
+"explicacion": "El jugador del Liverpool vuelve a destacarse en las tendencias globales tras un nuevo encuentro. Luzu TV puede mostrar sus mejores remates para conectar con la audiencia apasionada por la liga inglesa.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Szoboszlai",
+"#Liverpool"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Un gran recurso para armar clips de jugadas destacadas del fútbol europeo."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"munoz": {
+"id": "munoz",
+"titulo": "Daniel Muñoz — El lateral colombiano brilla en el fútbol europeo",
+"explicacion": "El marcador de punta genera volumen de conversación en redes gracias a su rendimiento en la Premier League. Luzu TV podría incluir su caso al repasar el presente de los futbolistas sudamericanos.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Munoz",
+"#PremierLeague"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Sirve para enriquecer el bloque de análisis de deportistas sudamericanos."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"josecoronado": {
+"id": "josecoronado",
+"titulo": "José Coronado — Reconocido actor español en boca de todos",
+"explicacion": "El protagonista ibérico es tendencia por nuevos estrenos y producciones audiovisuales muy vistas en la región. Luzu TV puede usar su figura dentro del segmento de recomendaciones de series y cine.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#JoseCoronado",
+"#Cine",
+"#Series"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Un disparador ideal para debatir sobre producciones en plataformas de streaming."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"deniavdija": {
+"id": "deniavdija",
+"titulo": "Deni Avdija — La figura de la NBA suma elogios por su juego",
+"explicacion": "El basquetbolista es tendencia por haber completado una planilla estadística espectacular en su último juego. Luzu TV puede mostrar sus volcadas e historias para alimentar la cobertura de la NBA.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#DeniAvdija",
+"#NBA"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Aporta material atractivo para las noticias deportivas internacionales."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"estadioalbertojarmandolabombonera": {
+"id": "estadioalbertojarmandolabombonera",
+"titulo": "La Bombonera — El histórico estadio de Boca es tendencia en redes",
+"explicacion": "El estadio de Boca Juniors es tendencia en Argentina por novedades y debates futboleros en torno a la cancha. Se puede aprovechar para armar contenidos sobre la pasión futbolera porteña o lugares icónicos de la ciudad.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#LaBombonera",
+"#BocaJuniors",
+"#FútbolArgentino"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Para armar debates y reacciones futboleras en sus programas de streaming."
+},
+{
+"cliente": "Pasito",
+"por_que": "Para proponer caminatas futboleras o recorridos por lugares emblemáticos de CABA."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"newmci": {
+"id": "newmci",
+"titulo": "#NEWMCI — Cruce clave entre Newcastle y Manchester City",
+"explicacion": "Es tendencia por el partido caliente de la Premier League entre Newcastle y Manchester City. Se puede usar en redes para hacer encuestas en vivo, memes o comentar las jugadas destacadas.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NEWMCI",
+"#PremierLeague",
+"#ManCity"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para la mesa de deportes o reacciones en vivo durante el streaming."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"beaupribula": {
+"id": "beaupribula",
+"titulo": "Beau Pribula — Destacada actuación del mariscal de campo de Penn State",
+"explicacion": "El mariscal de Penn State se volvió viral tras una gran jugada en el fútbol americano universitario. Al ser un tema muy específico de Estados Unidos, no tiene gran impacto para el público local.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#BeauPribula",
+"#PennState",
+"#CollegeFootball"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"itsmeitsverity": {
+"id": "itsmeitsverity",
+"titulo": "It's Me, It's Verity — Meme de presentación dramática e irónica",
+"explicacion": "Es un formato viral donde la gente usa el audio 'It's me, it's Verity' para presentarse con tono exagerado. Las marcas pueden adaptarlo para mostrar productos estrella o presentar a su equipo con humor.",
+"tipo": "Formato",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#ItsMeItsVerity",
+"#MemeFormat",
+"#TrendingAudio"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Para que los conductores recreen el meme en TikTok o Instagram."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Para presentar un producto estrella de forma divertida en reels."
+},
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Para hacer un video humorístico de presentación de outfits o marcas del shopping."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"tierrasanta": {
+"id": "tierrasanta",
+"titulo": "Tierra Santa — Principio de incendio en el parque temático porteño",
+"explicacion": "Se volvió tendencia en el país por un incendio reportado en el predio del parque temático en Costanera. No conviene para marcas por tratarse de un siniestro y un hecho trágico.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#TierraSanta",
+"#Costanera",
+"#Noticias"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Siniestro e incendio en un predio público.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"fonzedeiceridehirsizdisarida": {
+"id": "fonzedeiceridehirsizdisarida",
+"titulo": "#FonzedeicerideHirsizDisarida — Protesta y reclamo político en Turquía",
+"explicacion": "Es un hashtag viral en Turquía referente a protestas y reclamos contra la justicia local. No conviene para marcas por ser un conflicto político e institucional de otro país.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#FonzedeicerideHirsizDisarida"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Protesta y debate político-judicial internacional.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"alexsmithfail": {
+"id": "alexsmithfail",
+"titulo": "Alex Smith Fail — Video viral sobre un blooper divertido",
+"explicacion": "Es tendencia un video donde se ve un error o blooper gracioso que la gente comparte en redes (suposición basada en el término). Es ideal para que las marcas jueguen con memes sobre pequeñas metidas de pata cotidianas.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#AlexSmithFail",
+"#Fail",
+"#Bloopers"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Perfecto para reaccionar en vivo y reírse de bloopers de la comunidad."
+},
+{
+"cliente": "Pasito",
+"por_que": "Para sumar humor sobre tropezones o pequeñas fallas al intentar cumplir la meta de pasos."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"ministrodeeconomia": {
+"id": "ministrodeeconomia",
+"titulo": "Ministro de Economía — Anuncios y coyuntura económica en Argentina",
+"explicacion": "Es tendencia en el país debido a las declaraciones y medidas informadas por el Ministerio de Economía. No conviene para marcas por involucrar política partidaria y discusiones de alta polarización.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Economia",
+"#Argentina",
+"#Medidas"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Política partidaria y polarización económica nacional.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"happybirthdaysalmankhan": {
+"id": "happybirthdaysalmankhan",
+"titulo": "#HappyBirthdaySalmanKhan — Saludos por el cumpleaños del actor indio",
+"explicacion": "Es tendencia global por los festejos de los fanáticos al ícono del cine de Bollywood. Salvo para contenidos sobre cine o trivia pop internacional, no tiene mucha tracción local.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#HappyBirthdaySalmanKhan",
+"#Bollywood",
+"#SalmanKhan"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"kerkez": {
+"id": "kerkez",
+"titulo": "Kerkez — Desempeño y rumores de mercado del futbolista húngaro",
+"explicacion": "El lateral Milos Kerkez es tendencia por sus grandes actuaciones en la Premier League y posibles pases de club. Funciona bien en contenidos de deportes para debatir sobre promesas jóvenes del fútbol europeo.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Kerkez",
+"#Bournemouth",
+"#PremierLeague"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Para comentar en la sección de deportes sobre jóvenes promesas del fútbol internacional."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"hull": {
+"id": "hull",
+"titulo": "Hull — Novedades y debate deportivo sobre la ciudad e institución",
+"explicacion": "Es tendencia en redes internacionales por resultados deportivos recientes vinculados a la ciudad británica (suposición por falta de datos). No presenta un gancho claro para marcas en el mercado argentino.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#Hull",
+"#Sports"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"tartu": {
+"id": "tartu",
+"titulo": "Tartu — Tendencia vinculada a cultura, turismo y viajes",
+"explicacion": "La ciudad europea es tendencia por eventos culturales y turísticos que destacan su arquitectura (suposición por contexto). Podría aprovecharse para contenidos de estilo de vida sobre destinos exóticos de viaje.",
+"tipo": "Estilo de vida",
+"categoria": "Otros",
+"hashtags": [
+"#Tartu",
+"#Travel",
+"#Lifestyle"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Para incluir en notas de blog o redes sobre viajes y destinos lifestyle exóticos."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"notredamerepublicanscubapost": {
+"id": "notredamerepublicanscubapost",
+"titulo": "Notre Dame Republicans — Polémica publicación estudiantil sobre Cuba",
+"explicacion": "Un grupo de estudiantes republicanos generó repudio en redes tras publicar un mensaje belicista hacia Cuba. No conviene para marcas por tratarse de una fuerte polémica de política exterior e ideología.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#NotreDame",
+"#Cuba",
+"#Polemica"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Discurso belicista, política exterior y controversia ideológica.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"trailblazersvswizards": {
+"id": "trailblazersvswizards",
+"titulo": "Trail Blazers vs Wizards — Partido de la NBA entre Portland y Washington",
+"explicacion": "Se trata del enfrentamiento entre los Portland Trail Blazers y los Washington Wizards en la NBA, generando búsquedas por el resultado. Para marcas locales no representa una oportunidad clara al ser un partido de fase regular de nicho.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NBA",
+"#RipCity",
+"#Wizards"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"thegrimloverep5": {
+"id": "thegrimloverep5",
+"titulo": "#TheGrimLoverEP5 — Estreno del nuevo episodio de la serie web",
+"explicacion": "Es la emisión del quinto episodio de la serie The Grim Lover, muy comentado por su comunidad de fanáticos en redes. Una marca de entretenimiento podría aprovecharlo para interactuar con la audiencia joven si consume este contenido.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#TheGrimLoverEP5",
+"#TheGrimLover",
+"#KDrama"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"bodega": {
+"id": "bodega",
+"titulo": "Bodega — Búsquedas de enoturismo, experiencias y vinos en Argentina",
+"explicacion": "Es tendencia por usuarios que buscan recomendaciones de bodegas, degustaciones y promociones de vinos en el país. Las marcas de estilo de vida o centros comerciales pueden aprovechar para dar a conocer sus espacios gastronómicos o selecciones gourmet.",
+"tipo": "Consumo",
+"categoria": "Comida y Bebida",
+"hashtags": [
+"#Bodega",
+"#VinosArgentinos",
+"#Enoturismo"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Permite promocionar su propuesta gastronómica, bodegas boutique y eventos de degustación."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"adela": {
+"id": "adela",
+"titulo": "Adela — Mención viral sobre una figura mediática en redes",
+"explicacion": "Suposición: tendencia vinculada a una figura pública o personaje llamado Adela en conversación activa en redes sociales. Conviene esperar a que se aclare el contexto antes de sumarse con la marca.",
+"tipo": "Real time",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#Adela"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Sin contexto claro del motivo del trend, riesgo de asociarse a polémicas.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"doja": {
+"id": "doja",
+"titulo": "Doja — Tendencia sobre la cantante estadounidense Doja Cat",
+"explicacion": "La artista Doja Cat es tendencia por sus últimas publicaciones o lanzamientos musicales en plataformas globales. Es una excelente oportunidad para medios de entretenimiento jóvenes que cubren la cultura pop y tendencias urbanas.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"#DojaCat",
+"#Doja",
+"#PopCulture"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Ideal para debatir en vivo sus novedades musicales y estética dentro de la grilla de streaming."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"teslaenergy": {
+"id": "teslaenergy",
+"titulo": "Tesla Energy — Lanzamiento de soluciones solares y baterías en UK",
+"explicacion": "La compañía es tendencia tras el lanzamiento de sus servicios de energía limpia residencial en el Reino Unido. Sirve para marcas de negocios o finanzas que quieran analizar el impacto de la innovación tecnológica en el mercado.",
+"tipo": "Noticia",
+"categoria": "IA y Tech",
+"hashtags": [
+"#TeslaEnergy",
+"#Tesla",
+"#TechNews"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Juntala Podcast",
+"por_que": "Permite analizar el modelo de negocios energéticos de Tesla y su impacto bursátil."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"pozo": {
+"id": "pozo",
+"titulo": "Pozo — Búsquedas sobre un rescate o incidente en España",
+"explicacion": "Suposición: el término es tendencia en España por las tareas de rescate u operativo ante un accidente en un pozo. No conviene para marcas por estar asociado a una situación trágica o de emergencia.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#Urgent",
+"#Noticias"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Relacionado con posibles accidentes, tragedias o emergencias.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"girljunk": {
+"id": "girljunk",
+"titulo": "#girljunk — Trend donde muestran objetos pequeños guardados sin uso",
+"explicacion": "Es un formato viral de redes donde las chicas muestran esos pequeños accesorios o snacks que llevan siempre encima pero no tienen mucha utilidad. Es perfecto para que las marcas muestren de forma graciosa los productos 'infaltables' de su catálogo.",
+"tipo": "Humor",
+"categoria": "Cultura y Memes",
+"hashtags": [
+"#GirlJunk",
+"#Trend",
+"#Lifestyle"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Alcorta Shopping",
+"por_que": "Pueden hacer un reel mostrando los pequeños accesorios o maquillaje esenciales de sus marcas."
+},
+{
+"cliente": "Entrenuts",
+"por_que": "Pueden sumarse mostrando sus barritas o snacks saludables como el 'junk' infaltable en el bolso."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"illinoisvsunc": {
+"id": "illinoisvsunc",
+"titulo": "Illinois vs UNC — Partido de fútbol americano universitario en EE. UU.",
+"explicacion": "Se trata del partido universitario entre Illinois y North Carolina en la NCAA. No representa una oportunidad para marcas locales por ser un deporte de nicho en el mercado argentino.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#NCAAFootball",
+"#Illinois",
+"#UNC"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"kilmarnockvsrangers": {
+"id": "kilmarnockvsrangers",
+"titulo": "Kilmarnock vs Rangers — Partido de la liga escocesa de fútbol",
+"explicacion": "Encuentro de la Premiership de Escocia que generó búsquedas por el resultado del partido. No resulta relevante para ser aprovechado por marcas del mercado local.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#RangersFC",
+"#Kilmarnock",
+"#ScottishPremiership"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"sarr": {
+"id": "sarr",
+"titulo": "Sarr — Destacada actuación del novato en la NBA",
+"explicacion": "El basquetbolista Alexandre Sarr es tendencia por sus jugadas destacadas en la jornada de la NBA. Puede ser utilizado por programas o contenidos deportivos para repasar las mejores jugadas de la fecha.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"#AlexSarr",
+"#NBA",
+"#Basketball"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"ambitofinanciero": {
+"id": "ambitofinanciero",
+"titulo": "Ámbito Financiero — Búsquedas sobre noticias económicas y mercado en AR",
+"explicacion": "El medio especializado es tendencia por la publicación de novedades económicas, cotizaciones y medidas fiscales. Es una excelente oportunidad para cuentas de educación financiera que buscan analizar el contexto macro de Argentina.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"#AmbitoFinanciero",
+"#Economia",
+"#Finanzas"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Juntala Podcast",
+"por_que": "Ideal para bajar a tierra y explicar en el programa las principales noticias económicas del día."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"rogeriomarcico": {
+"id": "rogeriomarcico",
+"titulo": "Rogério Márcico — Noticias sobre el reconocido actor brasileño",
+"explicacion": "El histórico actor de telenovelas brasileño es tendencia en Brasil debido a novedades sobre su estado de salud o trayectoria. No conviene para marcas locales por tratarse de un tema ajeno y de tinte personal.",
+"tipo": "Noticia",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"RogerioMarcico",
+"Novelas",
+"Brasil"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Tema de salud/vida privada de una figura extranjera sin relevancia local.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"marzolini": {
+"id": "marzolini",
+"titulo": "Marzolini — Conversación deportiva sobre la leyenda de Boca",
+"explicacion": "El nombre de Silvio Marzolini se volvió conversación en el fútbol argentino a raíz de un homenaje, aniversario o debate futbolero en X. Puede ser aprovechado por medios de entretenimiento deportivo o streams para generar debate de leyendas.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"Marzolini",
+"Boca",
+"FutbolArgentino"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Para sumar al debate futbolero o segmento deportivo con tono distendido e histórico."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"chiesa": {
+"id": "chiesa",
+"titulo": "Chiesa — Destacada actuación o novedades del futbolista italiano",
+"explicacion": "Federico Chiesa es tendencia global tras disputar un partido clave o protagonizar rumores de mercado en Europa. Ideal para medios de streaming que cubren actualidad deportiva de manera relajada.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"Chiesa",
+"ChampionsLeague",
+"Futbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Para comentar jugadas o momentos destacados en sus mesas de charla en vivo."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"noahchina": {
+"id": "noahchina",
+"titulo": "Noah China — Viral sobre caso o creador de contenido en China",
+"explicacion": "El término crece en búsquedas en Brasil aparentemente vinculado a un creador o suceso específico ocurrido en China. No conviene para marcas por falta de claridad en el contexto y nula afinidad local.",
+"tipo": "Noticia",
+"categoria": "Otros",
+"hashtags": [
+"Noah",
+"Viral",
+"China"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Falta de contexto claro y sin vinculación con el público argentino.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"frimpong": {
+"id": "frimpong",
+"titulo": "Frimpong — Actuación estelar de Jeremie Frimpong en Europa",
+"explicacion": "El carrilero del Bayer Leverkusen es tendencia tras una jugada o gol determinante en competencias europeas. Podría ser mencionado en transmisiones en vivo que comentan el fútbol internacional.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"Frimpong",
+"Leverkusen",
+"Futbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Luzu TV",
+"por_que": "Para reaccionar a highlights o memes futboleros durante sus programas."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"hornetsvshawks": {
+"id": "hornetsvshawks",
+"titulo": "Hornets vs Hawks — Cruce vibrante de la NBA",
+"explicacion": "Charlotte Hornets y Atlanta Hawks se enfrentaron en un duelo caliente de la NBA que generó picos de búsqueda en Estados Unidos. Es una buena excusa para hablar de rendimiento deportivo y vida activa.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"NBA",
+"Hornets",
+"Hawks"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [
+{
+"cliente": "Pasito",
+"por_que": "Para motivar a la comunidad con la energía del básquet y sumar pasos alentando a tu equipo."
+}
+],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"veraviel": {
+"id": "veraviel",
+"titulo": "Vera Viel — Novedades y salud de la modelo brasileña",
+"explicacion": "La modelo y conductora brasileña es tendencia por actualizaciones sobre su recuperación de salud y su vida familiar. No conviene para marcas comerciales locales por respeto a su intimidad médica.",
+"tipo": "Noticia",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"VeraViel",
+"Famosos",
+"Brasil"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Tema delicado vinculado a la salud de una persona.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"newcastle_ar": {
+"id": "newcastle_ar",
+"titulo": "Newcastle — Partido decisivo del club inglés en X árabe",
+"explicacion": "El club inglés Newcastle United es tendencia en Medio Oriente debido a un partido clave y su estrecho vínculo con el fútbol saudí. No es relevante para marcas argentinas por idioma y lejanía del debate.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"hashtags": [
+"Newcastle",
+"PremierLeague",
+"Futbol"
+],
+"riesgo": "bajo",
+"riesgo_motivo": "",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"kikorivera": {
+"id": "kikorivera",
+"titulo": "Kiko Rivera — Nuevas declaraciones o polémicas del DJ español",
+"explicacion": "El hijo de Isabel Pantoja vuelve a ser tema de conversación en España por declaraciones mediáticas o proyectos musicales. No conviene para marcas por ser chimento de la farándula española sin impacto acá.",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"hashtags": [
+"KikoRivera",
+"Espana",
+"Corazon"
+],
+"riesgo": "medio",
+"riesgo_motivo": "Farándula polémica extranjera que no conecta con marcas premium o locales.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"marbaltico": {
+"id": "marbaltico",
+"titulo": "Mar Báltico — Tensión por incidentes con aeronaves militares",
+"explicacion": "Crece el interés internacional tras reportarse maniobras o intercepciones de aviones militares sobre aguas del Mar Báltico. No conviene para marcas bajo ningún punto de vista por tratarse de un conflicto bélico y geopolítico.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"hashtags": [
+"MarBaltico",
+"Geopolitica",
+"Defensa"
+],
+"riesgo": "alto",
+"riesgo_motivo": "Conflicto militar internacional y riesgo bélico sensible.",
+"encaja": [],
+"ts": 1798318679.3067086,
+"lite": false
+},
+"aguasdesaopedro": {
+"id": "aguasdesaopedro",
+"titulo": "Águas de São Pedro — destino turístico y aguas termales en Brasil",
+"tipo": "Estilo de vida",
+"categoria": "Consumo y Productos",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"americanoaks": {
+"id": "americanoaks",
+"titulo": "American Oaks — carreras de caballos y eventos hípicos en EE. UU.",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"ekitike": {
+"id": "ekitike",
+"titulo": "Ekitike — desempeño y fichajes del joven delantero de fútbol",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"johnukomadu": {
+"id": "johnukomadu",
+"titulo": "John Ukomadu — actualidad y desempeño del jugador de fútbol americano",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"mellisboa": {
+"id": "mellisboa",
+"titulo": "Mel Lisboa — proyectos y apariciones de la reconocida actriz",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"demimoorechristmasfamilyphotos": {
+"id": "demimoorechristmasfamilyphotos",
+"titulo": "Demi Moore Christmas Family Photos — fotos navideñas virales",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"posicionesdewolverhamptonwanderersfootballclubcontraswanseacity": {
+"id": "posicionesdewolverhamptonwanderersfootballclubcontraswanseacity",
+"titulo": "Wolverhampton vs Swansea — posiciones y análisis del partido",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"antoniogates": {
+"id": "antoniogates",
+"titulo": "Antonio Gates — homenajes y trayectoria de la leyenda de la NFL",
+"tipo": "Cultura pop",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"alexandraburke": {
+"id": "alexandraburke",
+"titulo": "Alexandra Burke — presentación en el especial navideño de Masked Singer",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"wizardsxtrailblazers": {
+"id": "wizardsxtrailblazers",
+"titulo": "Wizards vs Trail Blazers — partido y resultados de la NBA",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"hawkshornets": {
+"id": "hawkshornets",
+"titulo": "Hawks vs Hornets — encuentro de básquetbol de la NBA",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"scottbakuladesigningwomenexit": {
+"id": "scottbakuladesigningwomenexit",
+"titulo": "Scott Bakula Designing Women Exit — salida de la serie clásica",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"coltsbengals": {
+"id": "coltsbengals",
+"titulo": "Colts vs Bengals — partido clave de la temporada de la NFL",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"بلالابوعيسي": {
+"id": "بلالابوعيسي",
+"titulo": "Bilal Abu Issa — tendencia de actualidad en Medio Oriente",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"xboxgamepassgameremovals": {
+"id": "xboxgamepassgameremovals",
+"titulo": "Xbox Game Pass — juegos que salen del catálogo este mes",
+"tipo": "Consumo",
+"categoria": "IA y Tech",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"astonvillavsleeds": {
+"id": "astonvillavsleeds",
+"titulo": "Aston Villa vs Leeds United — partidazo en el fútbol inglés",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"hmsglasgow": {
+"id": "hmsglasgow",
+"titulo": "HMS Glasgow — novedades sobre el nuevo buque de la Royal Navy",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"janjaluladasilva": {
+"id": "janjaluladasilva",
+"titulo": "Janja Lula da Silva — agenda y apariciones públicas de la primera dama",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"دوحة": {
+"id": "دوحة",
+"titulo": "Doha — eventos y actualidad en la capital de Catar",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"nascar": {
+"id": "nascar",
+"titulo": "NASCAR — resultados, calendarios y novedades del automovilismo",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"astonvillaxleeds": {
+"id": "astonvillaxleeds",
+"titulo": "Aston Villa x Leeds — previa y clasificaciones en la Premier",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"germanberterame": {
+"id": "germanberterame",
+"titulo": "Germán Berterame — goles y mercado de pases del delantero",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"pinekbeyoglu": {
+"id": "pinekbeyoglu",
+"titulo": "Pinek Beyoğlu — debate y tendencia cultural en Estambul",
+"tipo": "Cultura pop",
+"categoria": "Cultura y Memes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"koumas": {
+"id": "koumas",
+"titulo": "Koumas — actualidad y rendimiento de la joven promesa del fútbol",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"airfranceboeing777": {
+"id": "airfranceboeing777",
+"titulo": "Air France Boeing 777 — incidente o reporte aeronáutico",
+"tipo": "Noticia",
+"categoria": "Consumo y Productos",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"zacefron": {
+"id": "zacefron",
+"titulo": "Zac Efron — nuevos proyectos y actualidad del actor",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"edaddejubilacion": {
+"id": "edaddejubilacion",
+"titulo": "Edad de jubilación — debate sobre reformas previsionales y leyes",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"macca": {
+"id": "macca",
+"titulo": "Macca — homenajes y menciones virales a Paul McCartney",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"scoothenderson": {
+"id": "scoothenderson",
+"titulo": "Scoot Henderson — jugadas destacadas del base de la NBA",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"defesacivil": {
+"id": "defesacivil",
+"titulo": "Defesa Civil — alertas meteorológicos y operativos de seguridad",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"denisvilleneuve": {
+"id": "denisvilleneuve",
+"titulo": "Denis Villeneuve — novedades sobre las próximas películas del director",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"جبللبنان": {
+"id": "جبللبنان",
+"titulo": "Monte Líbano — reportes de actualidad y situación regional",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"mujeresbienestar": {
+"id": "mujeresbienestar",
+"titulo": "Mujeres Bienestar — registros y beneficios del programa social",
+"tipo": "Consumo",
+"categoria": "Consumo y Productos",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"palmaritotochapan": {
+"id": "palmaritotochapan",
+"titulo": "Palmarito Tochapan — reportes de seguridad y noticias locales",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"salevsgloucester": {
+"id": "salevsgloucester",
+"titulo": "Sale vs Gloucester — emoción y resultados en el rugby inglés",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"marcosveras": {
+"id": "marcosveras",
+"titulo": "Marcos Veras — nuevos trabajos y apariciones del actor y comediante",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"avioncisterna": {
+"id": "avioncisterna",
+"titulo": "Avión cisterna — operativos contra incendios y uso de aeronaves",
+"tipo": "Noticia",
+"categoria": "Consumo y Productos",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"askfft": {
+"id": "askfft",
+"titulo": "AskFFT — sesión de preguntas y respuestas con FourFourTwo",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"jmufootball": {
+"id": "jmufootball",
+"titulo": "JMU Football — partidos y actualidad de los James Madison Dukes",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"wasabifenwaybowl": {
+"id": "wasabifenwaybowl",
+"titulo": "Wasabi Fenway Bowl — emociones del fútbol americano universitario",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"horarioliverpool25dediciembre": {
+"id": "horarioliverpool25dediciembre",
+"titulo": "Horario Liverpool 25 de Diciembre — aperturas y tiendas en Navidad",
+"tipo": "Consumo",
+"categoria": "Consumo y Productos",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"gvardiol": {
+"id": "gvardiol",
+"titulo": "Gvardiol — grandes actuaciones del defensor en el fútbol europeo",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"vancepushesrepublicanpopulism": {
+"id": "vancepushesrepublicanpopulism",
+"titulo": "Vance Pushes Republican Populism — tensiones en la política de EE. UU.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"هالسيتي": {
+"id": "هالسيتي",
+"titulo": "Hull City — resultados y actualidad del equipo en la EFL Championship",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"johnegan": {
+"id": "johnegan",
+"titulo": "John Egan — actualidad y fichajes del defensor irlandés",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"quecholac": {
+"id": "quecholac",
+"titulo": "Quecholac — operativos y noticias de la región mexicana",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"mazeo": {
+"id": "mazeo",
+"titulo": "Mazeo — actualidad y menciones virales del artista o creador",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"puebla": {
+"id": "puebla",
+"titulo": "Puebla — eventos, turismo y noticias de la ciudad mexicana",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"terrifier": {
+"id": "terrifier",
+"titulo": "Terrifier — reacciones virales a la saga de cine de terror",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"ipswichtownvsbrentford": {
+"id": "ipswichtownvsbrentford",
+"titulo": "Ipswich Town vs Brentford — partidazo en la Premier League",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"bronco": {
+"id": "bronco",
+"titulo": "Grupo Bronco — legado musical y noticias sobre la banda norteña",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"キエーザ": {
+"id": "キエーザ",
+"titulo": "Federico Chiesa — rendimiento y mercado del delantero italiano",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"possiblebombcyclonethreatenseastcoast": {
+"id": "possiblebombcyclonethreatenseastcoast",
+"titulo": "Ciclón bomba amenaza la costa este — alertas por tormentas",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"bengalsvscolts": {
+"id": "bengalsvscolts",
+"titulo": "Bengals vs Colts — duelo clave en la recta final de la NFL",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"parqueetxebarria": {
+"id": "parqueetxebarria",
+"titulo": "Parque Etxebarria — eventos y actualidad en Bilbao",
+"tipo": "Estilo de vida",
+"categoria": "Cultura y Memes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"moyes": {
+"id": "moyes",
+"titulo": "David Moyes — rumores y actualidad sobre el DT escocés",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"rotherhamunited": {
+"id": "rotherhamunited",
+"titulo": "Rotherham United — partidos y resultados en el ascenso inglés",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"agricultura": {
+"id": "agricultura",
+"titulo": "Agricultura — políticas, innovación y debate sobre el sector rural",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"ダレンイングランド": {
+"id": "ダレンイングランド",
+"titulo": "Darren England — polémicas y arbitrajes en el fútbol inglés",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"drewrosenhaus": {
+"id": "drewrosenhaus",
+"titulo": "Drew Rosenhaus — negociaciones y contratos del famoso agente deportivo",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"mauriciosulaiman": {
+"id": "mauriciosulaiman",
+"titulo": "Mauricio Sulaimán — Presidente del Consejo Mundial de Boxeo",
+"tipo": "Noticia",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"anaobregon": {
+"id": "anaobregon",
+"titulo": "Ana Obregón — Actriz y presentadora española en medios",
+"tipo": "Cultura pop",
+"categoria": "Música y Entretenimiento",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"reagantaxcutsandbillionaires": {
+"id": "reagantaxcutsandbillionaires",
+"titulo": "Reagan tax cuts — Debate sobre impuestos y ricos en EE.UU.",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"ipswichtownxbrentford": {
+"id": "ipswichtownxbrentford",
+"titulo": "Ipswich Town x Brentford — Partido de fútbol en la Premier",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"doshermanas": {
+"id": "doshermanas",
+"titulo": "Dos Hermanas — Municipio y actualidad de Sevilla, España",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"kylemonangaiinjuryupdate": {
+"id": "kylemonangaiinjuryupdate",
+"titulo": "Kyle Monangai — Estado de salud del jugador de fútbol americano",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"chinaandrussia": {
+"id": "chinaandrussia",
+"titulo": "China and Russia — Alianza y geopolítica internacional",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"raheemsterling": {
+"id": "raheemsterling",
+"titulo": "Raheem Sterling — Actualidad del delantero de la Premier",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"estrechodegibraltar": {
+"id": "estrechodegibraltar",
+"titulo": "Estrecho de Gibraltar — Cruce marítimo y noticias de tráfico",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"lebronjames": {
+"id": "lebronjames",
+"titulo": "LeBron James — Partido de los Lakers contra los 76ers",
+"tipo": "Real time",
+"categoria": "Deportes",
+"ts": 1798318679.3067086,
+"lite": true
+},
+"cubacobalttheorytrumpthreats": {
+"id": "cubacobalttheorytrumpthreats",
+"titulo": "Cuba cobalt theory — Debate sobre minerales y amenazas de Trump",
+"tipo": "Noticia",
+"categoria": "Noticias y Política",
+"ts": 1798318679.3067086,
 "lite": true
 }
 }
